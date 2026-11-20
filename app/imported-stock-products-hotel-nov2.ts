@@ -4,22 +4,22 @@ import type { StockLot } from "./page";
 export const hotelNov2StockProducts: StockLot[] = [
   {
     "code": "JZ-A1601694009977",
-    "name": "Bulk White Hotel Dinnerware Stocklots | $400–$420/Ton Porcelain",
-    "type": "Bulk White Hotel Dinnerware Stocklots | $400–$420/Ton Porcelain",
+    "name": "Bulk White Hotel Dinnerware Stocklots | $435–$460/Ton Porcelain",
+    "type": "Bulk White Hotel Dinnerware Stocklots | $435–$460/Ton Porcelain",
     "pack": "Sold by ton",
     "stock": "1 ton",
     "priceLabel": "Price / ton",
     "tiers": [
       {
-        "price": "$420",
+        "price": "$460",
         "quantity": "1–27 tons"
       },
       {
-        "price": "$410",
+        "price": "$450",
         "quantity": "28–99 tons"
       },
       {
-        "price": "$400",
+        "price": "$435",
         "quantity": "≥100 tons"
       }
     ],
@@ -35,7 +35,7 @@ export const hotelNov2StockProducts: StockLot[] = [
       "/products/hotel-white-1601694009977/main-05.jpg",
       "/products/hotel-white-1601694009977/main-06.jpg"
     ],
-    "description": "Source mixed white porcelain plates, bowls and serving platters by the ton for hotel, restaurant, catering and wholesale distribution. The ready-stock assortment includes round, oval, square, rectangular, leaf-shaped and divided designs in assorted sizes. Supplier-listed yield is approximately 1,200–1,300 pieces per ton; the actual count depends on the selected shapes, sizes and lot mix. Prices are US$420 per ton for 1–27 tons, US$410 for 28–99 tons and US$400 for 100 tons or more, with a minimum order of one ton. Photos show example stock assortments. Confirm the available designs, condition, packing list and freight quotation before ordering.",
+    "description": "Source mixed white porcelain plates, bowls and serving platters by the ton for hotel, restaurant, catering and wholesale distribution. The ready-stock assortment includes round, oval, square, rectangular, leaf-shaped and divided designs in assorted sizes. Supplier-listed yield is approximately 1,200–1,300 pieces per ton; the actual count depends on the selected shapes, sizes and lot mix. Prices are US$460 per ton for 1–27 tons, US$450 for 28–99 tons and US$435 for 100 tons or more, with a minimum order of one ton. Photos show example stock assortments. Confirm the available designs, condition, packing list and freight quotation before ordering.",
     "specificationsOnly": true,
     "specifications": [
       {
@@ -112,7 +112,7 @@ export const hotelNov2StockProducts: StockLot[] = [
       },
       {
         "label": "Price tiers",
-        "value": "US$420/ton for 1–27 tons; US$410/ton for 28–99 tons; US$400/ton for 100 tons or more"
+        "value": "US$460/ton for 1–27 tons; US$450/ton for 28–99 tons; US$435/ton for 100 tons or more"
       },
       {
         "label": "Listed size options",

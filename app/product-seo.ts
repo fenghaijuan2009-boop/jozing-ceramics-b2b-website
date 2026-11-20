@@ -1,5 +1,5 @@
 export const productSeoTitles: Record<string, string> = {
-  "JZ-A1601694009977": "Bulk White Hotel Dinnerware Stocklots | $400–$420/Ton Porcelain",
+  "JZ-A1601694009977": "Bulk White Hotel Dinnerware Stocklots | $435–$460/Ton Porcelain",
   "JZ-A1601655571782": "Wholesale Ceramic Coffee Mugs | Bulk Mugs Assortment | JOZING",
   "JZ-A11000036308030": "Colorful Ceramic Serving Platters With Handles Wholesale | JOZING",
   "JZ-A1601764351805": "White Ribbed Porcelain Plates & Bowls Wholesale | JOZING",
@@ -35,5 +35,5 @@ export const productSeoTitlesBySlug: Record<string, string> = {
 };
 
 export const productSeoDescriptions: Record<string, string> = {
-  "JZ-A1601694009977": "Wholesale white hotel porcelain dinnerware at $400–$420/ton. MOQ 1 ton. Mixed plates, bowls & platters. Request current stock and packing list.",
+  "JZ-A1601694009977": "Wholesale white hotel porcelain dinnerware at $435–$460/ton. MOQ 1 ton. Mixed plates, bowls & platters. Request current stock and packing list.",
 };
