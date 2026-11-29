@@ -1,4 +1,7 @@
 export const productSeoTitles: Record<string, string> = {
+  "JZ-A11000038535422": "Pink Lotus Porcelain Soup Spoons Wholesale | 288 per Carton",
+  "JZ-A1601730386649": "Wholesale Round-Belly Porcelain Coffee Mugs | 400–450 mL",
+  "JZ-A11000035885813": "Wholesale 10.6-Inch Porcelain Dinner Plates | Five Designs",
   "JZ-A11000037561572": "Wholesale Pineapple Ceramic Dessert Bowls | $0.33 Each, MOQ 200",
   "JZ-A1601694009977": "Bulk White Hotel Dinnerware Stocklots | $435–$460/Ton Porcelain",
   "JZ-A1601655571782": "Wholesale Ceramic Coffee Mugs | Bulk Mugs Assortment | JOZING",
@@ -36,6 +39,9 @@ export const productSeoTitlesBySlug: Record<string, string> = {
 };
 
 export const productSeoDescriptions: Record<string, string> = {
+  "JZ-A11000038535422": "Serve wonton soup or pho with a long-handled white porcelain spoon finished with a pink lotus motif. $43.00 per carton, minimum 2 cartons.",
+  "JZ-A1601730386649": "Build a café mug assortment around four matching rim-and-handle colors on a rounded white porcelain body. $0.42 per piece, minimum 200 pieces.",
+  "JZ-A11000035885813": "Choose from five 10.6-inch porcelain dinner plates for restaurant entrées, hotel dining rooms and event service. $0.51 per piece, minimum 200 pieces.",
   "JZ-A11000037561572": "Wholesale 6.1-inch pineapple-shaped ceramic bowls in four colors. US$0.33 per piece, MOQ 200 pieces. View dimensions, photos and ready-stock inquiry options.",
   "JZ-A1601694009977": "Wholesale white hotel porcelain dinnerware at $435–$460/ton. MOQ 1 ton. Mixed plates, bowls & platters. Request current stock and packing list.",
 };
