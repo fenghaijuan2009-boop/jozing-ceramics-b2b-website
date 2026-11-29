@@ -1,3 +1,4 @@
+import { nov29StockProducts } from "./imported-stock-products-nov29";
 import { nov8StockProducts } from "./imported-stock-products-nov8";
 import { company } from "../lib/company";
 import type { Metadata } from "next";
@@ -64,6 +65,7 @@ export type StockLot = {
 };
 
 export const allProducts: StockLot[] = [
+  ...nov29StockProducts,
   ...nov8StockProducts,
   ...hotelNov2StockProducts,
   ...nov2StockProducts,
