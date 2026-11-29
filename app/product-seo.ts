@@ -1,5 +1,5 @@
 export const productSeoTitles: Record<string, string> = {
-  "JZ-A11000037561572": "Pineapple Ceramic Bowls Wholesale | $0.33/pc | JOZING",
+  "JZ-A11000037561572": "Wholesale Pineapple Ceramic Dessert Bowls | $0.33 Each, MOQ 200",
   "JZ-A1601694009977": "Bulk White Hotel Dinnerware Stocklots | $435–$460/Ton Porcelain",
   "JZ-A1601655571782": "Wholesale Ceramic Coffee Mugs | Bulk Mugs Assortment | JOZING",
   "JZ-A11000036308030": "Colorful Ceramic Serving Platters With Handles Wholesale | JOZING",

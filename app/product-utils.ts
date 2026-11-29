@@ -1,4 +1,5 @@
 export function productSlug(name: string) {
+  if (name === "Wholesale 6.1-Inch Pineapple Ceramic Dessert Bowls | $0.33 Each, 200-Piece MOQ") return "wholesale-6-1-inch-pineapple-shaped-ceramic-bowls-in-four-colors";
   // Preserve the published hotel dinnerware URL after the November title update.
   if (name === "Bulk White Hotel Dinnerware Stocklots | $400–$420/Ton Porcelain" || name === "Bulk White Hotel Dinnerware Stocklots | $435–$460/Ton Porcelain") return "wholesale-white-hotel-dinnerware-by-the-ton-porcelain-plates-bowls-serving-platters";
   // Keep the existing listing URL when refreshing this Alibaba product.

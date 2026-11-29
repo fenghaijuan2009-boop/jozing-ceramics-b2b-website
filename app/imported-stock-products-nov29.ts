@@ -4,8 +4,8 @@ import type { StockLot } from "./page";
 export const nov29StockProducts: StockLot[] = [
   {
     "code": "JZ-A11000037561572",
-    "name": "Wholesale 6.1-Inch Pineapple-Shaped Ceramic Bowls in Four Colors",
-    "type": "Wholesale 6.1-Inch Pineapple-Shaped Ceramic Bowls in Four Colors",
+    "name": "Wholesale 6.1-Inch Pineapple Ceramic Dessert Bowls | $0.33 Each, 200-Piece MOQ",
+    "type": "Wholesale 6.1-Inch Pineapple Ceramic Dessert Bowls | $0.33 Each, 200-Piece MOQ",
     "pack": "Sold by piece",
     "stock": "200 pieces",
     "priceLabel": "Price / piece",
@@ -106,66 +106,6 @@ export const nov29StockProducts: StockLot[] = [
       {
         "label": "Carton packing / dispatch",
         "value": "Confirm pieces per carton, carton dimensions, color mix, available quantity and dispatch date"
-      }
-    ],
-    "detailSections": [
-      {
-        "title": "Pineapple Bowl Colors and Serving Ideas",
-        "images": [
-          {
-            "src": "/products/import-11000037561572/detail-01.webp",
-            "alt": "Pineapple-shaped ceramic bowl pineapple bowl colors and serving ideas - view 1",
-            "width": 1200,
-            "height": 1200
-          },
-          {
-            "src": "/products/import-11000037561572/detail-02.webp",
-            "alt": "Pineapple-shaped ceramic bowl pineapple bowl colors and serving ideas - view 2",
-            "width": 1200,
-            "height": 1500
-          },
-          {
-            "src": "/products/import-11000037561572/detail-03.webp",
-            "alt": "Pineapple-shaped ceramic bowl pineapple bowl colors and serving ideas - view 3",
-            "width": 1200,
-            "height": 1500
-          }
-        ]
-      },
-      {
-        "title": "Glaze, Shape and Product Dimensions",
-        "images": [
-          {
-            "src": "/products/import-11000037561572/detail-04.webp",
-            "alt": "Pineapple-shaped ceramic bowl glaze, shape and product dimensions - view 4",
-            "width": 1200,
-            "height": 1200
-          },
-          {
-            "src": "/products/import-11000037561572/detail-07.webp",
-            "alt": "Pineapple-shaped ceramic bowl glaze, shape and product dimensions - view 7",
-            "width": 1200,
-            "height": 1200
-          },
-          {
-            "src": "/products/import-11000037561572/detail-08.webp",
-            "alt": "Pineapple-shaped ceramic bowl glaze, shape and product dimensions - view 8",
-            "width": 1200,
-            "height": 1200
-          },
-          {
-            "src": "/products/import-11000037561572/detail-09.webp",
-            "alt": "Pineapple-shaped ceramic bowl glaze, shape and product dimensions - view 9",
-            "width": 1200,
-            "height": 1200
-          },
-          {
-            "src": "/products/import-11000037561572/detail-10.webp",
-            "alt": "Pineapple ceramic bowl: 15.5 cm length, 5 cm height and 0.21 kg net weight",
-            "width": 1000,
-            "height": 1000
-          }
-        ]
       }
     ]
   }
