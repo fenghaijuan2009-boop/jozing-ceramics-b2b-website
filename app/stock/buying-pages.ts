@@ -1,14 +1,15 @@
 export type BuyingPage = { title: string; description: string; intro: string; questions: { question: string; answer: string }[]; guide: string; guideLabel: string; selections?: { title: string; description: string; codes: string[] } };
 export const buyingPages: Record<string, BuyingPage> = {
   "ceramic-plates": {
-    title: "Ceramic Plates Wholesale | Bulk Stocklots & Containers | JOZING",
+    title: "Wholesale Ceramic Plates | Bulk Dinner Plates & Stocklots | JOZING",
     description: "Source ceramic plates wholesale from China. Compare bulk stocklots, per-piece and ton offers; request current photos, packing lists and mixed-container quotes.",
-    intro: "Source ceramic plates wholesale from JOZING in China for retail, restaurants and bulk distribution. Compare individual plates, sets and stocklots by the listed selling unit. Request ton-based offers or mixed 20GP / 40HQ loading where available, with the exact assortment and packing confirmed before ordering.",
+    intro: "Buying ceramic dinner plates in bulk for a wedding, restaurant or resale? Compare white round plates, square plates and two-size sets below. For a matching banquet order, send the diameter, number of place settings and delivery date. For clearance stock by the ton, request the size mix and packing list.",
     selections: { title: "Choose a plate shape and selling unit", description: "Compare a round white dinner plate, a two-piece plate set and white square plates. Listed prices and minimums apply to the selected product, not every plate in this category.", codes: ["JZ-A11000036994605", "2026082901", "JZ-A1601791464547"] },
     questions: [
       { question: "Can I buy ceramic plates by ton or in a 40HQ container?", answer: "Selected stocklots are quoted by ton; individual plates and sets may be priced per piece or set. Send the product codes, target quantity or tonnage and destination port. Confirm net ceramic weight versus packed gross weight, saleable assortment, carton dimensions and payload limits before agreeing a mixed-container order." },
       { question: "Can I buy white dinner plates in bulk?", answer: "Yes. Start with a listed white plate and send the required diameter, quantity and destination. Compare the price per piece with the price per set; confirm which sizes and designs are available before ordering." },
       { question: "How do I choose square plates for wholesale?", answer: "Check the outer dimensions, usable serving area, rim design and stacking. The pierced-border square plates shown here have 19 cm and 27 cm options; confirm the size, per-piece price and packing for your selection." },
+      { question: "How many matching plates should I request for a wedding?", answer: "List the guest count and the courses that need separate plates. For 200 guests using one dinner plate and one dessert plate each, request 200 of each size plus your spare allowance. Send the event date and destination so we can check matching stock, carton quantities and shipping time." },
       { question: "Are these plates suitable for restaurants?", answer: "Ask for samples to check rim strength, stacking, dishwasher use and compatibility with your service. Confirm care instructions and any required test documents for the selected item. For a matching range that needs repeat supply, discuss OEM production." },
       { question: "What is included in a mixed plate lot?", answer: "An assorted lot may contain several sizes and patterns. Request dated photos, the quantity or weight basis, condition criteria and the packing list. Do not assume a mixed stock lot contains identical plates." },
       { question: "What should I send to get a quotation?", answer: "Send product codes, sizes, quantities by design, destination country or port and your packing needs. Include your deadline and whether you need matching bowls or cups." }
@@ -26,9 +27,14 @@ export const buyingPages: Record<string, BuyingPage> = {
     ], guide: "ceramic-container-loading-guide", guideLabel: "Compare export packing and loading"
   },
   "ceramic-cup-saucers": {
-    title: "Ceramic Cups & Saucers Wholesale | JOZING Ready Stock",
-    description: "Browse wholesale ceramic espresso and coffee cups with saucers. Compare capacities, set contents, MOQ and packing for ready-stock export orders.",
-    intro: "Compare ceramic espresso and coffee cup-and-saucer options for cafes, retailers and wholesalers. Check capacity, the pieces included in each set and the quoted selling unit before comparing prices.",
+    title: "Bulk Tea Cups and Saucers | Wholesale Ceramic Sets | JOZING",
+    description: "Compare bulk tea cups and saucers by capacity, set contents and minimum order. See set prices for 220 ml and 250 ml cups and ton pricing for 90 ml espresso cups.",
+    intro: "For café service or resale, compare matching white ceramic cups and saucers in 220 ml and 250 ml sizes. For espresso service, the 90 ml porcelain cup and saucer is sold by the ton. Ask for the number of complete pairs, carton packing and availability for your order.",
+    selections: {
+      title: "Compare cup capacities, set prices and ton lots",
+      description: "Choose a capacity for your drink menu, then check the minimum order in the same unit as the price. For ton lots, request the counts of cups and saucers separately.",
+      codes: ["STOCK · 12", "JZ-A11000037791868", "STOCK · 11"],
+    },
     questions: [
       { question: "Does a set include one cup and one saucer?", answer: "Confirm the exact contents on the chosen listing. Some offers are assorted lots sold by ton, while others have defined set contents. Milk jugs and accessories are quoted separately unless listed as included." },
       { question: "How do I select an espresso or coffee cup?", answer: "Match the cup capacity to the drinks you serve, then check the outer dimensions, handle clearance and saucer fit. Ask for a sample when stacking, machine clearance or presentation is important." },
@@ -40,7 +46,7 @@ export const buyingPages: Record<string, BuyingPage> = {
     selections: { title: "Compare bulk mugs: prices, MOQ and carton specifications", description: "Compare white mugs, colorful textured mugs and novelty assortments. Prices and minimum orders apply to each individual listing; confirm the actual designs and packing before ordering.", codes: ["STOCK · 09", "STOCK · 10", "JZ-A1601655571782"] },
     title: "Bulk Ceramic Mugs Wholesale | Stocklots & Containers | JOZING",
     description: "Buy wholesale ceramic mugs in bulk from China. Compare stocklots, prices and MOQ; request current photos, carton specifications and a mixed-container quotation.",
-    intro: "Buy bulk ceramic mugs wholesale from JOZING in China. Compare ready-stock coffee mugs for retail, hospitality and gift assortments. Order by the listed selling unit, or discuss ton-based stocklots and mixed 20GP / 40HQ shipments where available. Confirm the designs, MOQ and packing for your chosen lot.",
+    intro: "Compare wholesale ceramic mugs for café service, resale and gift assortments. The textured 300–350 ml mugs start at 200 pieces, while the white mug collection and novelty assortment start at 1,000 pieces each. Select a design and send your quantity and destination for current stock and carton packing.",
     questions: [
       { question: "What is the MOQ for bulk mugs?", answer: "MOQ depends on the product and assortment. The listed white mug collection and novelty mug assortment start at 1,000 pieces each. This is not a category-wide minimum. Confirm the MOQ per design, available mix and packing before placing a wholesale ceramic mug order." },
       { question: "How many mugs fit in a 20GP or 40HQ container?", answer: "There is no single count for all mugs. Calculate carton volume from the confirmed outer dimensions, then estimate cartons from the usable loading volume and check the packed gross weight against the permitted payload. Multiply the confirmed carton count by pieces per carton. Pallets, protective packing, loading gaps and mixed products change the result; request an order-specific plan for either a 20GP or 40HQ container." },
@@ -64,10 +70,10 @@ export const buyingPages: Record<string, BuyingPage> = {
     ], guide: "buy-ceramic-tableware-by-ton-from-china", guideLabel: "Calculate and compare ton-based offers"
   },
   "dinner-set-tableware": {
-    selections: { title: "Compare defined dinnerware sets with mixed stock", description: "Compare a four-piece place setting, an embossed dinnerware set and a mixed white stock lot. Confirm the exact contents of each offer; a mixed lot is not a matching dinner set.", codes: ["JZ-A1601777397875", "STOCK · 21", "JZ-A11000037703372"] },
-    title: "Ready Stock Dinnerware Wholesale | Plates & Sets | JOZING",
-    description: "Explore ready-stock ceramic plates and dinnerware lots for wholesale. Compare selling units, MOQs, designs and packing; request current availability.",
-    intro: "Explore ready-stock plates and ceramic tableware for wholesale sourcing. Offers may be sold by piece, set, carton or ton; check each listing and confirm the available mix before ordering.",
+    selections: { title: "Compare defined dinnerware sets with mixed stock", description: "Check the pieces included in each matching set. For the hotel stocklot, ask for quantities by shape, saleable piece count and carton weights before comparing its cost per cover.", codes: ["JZ-A1601777397875", "STOCK · 21", "JZ-A1601694009977"] },
+    title: "Wholesale Dinnerware for Restaurants & Hotels | JOZING",
+    description: "Source wholesale dinnerware for restaurants, hotels and distributors. Compare matching place settings and mixed white porcelain by the ton, with item-specific prices and MOQs.",
+    intro: "For matching restaurant dishware, start with the four-piece place setting and confirm the number of each piece you need. If assorted shapes suit your wholesale order, compare the white hotel porcelain stocklot by the ton and request the available mix of plates, bowls and platters.",
     questions: [
       { question: "Does every dinnerware listing contain a complete set?", answer: "No. A listing may offer individual plates, a defined set or mixed tableware stock. Request an itemized list of the shapes, sizes and quantities included. Matching cups, bowls or replacement pieces should be confirmed separately." },
       { question: "Is ready stock suitable for repeat orders?", answer: "Ready stock can suit a one-off promotion or flexible assortment. For a repeatable hotel collection or branded retail range, discuss OEM/ODM production against an approved specification. Availability and reorder potential should be confirmed before choosing a supply route." },
