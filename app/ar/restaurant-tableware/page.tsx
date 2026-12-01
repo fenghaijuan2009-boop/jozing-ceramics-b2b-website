@@ -28,7 +28,7 @@ export default function ArabicTableware() {
     <header className={styles.nav}><Link href="/" lang="en" dir="ltr" aria-label="JOZING، الصفحة الرئيسية بالإنجليزية">JOZING<span>CERAMICS</span></Link><a href="#quote">اطلب عرض سعر</a></header>
     <section className={styles.section}>
       <h1 style={{ fontSize: "clamp(2rem, 5vw, 4rem)", lineHeight: 1.45 }}>أواني مائدة وأطباق بورسلين للمطاعم بالجملة</h1>
-      <p>لأصحاب المطاعم والفنادق وتجار الجملة: اختر من مخزون جوزينغ في الصين أطباقاً من موديل واحد، أو أكواباً مع صحونها، أو تشكيلة بورسلين تباع بالطن. حدّد وحدة الشراء عند طلب السعر لتتمكن من مقارنة العروض.</p>
+      <p>لأصحاب المطاعم والفنادق وتجار الجملة: اختر من مخزون جوزينغ في الصين أطباقاً من موديل واحد، أو أكواباً مع صحونها، أو تشكيلة بورسلين تباع بالطن. إذا كنت تبحث عن صحون تقديم، فاذكر هل تحتاج إلى أطباق فردية أم إلى أطباق مشتركة للمائدة، وحدّد المقاس وعدد القطع عند طلب السعر.</p>
       <p><a href="/JOZING-Stock-Ceramic-Catalog-2026.pdf">تنزيل كتالوج المخزون بالإنجليزية (PDF)</a></p>
       <div className={styles.grid}>{offers.map(offer => {
         const item = stockLots.find(product => product.code === offer.code);
