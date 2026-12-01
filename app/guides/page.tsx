@@ -7,7 +7,7 @@ import styles from "./catalog.module.css";
 const pdf = "/JOZING-Stock-Ceramic-Catalog-2026.pdf";
 export const metadata: Metadata = {
   title: "Product Catalog & Prices | JOZING Ceramics",
-  description: "View or download the 94-page JOZING ceramic product catalog and price list. Share your selected products and quantities to confirm availability and a quotation.",
+  description: "View or download the 93-page JOZING ceramic product catalog and price list. Share your selected products and quantities to confirm availability and a quotation.",
   alternates: { canonical: "https://www.jozing.com/guides/" },
 };
 
@@ -17,7 +17,7 @@ export default function ProductCatalogPage() {
     "@type": "CollectionPage",
     name: "JOZING Product Catalog",
     url: "https://www.jozing.com/guides/",
-    dateModified: "2026-11-10",
+    dateModified: "2026-12-01",
     mainEntity: {
       "@type": "DigitalDocument",
       name: "Product Catalog and Price from JOZING",
@@ -35,7 +35,7 @@ export default function ProductCatalogPage() {
         <h1>Product Catalog</h1>
         <p className={styles.intro}>Explore our ceramic collection and price list.</p>
         <p>Browse the catalog, save your preferred product codes and send us your quantities and destination port for a quotation.</p>
-        <p className={styles.details}>2026 edition · 94 pages · PDF · 27 MB</p>
+        <p className={styles.details}>2026 edition · 93 pages · PDF · 28.7 MB</p>
         <div className={styles.actions}>
           <a className="btn primary" href={pdf} target="_blank" rel="noopener noreferrer" data-catalog-download>View catalog (PDF) ↗</a>
           <a className="btn" href={pdf} download="JOZING-Stock-Ceramic-Catalog-2026.pdf" data-catalog-download>Download PDF ↓</a>
