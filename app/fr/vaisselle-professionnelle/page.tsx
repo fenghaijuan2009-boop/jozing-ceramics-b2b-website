@@ -11,7 +11,7 @@ const englishPath = "/stock/dinner-set-tableware/";
 export const metadata: Metadata = {
   title: "Vaisselle professionnelle en gros | Porcelaine et lots | JOZING",
   description: "Vaisselle pour restaurants, hôtels et distributeurs. Comparez les assiettes à la pièce, les tasses avec soucoupe et les lots de porcelaine blanche à la tonne.",
-  alternates: { canonical: path, languages: { en: englishPath, fr: path } },
+  alternates: { canonical: path, languages: { en: englishPath, fr: path, ar: "/ar/restaurant-tableware/" } },
 };
 
 const examples = [
@@ -42,7 +42,7 @@ export default function ProfessionalTableware() {
       <p>Pour équiper des tables à l’identique, indiquez les diamètres, les quantités par référence et vos besoins de réassort. La disponibilité d’un modèle se vérifie pour chaque commande.</p>
       <p>Pour la revente en lots mixtes, précisez les formes et décors acceptés. Demandez des photos du lot disponible, les dimensions des cartons et leur poids brut pour chiffrer le transport jusqu’à votre destination.</p>
     </div></section>
-    <section id="devis" className={styles.quote}><div><h2>Demander un devis de vaisselle</h2><p>Précisez le pays, le port ou la ville de livraison, les références et les quantités. Indiquez si vous souhaitez un prix départ ou une offre incluant le fret.</p></div><InquiryForm locale="fr" initialProduct="Vaisselle professionnelle en gros" compact /></section>
-    <footer className={styles.footer}><span>JOZING Ceramics</span><Link href={englishPath} lang="en">Wholesale dinnerware in English</Link></footer>
+    <section id="devis" className={styles.quote}><div><h2>Demander un devis de vaisselle</h2><p>Pour un devis à destination du Maroc, indiquez par exemple le port de Casablanca ou de Tanger Med et, si nécessaire, la ville de livraison finale. Pour chaque référence, précisez le nombre de pièces ou de cartons et les dimensions souhaitées. Indiquez si vous souhaitez un prix départ ou une offre incluant le fret.</p></div><InquiryForm locale="fr" initialProduct="Vaisselle professionnelle en gros" compact /></section>
+    <footer className={styles.footer}><span>JOZING Ceramics</span><Link href={englishPath} lang="en">Wholesale dinnerware in English</Link><Link href="/ar/restaurant-tableware/" lang="ar" dir="rtl">أواني مائدة للمطاعم بالجملة</Link></footer>
   </main>;
 }
