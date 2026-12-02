@@ -42,7 +42,14 @@ export default function ProfessionalTableware() {
       <p>Pour équiper des tables à l’identique, indiquez les diamètres, les quantités par référence et vos besoins de réassort. La disponibilité d’un modèle se vérifie pour chaque commande.</p>
       <p>Pour la revente en lots mixtes, précisez les formes et décors acceptés. Demandez des photos du lot disponible, les dimensions des cartons et leur poids brut pour chiffrer le transport jusqu’à votre destination.</p>
     </div></section>
-    <section id="devis" className={styles.quote}><div><h2>Demander un devis de vaisselle</h2><p>Pour un devis à destination du Maroc, indiquez par exemple le port de Casablanca ou de Tanger Med et, si nécessaire, la ville de livraison finale. Pour chaque référence, précisez le nombre de pièces ou de cartons et les dimensions souhaitées. Indiquez si vous souhaitez un prix départ ou une offre incluant le fret.</p></div><InquiryForm locale="fr" initialProduct="Vaisselle professionnelle en gros" compact /></section>
+    <section id="devis" className={styles.quote}>
+      <div>
+        <h2>Demander un devis de vaisselle</h2>
+        <p>Vous êtes grossiste en vaisselle et vous achetez pour la revente ? Précisez les références, les quantités par modèle et le nombre de pièces souhaité par carton. Pour un lot vendu à la tonne, indiquez le poids recherché et les formes que vous acceptez.</p>
+        <p>Pour une livraison au Maroc, indiquez le port de destination, par exemple Casablanca ou Tanger Med, ainsi que la ville de livraison finale si nécessaire. Précisez si vous souhaitez un prix départ ou une offre incluant le fret.</p>
+      </div>
+      <InquiryForm locale="fr" initialProduct="Vaisselle professionnelle en gros" compact />
+    </section>
     <footer className={styles.footer}><span>JOZING Ceramics</span><Link href={englishPath} lang="en">Wholesale dinnerware in English</Link><Link href="/ar/restaurant-tableware/" lang="ar" dir="rtl">أواني مائدة للمطاعم بالجملة</Link></footer>
   </main>;
 }
