@@ -6,5 +6,9 @@ export const blogProductCodes: Record<string, string[]> = {
   "restaurant-tableware-procurement": ["STOCK · 20", "JZ-A1601682686265", "JZ-A1601777409261"],
   "ceramic-mug-wholesale-guide": ["STOCK · 09", "JZ-A1601753894472", "JZ-A1601772740165"],
   "cafe-coffee-shop-mugs-wholesale": ["STOCK · 09", "STOCK · 11", "JZ-A1601682686265"],
+  "how-many-plates-does-a-restaurant-need": ["JZ-A11000036994605", "2026082901", "JZ-A1601694009977"],
+  "what-is-crockery-b2b-wholesale-guide": ["JZ-A1601694009977", "JZ-A1601777397875", "STOCK · 21"],
+  "what-is-reactive-glaze-dinnerware-wholesale": ["STOCK · 10", "JZ202608", "JZ-A11000036308030"],
+  "vitrified-porcelain-vs-stoneware-hospitality-tableware": ["JZ-A1601694009977", "JZ-A11000037703372", "JZ-A1601732826384"],
 };
-export const blogProductLinksUpdated = "2026-09-15";
+export const blogProductLinksUpdated = "2026-12-04";

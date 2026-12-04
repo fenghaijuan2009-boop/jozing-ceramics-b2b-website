@@ -21,8 +21,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = blogPosts.find((p) => p.slug === slug);
   if (!post) return {};
   const searchCopy: Record<string, { title: string; description: string }> = {
+    "how-many-plates-does-a-restaurant-need": { title: "B2B Plate Sizing Standards & Restaurant Plate Counts | JOZING", description: "B2B plate sizing standards for dinnerware manufacturing, standard dessert plate and dinner plate dimensions, plus the 4-set formula for how many plates a restaurant needs." },
     "is-ceramic-dinnerware-from-china-safe": { title: "Is Dinnerware from China Safe? Buyer Testing Checklist | JOZING", description: "Buying ceramic dinnerware from China? Review glaze and decoration risks, lab reports and the questions to ask your supplier before placing a wholesale order." },
-    "ceramic-vs-porcelain-vs-bone-china": { title: "Ceramic vs Porcelain vs Bone China: Weight & Cost | JOZING", description: "Compare porcelain, bone china and stoneware by weight, durability, cost and use. A practical tableware material guide for restaurant and wholesale buyers." },
+    "ceramic-vs-porcelain-vs-bone-china": { title: "Stoneware vs Porcelain vs Bone China: B2B Material Guide | JOZING", description: "Compare stoneware vs porcelain, bone china and porcelain vs ceramic mugs by firing temperature, durability, weight and wholesale cost for hospitality and retail buyers." },
+    "what-is-crockery-b2b-wholesale-guide": { title: "What Is Crockery? Wholesale & Restaurant Crockery Guide | JOZING", description: "Understand crockery vs dinnerware vs tableware, commercial materials, and how UK, US and international buyers source wholesale and catering crockery from China." },
+    "what-is-reactive-glaze-dinnerware-wholesale": { title: "What Is Reactive Glaze Dinnerware? Wholesale & OEM Guide | JOZING", description: "Learn how kiln-change reactive glaze dinnerware and mugs are made, how to set shade tolerances and verify food safety when sourcing wholesale or OEM ceramics." },
+    "vitrified-porcelain-vs-stoneware-hospitality-tableware": { title: "What Is Vitrified Porcelain? Hospitality Tableware Guide | JOZING", description: "Compare vitrified white porcelain tableware vs stoneware for hotels and restaurants, deep plate sizing, commercial durability and SGS/ZTS food-contact testing." },
   };
   const search = searchCopy[slug];
   return {
@@ -95,6 +99,23 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   <li key={i}>{li}</li>
                 ))}
               </ul>
+            )}
+            {section.table && (
+              <div className="buying-table-scroll" role="region" aria-label={section.table.caption} tabIndex={0}>
+                <table>
+                  <caption>{section.table.caption}</caption>
+                  <thead>
+                    <tr>{section.table.headers.map((header) => <th scope="col" key={header}>{header}</th>)}</tr>
+                  </thead>
+                  <tbody>
+                    {section.table.rows.map((row, rowIndex) => (
+                      <tr key={rowIndex}>
+                        {row.map((cell, cellIndex) => cellIndex === 0 ? <th scope="row" key={cellIndex}>{cell}</th> : <td key={cellIndex}>{cell}</td>)}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
             )}
           </section>
         ))}

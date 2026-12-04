@@ -21,10 +21,22 @@ const sourcingCopy: Record<string, { title: string; text: string }> = {
     title: "Choose replacement tableware against your service conditions",
     text: "Review plate rims, stacking and mug handles with actual samples. Share your current breakage issues and quantities so we can discuss suitable stock options and inspection criteria.",
   },
+  "what-is-crockery-b2b-wholesale-guide": {
+    title: "Source wholesale crockery and restaurant dinnerware direct from Chaozhou",
+    text: "Compare ready-stock wholesale dinnerware sets, hotel white porcelain by the ton and bulk ceramic plates. Send your piece counts and discharge port for an itemized FOB or CIF quote.",
+  },
+  "what-is-reactive-glaze-dinnerware-wholesale": {
+    title: "Develop custom reactive glaze dinnerware or mugs with JOZING",
+    text: "Share your target reactive glaze colors, silhouettes and quantities. Review physical strike-off samples and shade-range tolerances before confirming bulk production.",
+  },
+  "vitrified-porcelain-vs-stoneware-hospitality-tableware": {
+    title: "Compare white hotel porcelain, deep plates and lab reports",
+    text: "Shortlist commercial porcelain plates, bowls and mugs, then check our downloadable SGS and ZTS food-contact reports against your selected SKU and destination market.",
+  },
 };
 
 export const sourcingCalloutSlugs = Object.keys(sourcingCopy);
-export const sourcingCalloutUpdated = "2026-10-27";
+export const sourcingCalloutUpdated = "2026-12-04";
 
 export function SourcingCallout({ slug, placement }: { slug: string; placement: "early" | "end" }) {
   const copy = sourcingCopy[slug];

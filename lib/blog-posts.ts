@@ -1,4 +1,5 @@
-export type BlogSection = { h2: string; paragraphs: string[]; list?: string[] };
+export type BlogTable = { caption: string; headers: string[]; rows: string[][] };
+export type BlogSection = { h2: string; paragraphs: string[]; list?: string[]; table?: BlogTable };
 export type BlogPost = {
   slug: string;
   title: string;
@@ -117,10 +118,27 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        h2: "Comparison for B2B decision-making",
+        h2: "Comparison for B2B decision-making: stoneware vs porcelain vs bone china",
         paragraphs: [
-          "For commercial procurement, the practical comparison is: porcelain for value and durability, stoneware for casual/heavy styles, bone china for premium and gift segments, earthenware mainly for decorative or budget lines.",
-          "Wholesalers stocking a balanced program usually lead with porcelain dinnerware, add stoneware for casual trends, and carry bone china as a premium option. Request product-specific food-contact test reports and separate evidence for dishwasher and microwave suitability.",
+          "For commercial procurement, the practical comparison is: porcelain for value and durability, stoneware for casual or reactive-glaze styles, bone china for fine dining and gift segments, and earthenware mainly for decorative or budget lines.",
+          "Wholesalers stocking a balanced program usually lead with white porcelain tableware, add stoneware for artisan and casual trends, and carry bone china as a premium tier. Request product-specific food-contact test reports and separate evidence for dishwasher and microwave suitability.",
+        ],
+        table: {
+          caption: "Material comparison for wholesale ceramic tableware, stoneware vs porcelain and bone china",
+          headers: ["Material", "Typical firing", "Strength & porosity", "Best B2B applications"],
+          rows: [
+            ["Vitrified Porcelain", "Approx. 1,250–1,350°C", "High density, low porosity, strong edge chip resistance", "Hotels, restaurants, banquet catering, wholesale white dinnerware"],
+            ["Stoneware", "Approx. 1,180–1,250°C", "Heavier body, durable opaque clay, ideal for reactive glazes", "Casual dining, modern cafés, retail homeware & colored coffee mugs"],
+            ["Bone China / Fine China", "Two-stage firing with bone ash (bone china)", "Lighter weight, warm translucent white, higher unit cost", "Fine dining, luxury hospitality, giftware & bridal collections"],
+            ["Earthenware", "Lower firing (~1,000–1,100°C)", "More porous body, chips more easily under commercial use", "Budget promotional lines & decorative display pieces"],
+          ],
+        },
+      },
+      {
+        h2: "Porcelain vs ceramic mugs for cafés and wholesale programs",
+        paragraphs: [
+          "Buyers comparing porcelain vs ceramic mugs (typically stoneware) should weigh heat retention, handle comfort and glaze style. Stoneware mugs have thicker walls that retain coffee warmth and take matte or kiln-change reactive glazes cleanly, making them popular for café resale and gift assortments.",
+          "Porcelain mugs are lighter, brighter white and generally harder at the rim—making them easier to stack on espresso machines and suited to high-turnover hotel and office service. Confirm capacity (8 oz, 11 oz, 12 oz or 16 oz), decal durability and carton packing before ordering.",
         ],
       },
       {
@@ -412,17 +430,43 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-many-plates-does-a-restaurant-need",
-    title: "How Many Plates Does a Restaurant Need? A Buyer's Cheat Sheet for New Openings",
+    title: "B2B Plate Sizing Standards & How Many Plates a Restaurant Needs",
     date: "2026-08-25",
-    readingTime: "8 min read",
-    description: "A practical formula for restaurant dinnerware quantities: seats × turns × the 4-set rule, plus breakage allowance and cost-per-plate budgeting for new openings and cafés.",
-    keywords: ["how many plates for a restaurant", "restaurant supplies buying guide", "cost per plate", "restaurant dinnerware quantity"],
+    readingTime: "10 min read",
+    description: "B2B plate sizing standards for dinnerware manufacturing, standard dessert plate and dinner plate dimensions, plus the 4-set quantity formula for restaurants and hotels.",
+    keywords: ["b2b plate sizing standards for dinnerware manufacturing", "size of dessert plate", "how many plates for a restaurant", "restaurant supplies buying guide", "dinner plate size"],
     faq: [
+      { q: "What is the standard size of a dessert plate vs a dinner plate?", a: "In commercial hospitality and retail manufacturing, a standard dessert or appetizer plate measures 7.5 to 8.5 inches (19 to 21.5 cm) in diameter, while a main dinner plate typically measures 10 to 11 inches (25.5 to 28 cm)." },
+      { q: "What are typical B2B plate sizing tolerances in ceramic manufacturing?", a: "Because clay bodies shrink during high-temperature kiln firing, factories agree dimensional tolerances in writing—commonly around ±2–3 mm on standard round plates, with slightly wider tolerances on irregular or handmade stoneware silhouettes. Always check dish-rack clearance and stacking height on physical samples." },
       { q: "What is the 4-set rule for restaurant dinnerware?", a: "Experienced operators keep four sets per place setting: one on the table, one in prep, one in the dishwasher, one in reserve. It prevents the 'no plates at dinner rush' scenario that owners call a disaster." },
       { q: "How many plates should a new restaurant order?", a: "Calculate seats × expected turns × 4 sets, then add a 5–10% breakage allowance. A 60-seat restaurant at 3 turns needs roughly 720 place settings plus spare." },
       { q: "What is a realistic cost per plate for a restaurant?", a: "Through retail channels, plates can cost $15–25 each. Factory-direct wholesale brings this down to a few dollars per piece at volume, depending on material, size and decoration." },
     ],
     sections: [
+      {
+        h2: "B2B plate sizing standards for dinnerware manufacturing and hospitality",
+        paragraphs: [
+          "Before calculating how many plates a restaurant, hotel or catering venue needs, buyers and OEM developers must align on B2B plate sizing standards. Diameter alone can be misleading: a 10.5-inch wide-rim plate and a 10.5-inch coupe (rimless) plate offer very different usable plating areas, stacking heights and dishwasher rack footprints.",
+          "When sending specifications to a ceramic tableware manufacturer or selecting ready-stock wholesale plates, confirm outer diameter (inches and cm), inner well diameter, rim profile, depth and unit weight for each course below.",
+        ],
+        table: {
+          caption: "Standard commercial plate dimensions used in B2B dinnerware manufacturing and hospitality",
+          headers: ["Plate category", "Standard diameter (in / cm)", "Typical height / shape", "Primary restaurant & catering use"],
+          rows: [
+            ["Bread & Butter / Side Plate", "6\" – 6.5\" (15 – 16.5 cm)", "Low profile, 1.5–2 cm", "Bread service, butter, amuse-bouche, café pastry sides"],
+            ["Dessert / Appetizer Plate", "7.5\" – 8.5\" (19 – 21.5 cm)", "Flat or coupe, 1.8–2.5 cm", "Desserts, cakes, starters, side salads & tasting courses"],
+            ["Salad / Lunch Plate", "8\" – 9\" (20.5 – 23 cm)", "Wide rim or coupe, 2–2.8 cm", "Entree salads, lunch mains, shared small plates"],
+            ["Deep Plate / Pasta Bowl", "8.5\" – 10.5\" (21.5 – 26.5 cm)", "Deep well, 4–5.5 cm", "Pasta, risotto, curries, sauced dishes & grain bowls"],
+            ["Standard Dinner Plate", "10\" – 11\" (25.5 – 28 cm)", "Reinforced rim or coupe, 2.2–3 cm", "Main dinner entrees for restaurants, hotels & banquets"],
+            ["Charger / Show Plate", "12\" – 13\" (30.5 – 33 cm)", "Wide rim, decorative base", "Weddings, fine-dining table settings & event rentals"],
+          ],
+        },
+        list: [
+          "Check commercial dishwasher peg-rack height and width before choosing 11\"+ dinner plates or wide square plates.",
+          "Confirm stackable foot-ring diameter so stacks of 15–20 plates remain stable in plate warmers and kitchen shelves.",
+          "For OEM/ODM molds, specify firing shrinkage tolerances and carton divider clearance in your written technical brief.",
+        ],
+      },
       {
         h2: "The most common pre-opening question",
         paragraphs: [
@@ -556,6 +600,151 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "Start from your menu: list drink sizes, define mug capacities, estimate daily covers, then apply a 4-set style rotation (in service, in prep, in wash, in reserve) plus breakage allowance. Then source: compare per-case wholesale pricing, confirm durability specs, and decide between stock mugs and OEM branding.",
           "JOZING supplies commercial porcelain mugs as ready stock (by piece, carton or ton) and as OEM programs with logo and color customization. Browse the stock catalog or send your size mix and target quantity for a wholesale quote.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "what-is-crockery-b2b-wholesale-guide",
+    title: "What Is Crockery? Crockery vs Dinnerware vs Tableware for B2B Wholesale Buyers",
+    date: "2026-12-04",
+    readingTime: "8 min read",
+    description: "What crockery means in hospitality and global trade: crockery vs dinnerware vs tableware, core materials, and how UK, EU, US and international buyers source wholesale and restaurant crockery.",
+    keywords: ["what is crockery", "crockery tableware", "wholesale crockery", "restaurant crockery", "catering crockery suppliers", "bulk crockery"],
+    faq: [
+      { q: "What is the difference between crockery, dinnerware and tableware?", a: "Crockery refers specifically to ceramic, porcelain, stoneware or bone china plates, bowls, cups and serving dishes—especially in UK, Commonwealth, Middle East and African hospitality trade. Dinnerware is the common US term for the same serving items, while tableware is the broader umbrella that also includes glassware and cutlery." },
+      { q: "What material is best for commercial restaurant crockery?", a: "High-fired vitrified porcelain is the standard for restaurant and catering crockery because it resists edge chipping, staining and thermal shock in commercial dishwashers. Stoneware is also widely used for casual dining and artisan presentations." },
+      { q: "How do importers and catering crockery suppliers buy wholesale crockery from China?", a: "Buyers can order defined matching items by the piece or case (for hotels and caterers needing uniform place settings), or source mixed white and decorated bulk crockery by the ton for wholesale distribution and clearance retail." },
+    ],
+    sections: [
+      {
+        h2: "What does crockery mean in B2B tableware sourcing?",
+        paragraphs: [
+          "In hospitality procurement across the UK, Europe, Australia, South Africa, Kenya and the UAE, 'crockery' is the everyday trade word for ceramic plates, bowls, cups, saucers, mugs and platters. In North America, buyers typically search for 'dinnerware' or 'ceramic tableware' for the exact same factory product lines.",
+          "Understanding how suppliers classify crockery helps importers compare quotations accurately, match customs tariff descriptions and avoid confusion when requesting quotes from Chinese ceramic manufacturers.",
+        ],
+        table: {
+          caption: "Crockery vs dinnerware vs tableware in international B2B trade",
+          headers: ["Trade term", "What it covers", "Primary regions", "Typical ceramic items"],
+          rows: [
+            ["Crockery", "Fired clay vessels & dishes (porcelain, stoneware, bone china, earthenware)", "UK, Ireland, Australia, Middle East, Africa, India", "Dinner plates, side plates, soup bowls, tea cups & saucers, platters"],
+            ["Dinnerware", "Matched place settings & individual eating/serving dishes", "United States, Canada", "12-piece / 16-piece dinnerware sets, dinner plates, salad plates, mugs"],
+            ["Tableware", "Full dining tabletop category (crockery + flatware + glassware)", "Global export & trade catalogs", "Ceramic tableware alongside stainless flatware and drinkware"],
+          ],
+        },
+      },
+      {
+        h2: "Core categories every wholesale crockery buyer stocks",
+        paragraphs: [
+          "Hospitality distributors and catering crockery suppliers usually divide their inventory into core white commercial porcelain (easy to replace across events and hotel rooms) and accent colored or reactive-glaze pieces (used to differentiate menus and retail shelves).",
+        ],
+        list: [
+          "Commercial plates: 6\" side plates, 8\" dessert plates, 10\"–11\" dinner plates and 12\" banquet chargers.",
+          "Deep plates & bowls: pasta bowls, rimmed soup plates, cereal bowls and stacking bouillon cups.",
+          "Hot-beverage crockery: espresso cups & saucers (90 ml), tea cups & saucers (220–250 ml) and 11–14 oz coffee mugs.",
+          "Serving crockery: oval platters, rectangular handled platters, baking dishes and sauce boats.",
+        ],
+      },
+      {
+        h2: "How to order restaurant crockery and bulk crockery efficiently",
+        paragraphs: [
+          "When requesting a wholesale crockery quotation from Chaozhou, separate items that must remain uniform (matching restaurant dinner plates and coffee cups) from flexible volume stocklots (assorted white hotel porcelain sold by the ton). Always ask for pieces per carton, carton dimensions, gross weight and CBM so your forwarder can calculate landed cost per piece.",
+          "For repeat hospitality contracts where matching replacements matter over multiple years, discuss an OEM/ODM specification rather than relying purely on one-off clearance lots.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "what-is-reactive-glaze-dinnerware-wholesale",
+    title: "What Is Reactive Glaze Dinnerware? Manufacturing Process & Wholesale Sourcing Guide",
+    date: "2026-12-04",
+    readingTime: "8 min read",
+    description: "How kiln-change reactive glaze ceramic dinnerware and mugs are made, why color variation occurs, how to verify food safety, and how to source reactive glaze collections wholesale or OEM.",
+    keywords: ["reactive glaze dinnerware", "what is reactive glaze", "reactive glaze mug", "handmade ceramic tableware", "custom dinnerware"],
+    faq: [
+      { q: "What is reactive glaze on ceramic dinnerware?", a: "Reactive glaze is a mineral-rich ceramic glaze formulation in which metal oxides react with kiln heat and atmosphere during firing, creating organic speckles, fluid color transitions and artisan rim effects—so every plate, bowl or mug has subtle one-of-a-kind character." },
+      { q: "Is reactive glaze dinnerware food-safe and dishwasher safe?", a: "When formulated with compliant food-contact glaze ingredients and fired properly at high temperature, reactive glaze stoneware and porcelain are suitable for food contact, microwaves and dishwashers. Buyers should always request product-specific migration test reports (such as FDA, Prop 65 or LFGB) for the exact glaze color ordered." },
+      { q: "How should B2B buyers manage color variation in reactive glaze bulk orders?", a: "Agree a physical shade-range standard (lightest acceptable sample, mid-tone target and darkest acceptable sample) before mass production so factory QC sorters reject out-of-range pieces while preserving the authentic reactive look." },
+    ],
+    sections: [
+      {
+        h2: "What makes reactive glaze dinnerware stand out in retail and hospitality?",
+        paragraphs: [
+          "Reactive glaze (often called kiln-change glaze) transforms standard stoneware and porcelain shapes into artisan-looking tableware without requiring slow manual brushwork on every piece. During high-temperature firing (typically 1,200°C–1,280°C), layered mineral oxides melt, flow and crystallize across rims and wells.",
+          "For retail buyers, DTC homeware brands and modern bistros, reactive glaze dinnerware commands stronger retail margins than plain solid-color plates while staying commercially scalable in Chaozhou ceramic kilns.",
+        ],
+      },
+      {
+        h2: "How reactive glaze ceramics are manufactured",
+        paragraphs: [
+          "Consistency in reactive glaze production depends on strict control of glaze thickness, application method and kiln firing curves. Small shifts in dipping duration or kiln shelf position alter the visual effect.",
+        ],
+        list: [
+          "Clay body preparation: stoneware or porcelain bodies are formed by jiggering, roll-forming or slip casting and bisque-fired.",
+          "Base & accent glaze application: pieces are dipped or sprayed with reactive mineral glaze—often combining two glaze layers for dramatic rim contrast.",
+          "High-temperature kiln firing: controlled oxidation or reduction firing triggers controlled mineral flow and speckling.",
+          "Shade sorting & QC: trained inspectors check for glaze pinholes, crawling, sharp foot rings and shade-range conformity before export packing.",
+        ],
+      },
+      {
+        h2: "Wholesale & OEM quality checkpoints for reactive glaze orders",
+        paragraphs: [
+          "Because no two reactive glaze plates are 100% identical, clear B2B inspection agreements prevent disputes at pre-shipment inspection. Define acceptable color-range samples, specify satin/gloss hardness to minimize cutlery marking, and verify whether the glaze formula has food-contact test documentation for your destination market.",
+        ],
+        table: {
+          caption: "B2B sourcing checklist for reactive glaze dinnerware and mugs",
+          headers: ["Checkpoint", "What to agree before production", "Why it matters"],
+          rows: [
+            ["Shade range", "Signed 3-piece limit sample (light / target / dark)", "Prevents mismatched 12-piece retail boxes or dining room tables"],
+            ["Surface hardness", "Cutlery-mark & glaze durability check on sample", "Matte reactive finishes show metal marks more easily than glossy glazes"],
+            ["Food-contact safety", "Lead & cadmium migration scope for the specific glaze", "Required for US FDA / Prop 65 and EU LFGB retail compliance"],
+            ["MOQ & reorders", "Confirm OEM/ODM glaze batch minimum per colorway", "Reactive glazes require dedicated kiln runs for color consistency"],
+          ],
+        },
+      },
+    ],
+  },
+  {
+    slug: "vitrified-porcelain-vs-stoneware-hospitality-tableware",
+    title: "What Is Vitrified Porcelain? Commercial Durability, Deep Plates & Food-Safety Testing",
+    date: "2026-12-04",
+    readingTime: "8 min read",
+    description: "What vitrified porcelain means in hotel and restaurant tableware: water absorption rates, thermal shock resistance, choosing white porcelain tableware and deep plates, and verifying SGS/ZTS test reports.",
+    keywords: ["what is vitrified porcelain", "vitrified china", "white porcelain tableware", "stoneware vs porcelain", "deep plates"],
+    faq: [
+      { q: "What does vitrified porcelain mean?", a: "Vitrification occurs when fine porcelain clay is fired at high temperatures (typically above 1,280°C) until the clay fuses into a dense, glass-like, non-porous body with extremely low water absorption (often below 0.5%)." },
+      { q: "Why do hotels and restaurants prefer white vitrified porcelain tableware?", a: "Low porosity prevents moisture absorption, staining and bacterial harboring while improving mechanical edge strength and resistance to commercial dishwasher thermal shock. Classic white porcelain also simplifies long-term replacement." },
+      { q: "Do SGS or ZTS laboratory reports certify every ceramic stock lot automatically?", a: "No. Laboratory food-contact reports cover the specific submitted sample, glaze, decoration and test method named on the document. Buyers should verify report applicability to their chosen SKU or request batch testing for destination compliance." },
+    ],
+    sections: [
+      {
+        h2: "What vitrification actually does to a ceramic body",
+        paragraphs: [
+          "In commercial hospitality procurement, 'vitrified porcelain' or 'vitrified china' is not marketing jargon—it describes a physical change inside the kiln. At high firing temperatures, feldspar and silica in the clay melt and fill microscopic pores, creating a dense, non-absorbent body.",
+          "Unlike porous low-fired earthenware that absorbs dishwater through unglazed foot rings and weakens under repeated heating cycles, vitrified porcelain stays hygienic, resists crazing and handles commercial dishwashers and plate warmers far longer.",
+        ],
+      },
+      {
+        h2: "Comparing vitrified white porcelain tableware vs stoneware in daily service",
+        paragraphs: [
+          "When selecting between white porcelain tableware and stoneware for restaurants, banquet halls or retail assortments, compare water absorption, weight per stack and replacement continuity alongside unit price.",
+        ],
+        table: {
+          caption: "Vitrified porcelain vs stoneware for hospitality and wholesale programs",
+          headers: ["Performance metric", "Vitrified White Porcelain", "Commercial Stoneware"],
+          rows: [
+            ["Water absorption", "Very low (typically < 0.5%)", "Low to moderate (typically 1%–3% depending on firing)"],
+            ["Rim & impact resistance", "High; often paired with rolled/reinforced hotel rims", "Solid body feel, heavier stacks, slightly higher rim chip rate if dropped"],
+            ["Visual presentation", "Bright white backdrop that highlights food colors", "Warm, earthy tones; ideal for reactive and matte glazes"],
+            ["Best item formats", "Dinner plates, banquet deep plates, white cups & saucers", "Artisan pasta bowls, coffee mugs, casual retail dinnerware sets"],
+          ],
+        },
+      },
+      {
+        h2: "Specifying deep plates, white hotel ware and verifiable food-safety evidence",
+        paragraphs: [
+          "Modern restaurant menus rely heavily on deep plates (8.5\"–10.5\" coupe or rimmed pasta bowls) that handle both sauced mains and plated entrees while nesting cleanly in kitchen racks. Confirm rim profile, well depth and carton protection when sourcing deep plates in bulk.",
+          "Finally, always connect material claims to verifiable paperwork. JOZING publishes downloadable SGS (CANHG2307611901) and ZTS (ZTS23090909ZRCR1) food-contact reports showing tested samples and methods—use them as a reference point and confirm product-specific compliance for your exact order and destination port.",
         ],
       },
     ],

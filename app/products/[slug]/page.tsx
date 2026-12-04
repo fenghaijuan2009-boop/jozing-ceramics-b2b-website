@@ -74,7 +74,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           <p className="eyebrow">{isOem ? "OEM / ODM" : "READY STOCK"} · {product.code}</p><h1>{product.name}</h1>
           {product.tiers ? <div className="detail-prices"><h2>{product.priceLabel ?? "Tier pricing"}</h2>{product.tiers.map((tier) => <div key={tier.quantity}><strong>{tier.price}</strong><span>{tier.quantity}</span></div>)}</div> : null}
         <div className="product-quote-actions"><a className="btn primary" href={inquiryUrl}>Request a quote</a><a className="btn text" href={whatsappUrl} target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div>
-        <p className="product-intro">{product.type}. {isOem ? "Discuss customization, order quantity, sampling, packaging and production lead time with our team." : "Availability changes quickly; confirm current quantity, condition, packing and loading plan before ordering."}</p>
+        <p className="product-intro">{product.type.trim().replace(/\.$/, "")}. {isOem ? "Discuss customization, order quantity, sampling, packaging and production lead time with our team." : "Availability changes quickly; confirm current quantity, condition, packing and loading plan before ordering."}</p>
         {product.description ? <p className="product-description">{product.description}</p> : null}
         <dl className="spec-list">
           {!product.specificationsOnly ? <>
@@ -85,7 +85,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           <div><dt>Microwave safe</dt><dd>{product.microwaveSafe === true ? "Yes" : product.microwaveSafe === false ? "No" : "Confirm by item"}</dd></div><div><dt>Dishwasher safe</dt><dd>{product.dishwasherSafe === true ? "Yes" : product.dishwasherSafe === false ? "No" : "Confirm by item"}</dd></div><div><dt>OEM / ODM</dt><dd>{(isOem || product.oemOdm) ? "Supported" : "Subject to order quantity"}</dd></div>
           {product.certifications ? <div><dt>Compliance</dt><dd>{product.certifications}</dd></div> : null}{product.packagingOptions ? <div><dt>Packaging</dt><dd>{product.packagingOptions}</dd></div> : null}
           </> : null}
-          {product.specifications?.map(spec => <div key={spec.label}><dt>{spec.label}</dt><dd>{spec.value}</dd></div>)}
+          {product.specifications?.filter(spec => !/^alibaba product id$/i.test(spec.label)).map(spec => <div key={spec.label}><dt>{spec.label}</dt><dd>{spec.value}</dd></div>)}
         </dl>
         {oemBakewareCodes.includes(product.code) && <nav className="stock-buying-nav" aria-label="OEM bakeware category"><Link href="/oem-odm/bakeware/">OEM/ODM Ceramic Baking Dishes &amp; Pans →</Link></nav>}
         {!isOem && <nav className="stock-buying-nav" aria-label="Related ready-stock categories and comparison">

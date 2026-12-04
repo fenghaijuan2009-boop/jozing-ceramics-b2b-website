@@ -34,14 +34,44 @@ export default async function CategoryPage({ params }: Props) {
   const buying = buyingPages[category];
   const products = stockLots.filter(product => item.codes.includes(product.code));
   const itemListSchema = { "@context": "https://schema.org", "@type": "ItemList", name: `JOZING ${item.name}`, numberOfItems: products.length, itemListElement: products.map((product, index) => ({ "@type": "ListItem", position: index + 1, name: product.name, url: `https://www.jozing.com/products/${productSlug(product.name)}/` })) };
-  return <main><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} /><SiteHeader /><PageHero eyebrow="READY STOCK" title={buying ? buying.title.split(" | ")[0] : item.name} intro={buying?.intro ?? "Explore our selected ceramic stock lots. Confirm current availability and packing before ordering."} />
+  const breadcrumbSchema = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.jozing.com/" }, { "@type": "ListItem", position: 2, name: "Ready Stock", item: "https://www.jozing.com/stock/" }, { "@type": "ListItem", position: 3, name: item.name, item: `https://www.jozing.com/stock/${item.slug}/` }] };
+  const faqSchema = buying?.questions.length ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: buying.questions.map(({ question, answer }) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) } : null;
+  return <main>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
+    {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
+    <SiteHeader /><PageHero eyebrow="READY STOCK" title={buying ? buying.title.split(" | ")[0] : item.name} intro={buying?.intro ?? "Explore our selected ceramic stock lots. Confirm current availability and packing before ordering."} />
     <section className="shell stock-category-content">
       <p><Link href="/">Home</Link> / <Link href="/stock/">Ready Stock</Link> / {item.name}</p>
       {category === "hot-sale-by-ton-carton" && <p><Link href="/es/vajilla-por-tonelada/" hrefLang="es">Tableware by the ton (Spanish)</Link></p>}
-      {category === "dinner-set-tableware" && <p><Link href="/fr/vaisselle-professionnelle/" lang="fr">Vaisselle professionnelle en gros →</Link> · <Link href="/ar/restaurant-tableware/" lang="ar" dir="rtl">أواني مائدة للمطاعم بالجملة</Link></p>}
+      {category === "dinner-set-tableware" && <p><Link href="/fr/vaisselle-professionnelle/" lang="fr">Vaisselle professionnelle en gros →</Link> · <Link href="/ar/restaurant-tableware/" lang="ar" dir="rtl">أواني مائدة للمطاعم بالجملة</Link> · <Link href="/blog/what-is-crockery-b2b-wholesale-guide/">What is crockery? Wholesale guide →</Link></p>}
+      {category === "ceramic-mug-cup" && <p><Link href="/oem-odm/custom-ceramic-mugs/">Looking for private-label logos or custom Pantone mugs? Visit our Ceramic Mug Manufacturer page →</Link></p>}
       <ProcurementNav current={`/stock/${item.slug}/`} />{buying && <CatalogLink />}
       <CategoryBuyingChecklist category={item.slug} />
       {buying?.selections && <BuyingComparison category={item.name} sourcePath={`/stock/${item.slug}/`} title={buying.selections.title} description={buying.selections.description} products={buying.selections.codes.flatMap(code => { const product = products.find(p => p.code === code); return product ? [product] : []; })} />}
       {products.length ? <div className="product-grid">{products.map(product => <ProductCard key={product.code} item={product} category={item.slug} />)}</div> : <div className="category-empty"><h2>Ask for current options</h2><p>Products in this category have not yet been published. Contact us for current photos, specifications and availability.</p><a className="btn primary" href={`/contact/?product=${encodeURIComponent(item.name)}&source=${encodeURIComponent(`/stock/${item.slug}/`)}`}>Request this category</a></div>}
-    </section>{item.slug === "ceramic-mug-cup" && <MugLoadingPlan />}{buying && <section className="shell buying-guide" aria-labelledby="buying-heading"><h2 id="buying-heading">Buying {item.name.toLowerCase()} from JOZING</h2>{buying.questions.map(({question,answer}) => <article key={question}><h3>{question}</h3><p>{answer}</p></article>)}<div className="buying-links"><a href={`/guides/${buying.guide}/`}>{buying.guideLabel} →</a><a className="btn primary" href={`/contact/?product=${encodeURIComponent(item.name)}`}>Request availability & packing list</a></div></section>}<SiteFooter /></main>;
+    </section>
+    {item.slug === "ceramic-plates" && <section className="shell buying-comparison" aria-labelledby="plate-sizes-title">
+      <h2 id="plate-sizes-title">Standard wholesale ceramic plate sizes for catering, restaurants &amp; retail</h2>
+      <p>Use standard B2B plate dimensions to match place settings, rack clearance and carton volume before requesting bulk plate pricing.</p>
+      <div className="buying-table-scroll" role="region" aria-label="Wholesale ceramic plate size guide" tabIndex={0}>
+        <table>
+          <caption>Common wholesale ceramic plate diameters and hospitality uses</caption>
+          <thead><tr><th scope="col">Plate type</th><th scope="col">Standard diameter</th><th scope="col">Typical B2B applications</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Bread &amp; Butter / Side Plate</th><td>6&quot; – 6.5&quot; (15 – 16.5 cm)</td><td>Hotel bread service, tapas, coffee &amp; pastry sides</td></tr>
+            <tr><th scope="row">Dessert &amp; Appetizer Plate</th><td>7.5&quot; – 8.5&quot; (19 – 21.5 cm)</td><td>Dessert service, starters, cake &amp; salad courses</td></tr>
+            <tr><th scope="row">Deep Pasta / Coupe Plate</th><td>8.5&quot; – 10.5&quot; (21.5 – 26.5 cm)</td><td>Pasta, sauced entrees, grain bowls &amp; modern plating</td></tr>
+            <tr><th scope="row">Main Dinner Plate</th><td>10&quot; – 11&quot; (25.5 – 28 cm)</td><td>Restaurants, banquet catering, weddings &amp; retail sets</td></tr>
+            <tr><th scope="row">Charger / Show Plate</th><td>12&quot; – 13&quot; (30.5 – 33 cm)</td><td>Weddings, fine dining &amp; event rental inventories</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div className="buying-links">
+        <Link href="/blog/how-many-plates-does-a-restaurant-need/">Read full B2B plate sizing standards &amp; restaurant quantity formula →</Link>
+        <Link href="/stock/dinner-set-tableware/">Compare wholesale dinnerware sets →</Link>
+      </div>
+    </section>}
+    {item.slug === "ceramic-mug-cup" && <MugLoadingPlan />}
+    {buying && <section className="shell buying-guide" aria-labelledby="buying-heading"><h2 id="buying-heading">Buying {item.name.toLowerCase()} from JOZING</h2>{buying.questions.map(({question,answer}) => <article key={question}><h3>{question}</h3><p>{answer}</p></article>)}<div className="buying-links"><a href={`/guides/${buying.guide}/`}>{buying.guideLabel} →</a><a className="btn primary" href={`/contact/?product=${encodeURIComponent(item.name)}`}>Request availability &amp; packing list</a></div></section>}<SiteFooter /></main>;
 }

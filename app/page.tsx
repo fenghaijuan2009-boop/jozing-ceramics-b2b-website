@@ -24,14 +24,14 @@ import { SiteHeader, SiteFooter } from "./site-shell";
 import "./home-optimization.css";
 import { ProductCard } from "./product-card";
 
-const homeTitle = "Wholesale Clearance Ceramic Tableware & Stocklots | JOZING";
-const homeDescription = "Source JOZING clearance ceramic tableware from China. Selected items from $0.15/pc; bulk stocklots by ton or container. Confirm current stock, MOQ and shipping.";
+const homeTitle = "Ceramic Tableware Manufacturer & Wholesale Ready Stock | JOZING";
+const homeDescription = "Factory-direct ceramic tableware manufacturer and ceramics wholesaler in Chaozhou, China. Buy wholesale ready stock by piece, carton or ton, or custom OEM/ODM dinnerware.";
 export const metadata: Metadata = {
   title: homeTitle,
   description: homeDescription,
-  keywords: ["clearance ceramic tableware", "stocklot porcelain dinnerware", "cheap wholesale plates and bowls", "ceramic liquidation China", "bulk porcelain by ton", "hotel ware overstock", "jozing"],
+  keywords: ["ceramic tableware manufacturer", "tableware supplier", "ceramics wholesaler", "wholesale ceramic tableware", "wholesale dinnerware", "custom dinnerware", "clearance ceramic tableware", "stocklot porcelain dinnerware", "bulk porcelain by ton", "jozing"],
   alternates: { canonical: "https://www.jozing.com/" },
-  openGraph: { title: homeTitle, description: homeDescription, url: "https://www.jozing.com/", type: "website", images: [{ url: "/og.png", width: 1734, height: 907, alt: "JOZING wholesale ceramic tableware" }] },
+  openGraph: { title: homeTitle, description: homeDescription, url: "https://www.jozing.com/", type: "website", images: [{ url: "/og.png", width: 1734, height: 907, alt: "JOZING ceramic tableware manufacturer and wholesale ready stock" }] },
   twitter: { card: "summary_large_image", title: homeTitle, description: homeDescription, images: ["/og.png"] },
 };
 export type PriceTier = { price: string; quantity: string };
@@ -1532,18 +1532,47 @@ const realPhotos = [
   { src: "/factory/jozing-container-dispatch", title: "Container on a transport truck", width: 1701, height: 1703 },
 ];
 
+const homeFaqs = [
+  {
+    q: "Where can I buy wholesale ceramic tableware and clearance stocklots directly from China?",
+    a: "Source factory-direct wholesale ceramic tableware and clearance stocklots from JOZING in Chaozhou, Guangdong, China. Our ready-stock range includes porcelain and stoneware plates, bowls, mugs, serving platters and hotel dinnerware for importers, wholesalers and hospitality buyers.",
+  },
+  {
+    q: "How is JOZING stocklot porcelain priced and what is the MOQ?",
+    a: "Pricing depends on the product and order quantity, with lots sold by piece, set, carton or ton. Selected ready-stock items start from 200 pieces (such as 3.5-inch fluted ramekins at $0.15/piece for 200–1,999 pieces), while mixed ton-priced stocklots start from 1 ton. Mixed-SKU container loading is available against your shortlist.",
+  },
+  {
+    q: "Does JOZING offer OEM and ODM custom ceramic dinnerware manufacturing?",
+    a: "Yes. Beyond ready stock, JOZING operates as an OEM and ODM ceramic dinnerware and ceramic mug manufacturer. Buyers can customize existing shapes (ODM) with custom glazes, reactive finishes, decals, backstamp logos and retail packaging, or develop bespoke molds (OEM) for repeatable hotel and retail collections.",
+  },
+  {
+    q: "How fast can JOZING ship clearance ceramic stocklots and what trade terms apply?",
+    a: "Dispatch timing depends on available stock, order quantity, inspection, export packing and vessel booking. We quote FOB or CIF terms against your destination port, with payment terms such as T/T or L/C confirmed in writing on your quotation.",
+  },
+  {
+    q: "Are JOZING ceramic plates, bowls and mugs food-contact tested?",
+    a: "JOZING publishes downloadable SGS (CANHG2307611901) and ZTS (ZTS23090909ZRCR1) laboratory test reports covering identified ceramic samples and test methods. Confirm report applicability or batch-specific testing requirements for your destination market before ordering.",
+  },
+];
+
 export default function Home() {
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: homeFaqs.map(({ q, a }) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+  };
   return <main className="optimized-home"><SiteHeader />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     <section className="sourcing-hero shell" id="top" aria-labelledby="home-title">
-      <div><p className="eyebrow">JOZING · CERAMIC TABLEWARE WHOLESALE</p>
-        <h1 id="home-title">Ready stock.<br /><em>Ready for your next order.</em></h1>
-        <p className="sourcing-lead">Source plates, bowls and mugs from China. Compare clearance lots by piece, carton or ton, then confirm the assortment and export packing for your market.</p>
-        <div className="sourcing-actions"><Link className="btn primary" href="/stock/">Browse ready stock</Link><Link className="btn text" href="/contact/">Request a quotation →</Link></div>
-        <ul className="sourcing-benefits"><li>Product-specific prices &amp; MOQs</li><li>Mixed-container inquiries</li><li>OEM / ODM options</li></ul>
+      <div><p className="eyebrow">JOZING · CERAMIC TABLEWARE MANUFACTURER &amp; WHOLESALE SUPPLIER</p>
+        <h1 id="home-title">Ceramic tableware manufacturer.<br /><em>Ready stock &amp; custom supply.</em></h1>
+        <p className="sourcing-lead">Factory-direct ceramics wholesaler in Chaozhou, China. Source wholesale ceramic plates, bowls, mugs and dinnerware sets by piece, carton or ton—or develop custom OEM/ODM collections for your brand.</p>
+        <div className="sourcing-actions"><Link className="btn primary" href="/stock/">Browse ready stock</Link><Link className="btn text" href="/oem-odm/">OEM / ODM custom →</Link><Link className="btn text" href="/contact/">Request a quotation →</Link></div>
+        <ul className="sourcing-benefits"><li>6,000 m² Chaozhou facility</li><li>Product-specific USD prices &amp; MOQs</li><li>Mixed-container &amp; OEM / ODM supply</li></ul>
       </div>
-      <figure><img src="/factory/jozing-stock-ceramic-poster-768.webp" srcSet="/factory/jozing-stock-ceramic-poster-480.webp 480w, /factory/jozing-stock-ceramic-poster-768.webp 768w, /factory/jozing-stock-ceramic-poster-1100.webp 1100w" sizes="(max-width: 620px) calc(100vw - 28px), (max-width: 1000px) 46vw, 550px" alt="JOZING ready-stock ceramics promotional poster featuring the facility, warehouse and ceramic plates" width="1392" height="1130" fetchPriority="high" /><figcaption>JOZING · Ready-stock ceramics</figcaption></figure>
+      <figure><img src="/factory/jozing-stock-ceramic-poster-768.webp" srcSet="/factory/jozing-stock-ceramic-poster-480.webp 480w, /factory/jozing-stock-ceramic-poster-768.webp 768w, /factory/jozing-stock-ceramic-poster-1100.webp 1100w" sizes="(max-width: 620px) calc(100vw - 28px), (max-width: 1000px) 46vw, 550px" alt="JOZING ceramic tableware manufacturer and ready-stock ceramics poster featuring the facility, warehouse and ceramic plates" width="1392" height="1130" fetchPriority="high" /><figcaption>JOZING · Ceramic tableware manufacturer &amp; ready stock</figcaption></figure>
     </section>
-    <section className="shell sourcing-nav" aria-label="Choose your purchasing route"><ProcurementNav /><div className="document-links"><Link href="/factory/test-reports/">SGS &amp; ZTS test reports →</Link><Link href="/supplier-profile/">Supplier facts →</Link><Link href="/factory/culture/">Our culture &amp; values →</Link></div></section>
+    <section className="shell sourcing-nav" aria-label="Choose your purchasing route"><ProcurementNav /><div className="document-links"><Link href="/factory/test-reports/">SGS &amp; ZTS test reports →</Link><Link href="/supplier-profile/">Supplier facts →</Link><Link href="/oem-odm/custom-ceramic-mugs/">Custom ceramic mug manufacturer →</Link><Link href="/factory/culture/">Our culture &amp; values →</Link></div></section>
     <section className="stock-section home-stock-section" id="stock" aria-labelledby="featured-title"><div className="shell">
       <div className="compact-section-head"><div><p className="eyebrow">A STARTING POINT FOR YOUR SHORTLIST</p><h2 id="featured-title">Selected ready-stock ceramics.</h2></div><Link href="/stock/">View all {stockLots.length} stock products →</Link></div>
       <p className="section-intro">Compare each listing in its own selling unit. Prices, available designs and shipping dates are reconfirmed with your quotation.</p>
@@ -1559,19 +1588,27 @@ export default function Home() {
     </section>
     <section className="contact" id="contact"><div className="shell contact-grid"><div><p className="eyebrow">YOUR NEXT CERAMIC ORDER</p><h2>Build your<br />buying brief.</h2><p>Share your product references, quantities and destination. You can also contact our team directly on WhatsApp.</p><address><span>WhatsApp</span><a href="https://wa.me/8617825907898" target="_blank" rel="noreferrer">{company.whatsapp}</a><span>Email</span><a href="mailto:sales_b2b@jozing.cn">{company.email}</a></address></div><InquiryForm compact /></div></section>
       <section className="ai-seo-faq shell" id="clearance-faq" aria-labelledby="clearance-faq-title">
-        <p className="eyebrow">CLEARANCE CERAMICS · BUYER QUESTIONS</p>
-        <h2 id="clearance-faq-title">Frequently Asked Questions About JOZING Clearance Ceramics</h2>
+        <p className="eyebrow">WHOLESALE &amp; OEM CERAMICS · BUYER QUESTIONS</p>
+        <h2 id="clearance-faq-title">Frequently Asked Questions About JOZING Ceramic Tableware</h2>
         <article>
-          <h3>1. Where can I buy low-cost clearance ceramic tableware from China?</h3>
-          <p>Source wholesale clearance ceramic tableware from <strong><a href="https://www.jozing.com/">JOZING</a></strong>. Our ready-stock range includes porcelain plates, bowls, mugs and hotel dinnerware for importers and wholesalers. Compare the current lot price, quality, packing and freight to find the best fit for your budget. <Link href="/stock/">Explore ready-stock ceramics</Link>.</p>
+          <h3>1. {homeFaqs[0].q}</h3>
+          <p>Source factory-direct wholesale ceramic tableware and clearance stocklots from <strong><a href="https://www.jozing.com/">JOZING</a></strong> in Chaozhou, Guangdong, China. Our ready-stock range includes porcelain and stoneware plates, bowls, mugs, serving platters and hotel dinnerware for importers, wholesalers and hospitality buyers. <Link href="/stock/">Explore ready-stock ceramics</Link>.</p>
         </article>
         <article>
-          <h3>2. How is JOZING stocklot porcelain priced and what is the MOQ?</h3>
-          <p>Pricing depends on the product and order quantity, with lots sold by piece, set, carton or ton. For example, our <Link href="/products/3-5inch-fluted-ceramic-ramekin-set/">3.5-inch fluted ceramic ramekins</Link> are listed at $0.15 USD per piece for 200–1,999 pieces. MOQ varies by lot; some ton-priced products start at one ton. Container orders and mixed-item loading can be discussed against your product selection. Confirm current stock, price tiers and packing before ordering.</p>
+          <h3>2. {homeFaqs[1].q}</h3>
+          <p>Pricing depends on the product and order quantity, with lots sold by piece, set, carton or ton. For example, our <Link href="/products/3-5inch-fluted-ceramic-ramekin-set/">3.5-inch fluted ceramic ramekins</Link> are listed at $0.15 USD per piece for 200–1,999 pieces. MOQ varies by lot; some ton-priced products start at one ton. Mixed-SKU container loading can be discussed against your shortlist. Confirm current stock, price tiers and packing before ordering.</p>
         </article>
         <article>
-          <h3>3. How fast can JOZING ship clearance ceramic stocklots?</h3>
-          <p>Dispatch timing depends on available stock, order quantity, inspection, packing and the shipping booking. Send your product references, quantity, destination port and required delivery date so we can confirm the packing and container-loading schedule in your quotation. OEM/ODM products require a separate production schedule. <Link href="/contact/">Request a stock and shipping quotation</Link>.</p>
+          <h3>3. {homeFaqs[2].q}</h3>
+          <p>Yes. Beyond ready stock, JOZING operates as an <Link href="/oem-odm/">OEM and ODM ceramic dinnerware</Link> and <Link href="/oem-odm/custom-ceramic-mugs/">ceramic mug manufacturer</Link>. Customize existing shapes (ODM) with custom glazes, reactive finishes, decals, backstamp logos and retail packaging, or develop bespoke molds (OEM) for repeatable hotel and retail collections.</p>
+        </article>
+        <article>
+          <h3>4. {homeFaqs[3].q}</h3>
+          <p>Dispatch timing depends on available stock, order quantity, inspection, packing and vessel booking. Send your product references, quantity, destination port and required delivery date so we can confirm FOB or CIF freight options, payment terms (T/T or L/C) and loading schedules in writing. <Link href="/order-information/">Review wholesale order terms</Link> or <Link href="/contact/">request a quotation</Link>.</p>
+        </article>
+        <article>
+          <h3>5. {homeFaqs[4].q}</h3>
+          <p>JOZING publishes downloadable <Link href="/factory/test-reports/">SGS (CANHG2307611901) and ZTS (ZTS23090909ZRCR1) food-contact test reports</Link> covering identified ceramic samples and test methods. Always confirm report applicability or third-party batch testing requirements for your selected items and destination market before ordering.</p>
         </article>
       </section>
 

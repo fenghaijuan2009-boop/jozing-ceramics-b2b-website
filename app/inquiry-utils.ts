@@ -1,5 +1,5 @@
 export const purchaseTypes = ["Ready stock", "OEM / ODM", "Mixed container", "Not sure yet"] as const;
-const sourcePaths = ["/", "/stock/", "/stock/ceramic-plates/", "/stock/dinner-set-tableware/", "/stock/ceramic-mug-cup/", "/stock/hot-sale-by-ton-carton/", "/oem-odm/", "/contact/", "/es/vajilla-por-tonelada/", "/fr/vaisselle-professionnelle/", "/ar/restaurant-tableware/"];
+const sourcePaths = ["/", "/stock/", "/stock/ceramic-plates/", "/stock/dinner-set-tableware/", "/stock/ceramic-mug-cup/", "/stock/hot-sale-by-ton-carton/", "/oem-odm/", "/oem-odm/bakeware/", "/oem-odm/custom-ceramic-mugs/", "/contact/", "/es/vajilla-por-tonelada/", "/fr/vaisselle-professionnelle/", "/ar/restaurant-tableware/"];
 // Only published routes, never query strings or contact details.
 export function safeSourcePath(value: string | null): string | null {
   if (!value) return null;
@@ -15,7 +15,7 @@ export function procurementGroup(path: string): string {
   if (path === "/stock/ceramic-plates/") return "plates";
   if (path === "/stock/dinner-set-tableware/" || path === "/fr/vaisselle-professionnelle/" || path === "/ar/restaurant-tableware/") return "dinnerware";
   if (path === "/stock/ceramic-mug-cup/") return "mugs";
-  if (path === "/oem-odm/") return "oem";
+  if (path.startsWith("/oem-odm/")) return "oem";
   if (path.startsWith("/products/")) return "product";
   if (path.startsWith("/stock/")) return "stock";
   return path === "/" ? "home" : "other";

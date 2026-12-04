@@ -5,10 +5,14 @@ import { SiteFooter, SiteHeader } from "../site-shell";
 import styles from "./catalog.module.css";
 
 const pdf = "/JOZING-Stock-Ceramic-Catalog-2026.pdf";
+const catalogTitle = "Download Wholesale Ceramic Tableware PDF Catalog | JOZING";
+const catalogDescription = "View or download the 93-page 2026 JOZING wholesale ceramic tableware PDF catalog and price list. Send your selected product codes and quantities for a factory quotation.";
 export const metadata: Metadata = {
-  title: "Product Catalog & Prices | JOZING Ceramics",
-  description: "View or download the 93-page JOZING ceramic product catalog and price list. Share your selected products and quantities to confirm availability and a quotation.",
+  title: catalogTitle,
+  description: catalogDescription,
   alternates: { canonical: "https://www.jozing.com/guides/" },
+  openGraph: { title: catalogTitle, description: catalogDescription, url: "https://www.jozing.com/guides/", type: "website", images: [{ url: "/catalog/jozing-product-catalog-2026-cover.webp", width: 778, height: 1100, alt: "2026 JOZING Wholesale Ceramic Tableware PDF Catalog" }] },
+  twitter: { card: "summary_large_image", title: catalogTitle, description: catalogDescription, images: ["/catalog/jozing-product-catalog-2026-cover.webp"] },
 };
 
 export default function ProductCatalogPage() {
