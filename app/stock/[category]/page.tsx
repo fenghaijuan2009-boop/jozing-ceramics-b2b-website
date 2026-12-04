@@ -37,7 +37,7 @@ export default async function CategoryPage({ params }: Props) {
   return <main><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} /><SiteHeader /><PageHero eyebrow="READY STOCK" title={buying ? buying.title.split(" | ")[0] : item.name} intro={buying?.intro ?? "Explore our selected ceramic stock lots. Confirm current availability and packing before ordering."} />
     <section className="shell stock-category-content">
       <p><Link href="/">Home</Link> / <Link href="/stock/">Ready Stock</Link> / {item.name}</p>
-      {category === "hot-sale-by-ton-carton" && <p><Link href="/es/vajilla-por-tonelada/" lang="es">Ver lotes de vajilla por tonelada →</Link></p>}
+      {category === "hot-sale-by-ton-carton" && <p><Link href="/es/vajilla-por-tonelada/" hrefLang="es">Tableware by the ton (Spanish)</Link></p>}
       {category === "dinner-set-tableware" && <p><Link href="/fr/vaisselle-professionnelle/" lang="fr">Vaisselle professionnelle en gros →</Link> · <Link href="/ar/restaurant-tableware/" lang="ar" dir="rtl">أواني مائدة للمطاعم بالجملة</Link></p>}
       <ProcurementNav current={`/stock/${item.slug}/`} />{buying && <CatalogLink />}
       <CategoryBuyingChecklist category={item.slug} />

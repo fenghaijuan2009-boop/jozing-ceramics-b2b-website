@@ -10,5 +10,5 @@ const notes: Record<string, { title: string; points: string[] }> = {
 export function ProductBuyingNotes({ code }: { code: string }) {
   const note = notes[code];
   if (!note) return null;
-  return <section className="shell category-purchase-plan"><p className="eyebrow">PRODUCT-SPECIFIC BUYING NOTES</p><h2>{note.title}</h2>{note.points.map(point => <p className="section-intro" key={point}>{point}</p>)}<nav className="purchase-reading" aria-label="Check your order"><Link href="/guides/ceramic-container-loading-guide/">Packing &amp; shipment planning →</Link><Link href="/factory/test-reports/">Check laboratory report applicability →</Link><Link href="/stock/catalog/">Compare the full stock catalogue →</Link></nav></section>;
+  return <section className="shell category-purchase-plan"><p className="eyebrow">PRODUCT-SPECIFIC BUYING NOTES</p><h2>{note.title}</h2>{note.points.map(point => <p className="section-intro" key={point}>{point}</p>)}<nav className="purchase-reading" aria-label="Check your order"><Link href="/guides/ceramic-container-loading-guide/">Packing &amp; shipment planning →</Link><Link href="/factory/test-reports/">Check laboratory report applicability →</Link><Link href="/stock/catalog/">Compare the full stock catalog →</Link></nav></section>;
 }

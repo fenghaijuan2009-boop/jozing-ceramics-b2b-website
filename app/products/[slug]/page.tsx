@@ -105,11 +105,11 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
       <div className="related-products-head"><div><p className="eyebrow">KEEP EXPLORING</p><h2 id="related-products-title">More {categoryName.toLowerCase()} products</h2></div><Link href={categoryUrl}>View all {categoryName} →</Link></div>
       <div className="related-products-grid">{relatedProducts.map((item) => <article key={item.code}>
         <Link className="related-products-image" href={`/products/${productSlug(item.name)}/`}><Image src={item.image} alt={item.name} width={600} height={600} sizes="(max-width: 620px) 100vw, (max-width: 900px) 50vw, 33vw" /></Link>
-        <div><small>{item.code}</small><h3><Link href={`/products/${productSlug(item.name)}/`}>{item.name}</Link></h3><p>{item.type}</p></div>
+        <div><small>{item.code}</small><h3><Link href={`/products/${productSlug(item.name)}/`}>{item.name}</Link></h3></div>
       </article>)}</div>
     </section>
     <section className="product-evidence"><div className="shell"><h2>Information buyers should confirm</h2><div className="evidence-grid"><article><b>01</b><h3>{isOem ? "Custom design" : "Current lot"}</h3><p>{isOem ? "Confirm shape, decoration, logo, sample requirements and production lead time." : "Ask for dated photos, available quantity and the exact assortment included."}</p></article><article><b>02</b><h3>Packing list</h3><p>Confirm pieces per carton, carton dimensions, gross weight and CBM.</p></article><article><b>03</b><h3>Quality standard</h3><p>Agree inspection criteria, acceptable variation and compliance documents for your market.</p></article></div></div></section>
-    <section className="page-cta"><div className="shell"><p className="eyebrow">BUY WITH CURRENT INFORMATION</p><h2>{isOem ? "Discuss your custom collection and production plan." : "Request the latest packing list and availability."}</h2><div><a className="btn primary" href={inquiryUrl}>Contact JOZING</a><Link className="btn text" href="/guides">Read buyer guides →</Link></div></div></section>
+    <section className="page-cta"><div className="shell"><p className="eyebrow">BUY WITH CURRENT INFORMATION</p><h2>{isOem ? "Discuss your custom collection and production plan." : "Request the latest packing list and availability."}</h2><div><a className="btn primary" href={inquiryUrl}>Contact JOZING</a><Link className="btn text" href="/knowledge-base/">Read buyer guides →</Link></div></div></section>
     <SiteFooter />
   </main>;
 }

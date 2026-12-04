@@ -39,7 +39,7 @@ export function GET() {
       ].join("\n\n")),
       (guide.relatedLinks ?? []).map(link => `- [${link.label}](${origin}${link.href})`).join("\n"),
     ].join("\n\n")),
-    "## Published product catalogue",
+    "## Published product catalog",
     `Source: ${origin}/stock/catalog/\n\nThe following ${allProducts.length} listings reproduce public product-page information, including ready-stock and OEM/ODM listings. These are published offer references, not a live inventory feed or a binding quotation. Selling unit, quantity tier, packing, dispatch timing and availability must be confirmed for the actual order. Missing information has not been inferred. No report applies to every listing by default.`,
     ...allProducts.map(product => [
       `### ${product.name}`,

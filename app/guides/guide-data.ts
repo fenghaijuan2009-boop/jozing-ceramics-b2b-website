@@ -256,7 +256,7 @@ export const guides: Guide[] = baseGuides.map(guide => {
   const current = update ? {
     ...guide, published: guide.updated, updated: "2026-09-12",
     sections: [...guide.sections, ...update.sections],
-    relatedLinks: [...(update.relatedLinks ?? []), { href: "/stock/catalog/", label: "Download the Ready Stock procurement catalogue & calculate carton volume" }],
+    relatedLinks: [...(update.relatedLinks ?? []), { href: "/stock/catalog/", label: "Download the Ready Stock procurement catalog & calculate carton volume" }],
   } : guide;
   const evidence = evidenceGuideUpdates[guide.slug];
   return evidence ? {

@@ -32,7 +32,7 @@ export default function ProductCatalogPage() {
     <section className={`shell ${styles.catalog}`}>
       <div className={styles.copy}>
         <p className="eyebrow">JOZING CERAMICS</p>
-        <h1>Product Catalog</h1>
+        <h1>Product Catalog (PDF)</h1>
         <p className={styles.intro}>Explore our ceramic collection and price list.</p>
         <p>Browse the catalog, save your preferred product codes and send us your quantities and destination port for a quotation.</p>
         <p className={styles.details}>2026 edition · 93 pages · PDF · 28.7 MB</p>

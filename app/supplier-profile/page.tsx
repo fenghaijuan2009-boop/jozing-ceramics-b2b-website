@@ -46,7 +46,7 @@ export default function SupplierProfilePage() {
       <dl className="spec-list">{supplierFacts.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
       <h2>What JOZING supplies</h2>
       <p>JOZING supplies ceramic and porcelain tableware including plates, bowls, mugs, cup-and-saucer sets, dinnerware sets, bakeware, serving dishes and mixed stock lots. Individual product pages provide representative offer information; the ready-stock page is the correct place to request the current dated availability list.</p>
-      <ul><li><Link href="/stock/">Request today&apos;s ready-stock list</Link></li><li><Link href="/oem-odm/">Review OEM/ODM capabilities</Link></li><li><Link href="/guides/">Read ceramic sourcing guides</Link></li></ul>
+      <ul><li><Link href="/stock/">Request today&apos;s ready-stock list</Link></li><li><Link href="/oem-odm/">Review OEM/ODM capabilities</Link></li><li><Link href="/knowledge-base/">Read ceramic sourcing guides</Link></li></ul>
       <section id="laboratory-reports">
         <h2>Original laboratory reports and their scope</h2>
         <p>{reportScope}</p>

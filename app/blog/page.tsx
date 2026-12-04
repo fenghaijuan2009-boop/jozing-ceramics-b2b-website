@@ -33,7 +33,7 @@ export default function BlogPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <SiteHeader />
       <PageHero
-        eyebrow="BUYING GUIDES"
+        eyebrow="JOZING BLOG"
         title="Source ceramic tableware with confidence."
         intro="Practical guides for importers, wholesalers and hospitality buyers — written by our export team, grounded in how B2B ceramic sourcing actually works."
       />

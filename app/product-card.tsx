@@ -17,7 +17,7 @@ export function ProductCard({ item, category, children, imageSizes = "(max-width
                 </a>
               </div>
               <div className="home-stock-priced-copy">
-                <h2><Link href={"/products/" + productSlug(item.name)} prefetch={false}>{item.type.toLowerCase()}</Link></h2>
+                <h2><Link href={"/products/" + productSlug(item.name)} prefetch={false}>{item.name}</Link></h2>
                 <div className="home-stock-prices" aria-label={`${item.name} prices`}>
                   <span>{item.priceLabel ?? item.pack}</span>
                   {item.tiers?.map((tier) => <div key={tier.quantity}><strong>{tier.price}</strong>{" "}<small>{tier.quantity}</small></div>)}
