@@ -91,26 +91,27 @@ export const oct19StockProducts: StockLot[] = [
     "name": "Wholesale 3-Piece Ribbed Ceramic Dinnerware Set With Two-Tone Glaze",
     "type": "Three-Piece Nesting Ceramic Bowl And Plate Set",
     "pack": "Sold by set",
-    "stock": "100 sets",
+    "stock": "1,000 sets",
+    "priceLayout": "columns",
     "priceLabel": "Price / set",
     "material": "Ceramic / porcelain",
     "colors": "White, Chocolate and Warm Beige",
     "size": "15 cm bowl; 21 cm plate; 27.5 cm plate",
     "tiers": [
       {
-        "price": "$2.69",
-        "quantity": "100–1,999 sets"
+        "price": "$3.80",
+        "quantity": "1,000–4,999 sets"
       },
       {
-        "price": "$2.54",
-        "quantity": "2,000–4,999 sets"
+        "price": "$3.70",
+        "quantity": "5,000–9,999 sets"
       },
       {
-        "price": "$2.24",
-        "quantity": "≥5,000 sets"
+        "price": "$3.50",
+        "quantity": "≥10,000 sets"
       }
     ],
-    "description": "A nesting three-piece ceramic dinnerware set with a deep bowl, a shallow plate and a larger round plate. Ribbed outer walls and a smooth two-tone glazed interior create a coordinated look for hotel, restaurant and home dining. Available in White, Chocolate and Warm Beige. Sold by set with a 100-set starting MOQ; confirm current colors, dimensions and export packing before ordering.",
+    "description": "A nesting three-piece ceramic dinnerware set with a deep bowl, a shallow plate and a larger round plate. Ribbed outer walls and a smooth two-tone glazed interior create a coordinated look for hotel, restaurant and home dining. Available in White, Chocolate and Warm Beige. Sold by set with a 1,000-set starting MOQ; confirm current colors, dimensions and export packing before ordering.",
     "code": "JZ-A1601758727785",
     "image": "/products/oct19-1601758727785/main-01.webp",
     "gallery": [
@@ -138,7 +139,7 @@ export const oct19StockProducts: StockLot[] = [
       },
       {
         "label": "Starting MOQ",
-        "value": "100 sets"
+        "value": "1,000 sets"
       },
       {
         "label": "Model number",

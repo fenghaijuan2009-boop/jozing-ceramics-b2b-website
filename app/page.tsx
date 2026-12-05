@@ -45,6 +45,7 @@ export type StockLot = {
   gallery?: string[];
   tiers?: PriceTier[];
   priceLabel?: string;
+  priceLayout?: "columns";
   material?: string;
   size?: string;
   capacity?: string;

@@ -4,7 +4,7 @@ import type { StockLot } from "./page";
 import { productSlug } from "./product-utils";
 import cardImages from "./card-images.json";
 
-type CardItem = Pick<StockLot, "code" | "name" | "type" | "image" | "priceLabel" | "pack" | "tiers">;
+type CardItem = Pick<StockLot, "code" | "name" | "type" | "image" | "priceLabel" | "priceLayout" | "pack" | "tiers">;
 export function ProductCard({ item, category, children, imageSizes = "(max-width: 620px) 90vw, (max-width: 980px) 45vw, 300px" }: { item: CardItem; category?: string; children?: ReactNode; imageSizes?: string }) {
   const image = (cardImages as Record<string, { "360": string; "720": string }>)[item.image];
   return (<article className="home-stock-tile home-stock-priced">
@@ -18,7 +18,7 @@ export function ProductCard({ item, category, children, imageSizes = "(max-width
               </div>
               <div className="home-stock-priced-copy">
                 <h2><Link href={"/products/" + productSlug(item.name)} prefetch={false}>{item.name}</Link></h2>
-                <div className="home-stock-prices" aria-label={`${item.name} prices`}>
+                <div className="home-stock-prices" data-price-layout={item.priceLayout} aria-label={`${item.name} prices`}>
                   <span>{item.priceLabel ?? item.pack}</span>
                   {item.tiers?.map((tier) => <div key={tier.quantity}><strong>{tier.price}</strong>{" "}<small>{tier.quantity}</small></div>)}
                   {!item.tiers?.length && <p>Request a quote</p>}

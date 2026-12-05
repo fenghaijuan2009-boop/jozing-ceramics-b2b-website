@@ -335,3 +335,22 @@ body{background:#fbfaf6;color:#0d2b22}.topbar{background:#071e18;color:#d8e5df;b
     margin: 0 8px; padding: 4px; box-shadow: none;
   }
 }
+
+/* Price per set above each wholesale quantity range. */
+[data-price-layout="columns"] {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+[data-price-layout="columns"] > :first-child { grid-column: 1 / -1; }
+[data-price-layout="columns"] > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 4px;
+  padding: 0;
+  border: 0;
+}
+[data-price-layout="columns"] strong { font-size: clamp(18px, 2vw, 24px); }
+[data-price-layout="columns"] small { text-align: left; }
