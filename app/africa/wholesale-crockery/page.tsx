@@ -294,16 +294,16 @@ export default function AfricaWholesaleCrockeryPage() {
           </Link>
           <nav className={styles.navLinks} aria-label="African market hubs">
             <Link href={pagePath} aria-current="page">
-              English (Africa)
+              Africa Hub
             </Link>
+            <Link href="/africa/south-africa-wholesale-crockery/">South Africa</Link>
+            <Link href="/africa/nigeria-wholesale-ceramic-plates/">Nigeria &amp; Ghana</Link>
             <Link href="/fr/vaisselle-professionnelle/" lang="fr">
-              Français (Afrique de l&apos;Ouest &amp; RDC)
+              Français (Afrique)
             </Link>
             <Link href="/pt/louca-por-grosso-angola/" lang="pt">
               Português (Angola)
             </Link>
-            <Link href="/stock/ceramic-plates/">Bulk Plates</Link>
-            <Link href="/stock/hot-sale-by-ton-carton/">Stocklots by Ton</Link>
           </nav>
           <a href="#quote" className={styles.navCta}>
             Get FOB / CIF Quote ↗

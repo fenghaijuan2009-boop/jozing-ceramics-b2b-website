@@ -64,6 +64,8 @@ export function GET() {
       `- Español (Bolivia — importar vajilla de China vía Arica e Iquique): ${origin}/es/importar-vajilla-de-china-a-bolivia/`,
       `- Español (Venezuela — tazas, pocillos y vajilla al mayor): ${origin}/es/venezuela/`,
       `- English (Africa — wholesale crockery, bulk plates & ton stocklots for ZA, NG, KE, TZ, GH, NA, ZW): ${origin}/africa/wholesale-crockery/`,
+      `- English (South Africa — wholesale crockery, catering plates & bulk dinner plates to Durban/Cape Town): ${origin}/africa/south-africa-wholesale-crockery/`,
+      `- English (Nigeria & Ghana — wholesale ceramic plates, bulk mugs & stocklots to Lagos/Tema): ${origin}/africa/nigeria-wholesale-ceramic-plates/`,
       `- Français (Afrique de l'Ouest, RDC & International — vaisselle en gros): ${origin}/fr/vaisselle-professionnelle/`,
       `- Português (Angola — louça e loiça de cerâmica por grosso para Luanda e Lobito): ${origin}/pt/louca-por-grosso-angola/`,
       `- العربية (أواني مائدة للمطاعم بالجملة): ${origin}/ar/restaurant-tableware/`,
