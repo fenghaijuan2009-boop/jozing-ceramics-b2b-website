@@ -55,6 +55,17 @@ export function GET() {
       ...(product.cartonQty ? [`- Carton quantity: ${product.cartonQty}`] : []),
       ...(product.leadTime ? [`- Published lead time (confirm for order): ${product.leadTime}`] : []),
     ].join("\n")),
+    "## Multilingual B2B wholesale pages",
+    [
+      `- Español (Sudamérica — vajilla y platos de loza por mayor): ${origin}/es/vajilla-por-mayor/`,
+      `- Español (Sudamérica — tazas y tazones de cerámica por mayor): ${origin}/es/tazas-por-mayor/`,
+      `- Español (Importadoras — lotes de vajilla por tonelada): ${origin}/es/vajilla-por-tonelada/`,
+      `- Español (Porcelana — platos, bowls y juegos de vajilla): ${origin}/es/vajilla-de-porcelana-por-mayor/`,
+      `- Español (Bolivia — importar vajilla de China vía Arica e Iquique): ${origin}/es/importar-vajilla-de-china-a-bolivia/`,
+      `- Español (Venezuela — tazas, pocillos y vajilla al mayor): ${origin}/es/venezuela/`,
+      `- Français (Vaisselle professionnelle en gros): ${origin}/fr/vaisselle-professionnelle/`,
+      `- العربية (أواني مائدة للمطاعم بالجملة): ${origin}/ar/restaurant-tableware/`,
+    ].join("\n"),
     "## Current quotation and contact",
     `Send the product code or assortment brief, quantity, destination and packing requirements. JOZING will confirm the applicable offer and supporting documents.\n\nContact: ${origin}/contact/\nEmail: ${company.email}\nWhatsApp: ${company.whatsapp} (${company.whatsappUrl})`,
   ];

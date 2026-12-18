@@ -1,8 +1,8 @@
 export type BuyingPage = { title: string; description: string; intro: string; questions: { question: string; answer: string }[]; guide: string; guideLabel: string; selections?: { title: string; description: string; codes: string[] } };
 export const buyingPages: Record<string, BuyingPage> = {
   "ceramic-plates": {
-    title: "Wholesale Ceramic Plates in Bulk | Dinner & Catering Plates | JOZING",
-    description: "Buy wholesale ceramic plates and dinnerware plates wholesale from China. Bulk dinner, salad, dessert & catering plates by piece, set or ton. Request packing lists & quotes.",
+    title: "Wholesale Ceramic Plates | Bulk Dinner & Catering | JOZING",
+    description: "Buy wholesale ceramic plates and bulk dinnerware plates from China. Dinner, salad, dessert & catering plates by piece, set or ton. Request quotes & packing.",
     intro: "Sourcing wholesale plates and bulk ceramic plates for catering, weddings, restaurants or retail distribution? Compare dinnerware plates wholesale across round, square and serving silhouettes, confirm usable diameters from 6\" side plates to 12\" chargers, and request current photos, carton CBM and mixed-container loading plans.",
     selections: { title: "Choose a plate shape and selling unit", description: "Compare a round white dinner plate, a two-piece plate set and white square plates. Listed prices and minimums apply to the selected product, not every plate in this category.", codes: ["JZ-A11000036994605", "2026082901", "JZ-A1601791464547"] },
     questions: [
@@ -45,7 +45,7 @@ export const buyingPages: Record<string, BuyingPage> = {
   "ceramic-mug-cup": {
     selections: { title: "Compare wholesale mugs: prices, MOQ and carton specifications", description: "Compare white coffee mugs, colorful textured mugs and novelty assortments. Prices and minimum orders apply to each individual listing; confirm the actual designs and packing before ordering.", codes: ["STOCK · 09", "STOCK · 10", "JZ-A1601655571782"] },
     title: "Wholesale Ceramic Mugs & Cups Supplier | Bulk Mugs | JOZING",
-    description: "Direct ceramic mug supplier in China. Bulk buy ceramic coffee mugs, stoneware cups & wholesale mugs from 200 pcs MOQ. Compare prices, carton packing & container loading.",
+    description: "Direct ceramic mug supplier in China. Bulk buy coffee mugs, stoneware cups & wholesale mugs from 200 pcs MOQ. Compare prices, packing & container loading.",
     intro: "Source ceramic mugs wholesale directly from a Chaozhou ceramic mug supplier. Whether you need to bulk buy mugs for café service, corporate gifts or retail shelves, compare textured 300–350 ml mugs from 200 pieces alongside 12oz white coffee mug lots and novelty assortments from 1,000 pieces. Need private-label logos or Pantone glazes? Explore our OEM ceramic mug manufacturing.",
     questions: [
       { question: "What is the MOQ for bulk mugs?", answer: "MOQ depends on the product and assortment. The listed white mug collection and novelty mug assortment start at 1,000 pieces each. This is not a category-wide minimum. Confirm the MOQ per design, available mix and packing before placing a wholesale ceramic mug order." },

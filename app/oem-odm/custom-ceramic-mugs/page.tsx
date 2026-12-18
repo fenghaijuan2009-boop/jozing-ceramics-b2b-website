@@ -7,7 +7,7 @@ import { productSlug } from "../../product-utils";
 import { PageHero, SiteFooter, SiteHeader } from "../../site-shell";
 
 const pageTitle = "Custom Ceramic Mug Manufacturer (OEM & Wholesale) | JOZING";
-const pageDescription = "Factory-direct ceramic mug manufacturer in Chaozhou, China. Custom logo coffee mugs, reactive glaze stoneware mugs, backstamps & export retail packaging for B2B buyers.";
+const pageDescription = "Chaozhou ceramic mug manufacturer for B2B buyers. Custom logo coffee mugs, reactive glaze stoneware, kiln-fired decals, backstamps & retail gift boxes.";
 
 export const metadata: Metadata = {
   title: pageTitle,

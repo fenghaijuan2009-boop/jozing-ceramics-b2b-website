@@ -6,6 +6,22 @@ const nextConfig: NextConfig = {
   // Send the small shared styles with the document so first-time buyers on
   // slow mobile connections do not wait for three render-blocking requests.
   experimental: { inlineCss: true },
+  async headers() {
+    return [
+      {
+        source: "/es/:path*",
+        headers: [{ key: "Content-Language", value: "es" }],
+      },
+      {
+        source: "/fr/:path*",
+        headers: [{ key: "Content-Language", value: "fr" }],
+      },
+      {
+        source: "/ar/:path*",
+        headers: [{ key: "Content-Language", value: "ar" }],
+      },
+    ];
+  },
 };
 
 export default nextConfig;

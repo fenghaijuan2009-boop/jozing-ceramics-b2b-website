@@ -7,6 +7,7 @@ export const llmsReference = `## Full reference
 - [About](https://www.jozing.com/about/)
 - [Supplier facts and original test reports](https://www.jozing.com/supplier-profile/)
 - [OEM/ODM ceramic tableware](https://www.jozing.com/oem-odm/)
+- [Custom ceramic mug manufacturer (OEM & wholesale)](https://www.jozing.com/oem-odm/custom-ceramic-mugs/)
 - [Custom ceramic bakeware](https://www.jozing.com/oem-odm/bakeware/)
 - [JOZING culture and core values](https://www.jozing.com/factory/culture/)
 - Contact: https://www.jozing.com/contact/
@@ -20,7 +21,19 @@ export const llmsReference = `## Full reference
 
 ## Product detail pages
 [Product catalogue](https://www.jozing.com/stock/catalog/): published product pages, pricing units, MOQ and packing.
+- [Wholesale ceramic plates in bulk](https://www.jozing.com/stock/ceramic-plates/)
+- [Wholesale ceramic mugs & cups](https://www.jozing.com/stock/ceramic-mug-cup/)
+- [Wholesale dinnerware sets & restaurant crockery](https://www.jozing.com/stock/dinner-set-tableware/)
+- [Ceramic stock lots by ton & carton](https://www.jozing.com/stock/hot-sale-by-ton-carton/)
 Current ready-stock availability is supplied as a dated list after inquiry: https://www.jozing.com/stock/
+
+## Spanish wholesale pages (Latinoamérica — Español)
+- [Vajilla y platos de loza por mayor](https://www.jozing.com/es/vajilla-por-mayor/): wholesale plates, bowls, platters and hotel dinnerware from China with USD per-piece and calculated per-dozen reference pricing for Argentina, Chile, Peru and Latin America.
+- [Tazas de cerámica por mayor](https://www.jozing.com/es/tazas-por-mayor/): wholesale ceramic mugs, tazones, 3D gift mugs and cup-and-saucer sets from 200 pieces or 6 cartons, with USD per-piece and per-dozen reference lists.
+- [Lotes de vajilla por tonelada para importadoras](https://www.jozing.com/es/vajilla-por-tonelada/): ready-stock white, black, colorful and decorated ceramic tableware lots sold by the ton (from 1 ton) or carton, plus ton-to-piece cost calculation guidance.
+- [Vajilla y platos de porcelana al por mayor](https://www.jozing.com/es/vajilla-de-porcelana-por-mayor/): porcelain and white ceramic plates, bowls, espresso cups and dinnerware sets with material classification per product listing.
+- [Cómo importar vajilla y tazas de China a Bolivia (vía Arica e Iquique)](https://www.jozing.com/es/importar-vajilla-de-china-a-bolivia/): reference transit corridors via Arica and Iquique (ZOFRI) to La Paz, El Alto, Santa Cruz, Cochabamba and Oruro, shipping documents and USD wholesale pricing.
+- [Tazas, pocillos y vajilla al mayor para Venezuela](https://www.jozing.com/es/venezuela/): wholesale espresso pocillos, coffee mugs and plates with USD carton, piece and ton reference prices for LCL/FCL shipments to La Guaira, Puerto Cabello and Maracaibo.
 
 ## Food-contact laboratory reports
 
