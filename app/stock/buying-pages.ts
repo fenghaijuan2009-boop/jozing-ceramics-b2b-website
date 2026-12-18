@@ -2,8 +2,8 @@ export type BuyingPage = { title: string; description: string; intro: string; qu
 export const buyingPages: Record<string, BuyingPage> = {
   "ceramic-plates": {
     title: "Wholesale Ceramic Plates | Bulk Dinner & Catering | JOZING",
-    description: "Buy wholesale ceramic plates and bulk dinnerware plates from China. Dinner, salad, dessert & catering plates by piece, set or ton. Request quotes & packing.",
-    intro: "Sourcing wholesale plates and bulk ceramic plates for catering, weddings, restaurants or retail distribution? Compare dinnerware plates wholesale across round, square and serving silhouettes, confirm usable diameters from 6\" side plates to 12\" chargers, and request current photos, carton CBM and mixed-container loading plans.",
+    description: "Catering plates wholesale & dinner plates for sale in bulk from China. Buy wholesale ceramic plates by piece, set or ton for hotels, events & discount stores.",
+    intro: "Sourcing catering plates wholesale, dinner plates for sale in bulk or bulk ceramic plates for restaurants, weddings, cash-and-carry discount stores and retail distribution? Compare round, square and hotel porcelain silhouettes from 6\" side plates to 12\" chargers, and request current photos, carton CBM and container loading plans.",
     selections: { title: "Choose a plate shape and selling unit", description: "Compare a round white dinner plate, a two-piece plate set and white square plates. Listed prices and minimums apply to the selected product, not every plate in this category.", codes: ["JZ-A11000036994605", "2026082901", "JZ-A1601791464547"] },
     questions: [
       { question: "Can I buy ceramic plates by ton or in a 40HQ container?", answer: "Selected stocklots are quoted by ton; individual plates and sets may be priced per piece or set. Send the product codes, target quantity or tonnage and destination port. Confirm net ceramic weight versus packed gross weight, saleable assortment, carton dimensions and payload limits before agreeing a mixed-container order." },

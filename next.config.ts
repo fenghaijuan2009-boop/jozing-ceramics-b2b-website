@@ -17,6 +17,10 @@ const nextConfig: NextConfig = {
         headers: [{ key: "Content-Language", value: "fr" }],
       },
       {
+        source: "/pt/:path*",
+        headers: [{ key: "Content-Language", value: "pt" }],
+      },
+      {
         source: "/ar/:path*",
         headers: [{ key: "Content-Language", value: "ar" }],
       },

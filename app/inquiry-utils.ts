@@ -1,5 +1,26 @@
 export const purchaseTypes = ["Ready stock", "OEM / ODM", "Mixed container", "Not sure yet"] as const;
-const sourcePaths = ["/", "/stock/", "/stock/ceramic-plates/", "/stock/dinner-set-tableware/", "/stock/ceramic-mug-cup/", "/stock/hot-sale-by-ton-carton/", "/oem-odm/", "/oem-odm/bakeware/", "/oem-odm/custom-ceramic-mugs/", "/contact/", "/es/vajilla-por-tonelada/", "/fr/vaisselle-professionnelle/", "/ar/restaurant-tableware/"];
+const sourcePaths = [
+  "/",
+  "/stock/",
+  "/stock/ceramic-plates/",
+  "/stock/dinner-set-tableware/",
+  "/stock/ceramic-mug-cup/",
+  "/stock/hot-sale-by-ton-carton/",
+  "/oem-odm/",
+  "/oem-odm/bakeware/",
+  "/oem-odm/custom-ceramic-mugs/",
+  "/contact/",
+  "/es/vajilla-por-tonelada/",
+  "/es/vajilla-por-mayor/",
+  "/es/tazas-por-mayor/",
+  "/es/vajilla-de-porcelana-por-mayor/",
+  "/es/importar-vajilla-de-china-a-bolivia/",
+  "/es/venezuela/",
+  "/fr/vaisselle-professionnelle/",
+  "/ar/restaurant-tableware/",
+  "/africa/wholesale-crockery/",
+  "/pt/louca-por-grosso-angola/",
+];
 // Only published routes, never query strings or contact details.
 export function safeSourcePath(value: string | null): string | null {
   if (!value) return null;
@@ -11,10 +32,10 @@ export function safeSourcePath(value: string | null): string | null {
   } catch { return null; }
 }
 export function procurementGroup(path: string): string {
-  if (path === "/es/vajilla-por-tonelada/") return "stock";
-  if (path === "/stock/ceramic-plates/") return "plates";
-  if (path === "/stock/dinner-set-tableware/" || path === "/fr/vaisselle-professionnelle/" || path === "/ar/restaurant-tableware/") return "dinnerware";
-  if (path === "/stock/ceramic-mug-cup/") return "mugs";
+  if (path === "/es/vajilla-por-tonelada/" || path === "/africa/wholesale-crockery/" || path === "/pt/louca-por-grosso-angola/" || path === "/es/importar-vajilla-de-china-a-bolivia/" || path === "/es/venezuela/") return "stock";
+  if (path === "/stock/ceramic-plates/" || path === "/es/vajilla-por-mayor/") return "plates";
+  if (path === "/stock/dinner-set-tableware/" || path === "/fr/vaisselle-professionnelle/" || path === "/ar/restaurant-tableware/" || path === "/es/vajilla-de-porcelana-por-mayor/") return "dinnerware";
+  if (path === "/stock/ceramic-mug-cup/" || path === "/es/tazas-por-mayor/") return "mugs";
   if (path.startsWith("/oem-odm/")) return "oem";
   if (path.startsWith("/products/")) return "product";
   if (path.startsWith("/stock/")) return "stock";

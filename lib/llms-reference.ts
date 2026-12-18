@@ -35,6 +35,11 @@ Current ready-stock availability is supplied as a dated list after inquiry: http
 - [Cómo importar vajilla y tazas de China a Bolivia (vía Arica e Iquique)](https://www.jozing.com/es/importar-vajilla-de-china-a-bolivia/): reference transit corridors via Arica and Iquique (ZOFRI) to La Paz, El Alto, Santa Cruz, Cochabamba and Oruro, shipping documents and USD wholesale pricing.
 - [Tazas, pocillos y vajilla al mayor para Venezuela](https://www.jozing.com/es/venezuela/): wholesale espresso pocillos, coffee mugs and plates with USD carton, piece and ton reference prices for LCL/FCL shipments to La Guaira, Puerto Cabello and Maracaibo.
 
+## Africa wholesale crockery & stocklot pages (English, French, Portuguese)
+- [Wholesale crockery, bulk ceramic plates & stocklots for Africa](https://www.jozing.com/africa/wholesale-crockery/): USD reference prices from $228/ton and $0.17/piece for cash-and-carry discount stores, open-market wholesalers and importers across South Africa (Durban, Cape Town), Nigeria (Lagos Apapa/Tin Can), Kenya (Mombasa), Tanzania (Dar es Salaam), Ghana (Tema), Namibia (Walvis Bay) and Zimbabwe (Harare/Bulawayo), including pre-shipment SONCAP and KEBS/TBS PVoC inspection coordination notes.
+- [Vaisselle en gros depuis la Chine — Afrique de l'Ouest & Centrale (Français)](https://www.jozing.com/fr/vaisselle-professionnelle/): French B2B wholesale porcelain plates, coffee mugs by carton and ceramic stocklots by the ton for wholesalers in Senegal (Dakar), Côte d'Ivoire (Abidjan), Benin (Cotonou), DR Congo (Matadi / Lubumbashi) and Morocco.
+- [Louça e loiça de cerâmica por grosso para Angola (Português)](https://www.jozing.com/pt/louca-por-grosso-angola/): Portuguese B2B wholesale plates, bowls, chávenas, canecas and ton-priced ceramic lots for importers shipping to Porto de Luanda and Porto do Lobito, Angola.
+
 ## Food-contact laboratory reports
 
 The following complete, unmodified PDFs were supplied by JOZING. Both name XIAMEN JOZING INDUSTRIAL CO., LTD. as the applicant/client and manufacturer of the submitted samples. They are sample-specific test reports, not blanket certifications for all JOZING products.
