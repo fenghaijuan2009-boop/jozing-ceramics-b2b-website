@@ -453,6 +453,26 @@ export default function VajillaPorMayorPage() {
           nuestra{" "}
           <Link href="/guides/ceramic-container-loading-guide/">guía de carga de contenedores (en inglés)</Link>.
         </p>
+        <div className={styles.infoGrid}>
+          <div className={styles.infoBox}>
+            <h3>Importación a Bolivia (vía Arica e Iquique)</h3>
+            <p>
+              Para La Paz, El Alto, Santa Cruz, Cochabamba y Oruro preparamos factura comercial y packing list para
+              tránsito vía puertos chilenos. Ver guía completa:{" "}
+              <Link href="/es/importar-vajilla-de-china-a-bolivia/">
+                Cómo importar vajilla de China a Bolivia →
+              </Link>
+            </p>
+          </div>
+          <div className={styles.infoBox}>
+            <h3>Vajilla y platos al mayor para Venezuela</h3>
+            <p>
+              Despachamos pedidos por caja (LCL) o por tonelada hacia La Guaira, Puerto Cabello y Maracaibo, además de
+              platos de porcelana para restaurantes. Ver:{" "}
+              <Link href="/es/venezuela/">Tazas, pocillos y vajilla al mayor en Venezuela →</Link>
+            </p>
+          </div>
+        </div>
 
         <div className={styles.labBox}>
           <h2>Informes de laboratorio</h2>

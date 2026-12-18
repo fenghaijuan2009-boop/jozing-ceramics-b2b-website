@@ -224,6 +224,14 @@ const faqs: EsFaqItem[] = [
     q: "¿Tienen tazas para sublimar?",
     a: "Las tazas de esta página no se publican como tazas con recubrimiento para sublimación. Si las necesitas, pregúntanos por WhatsApp antes de hacer tu pedido.",
   },
+  {
+    q: "¿Cómo importar tazas y vajilla de China a Venezuela al mayor?",
+    a: "Eliges las referencias en stock (por caja, pieza o tonelada), te enviamos la cotización en USD con la lista de empaque (cajas, peso bruto y volumen CBM) y coordinamos el despacho con tu agente de carga en China para envío marítimo consolidado (LCL) o contenedor completo (FCL) hacia La Guaira, Puerto Cabello o Maracaibo.",
+  },
+  {
+    q: "¿Hacen tazas personalizadas con logo para cafeterías o empresas?",
+    a: "Sí, mediante producción OEM/ODM en Chaozhou fabricamos tazas de cerámica y porcelana personalizadas con logo horneado a alta temperatura o sello en la base para marcas, cadenas de café y distribuidores. El pedido mínimo y el tiempo de muestra se confirman en la cotización.",
+  },
 ];
 
 export default function VenezuelaPage() {
@@ -315,8 +323,12 @@ export default function VenezuelaPage() {
           rows={tazaRows}
         />
         <p>
-          ¿Buscas tazas para sublimar? Las tazas de esta página <strong>no</strong> se publican como tazas con
-          recubrimiento para sublimación. Pregúntanos por WhatsApp antes de comprar.
+          ¿Buscas <strong>tazas personalizadas</strong> o tazas para sublimar? Las tazas en stock de esta página{" "}
+          <strong>no</strong> tienen recubrimiento polímero para sublimación. Si tienes una cadena de cafeterías, marca o
+          distribuidora y necesitas <strong>tazas de café personalizadas con tu logo horneado</strong> (calcomanía
+          cerámica de alta temperatura o sello en la base), trabajamos pedidos directos por la vía{" "}
+          <Link href="/oem-odm/custom-ceramic-mugs/">OEM / ODM de tazas personalizadas (en inglés)</Link>; consúltanos
+          cantidad mínima y plazo por WhatsApp.
         </p>
 
         <h2>Platos y vajilla al mayor</h2>
@@ -345,10 +357,33 @@ export default function VenezuelaPage() {
         />
         <p className={styles.disclaimer}>
           Precio publicado en USD; Incoterm, flete y disponibilidad se confirman en la cotización. Los valores
-          &quot;calculados&quot; son precio unitario publicado × unidades por caja. Las medidas exteriores, el peso bruto
-          y el volumen en CBM de cada caja se informan en la lista de empaque para que tu agente de carga cotice el
-          flete.
+          &quot;calculados&quot; son precio unitario publicado × unidades por caja. Por ejemplo, la caja de 54 tazas 3D
+          (código JZ-A1601655571782) tiene un volumen publicado de 0,07 CBM (62 × 35 × 33 cm; 24–25 kg bruto); las
+          medidas y CBM exactos de cada modelo seleccionado se informan en la lista de empaque para tu agente de carga.
         </p>
+
+        <h2>Cómo importar tazas y vajilla de China a Venezuela (venta al mayor)</h2>
+        <p>
+          Muchos negocios que buscan <strong>cómo importar de China a Venezuela</strong> para{" "}
+          <strong>venta al mayor</strong> empiezan con pedidos por caja antes de pasar a un contenedor completo. Así
+          funciona el proceso directo con nuestro almacén en Chaozhou:
+        </p>
+        <ol>
+          <li>
+            <strong>Elige tus referencias en stock:</strong> selecciona pocillos, tazas de café, platos de porcelana o
+            lotes por tonelada de las tablas superiores y envíanos los códigos junto con las cajas o piezas deseadas.
+          </li>
+          <li>
+            <strong>Recibe cotización y packing list real:</strong> confirmamos disponibilidad vigente en almacén,
+            Incoterm, cantidad de cajas, peso bruto y volumen (CBM) para que tu agente de carga puerta a puerta o
+            marítimo calcule el flete sin sorpresas.
+          </li>
+          <li>
+            <strong>Despacho a tu consolidación o puerto:</strong> entregamos factura comercial y lista de empaque, y
+            coordinamos la carga consolidada (LCL) o contenedor completo (FCL) rumbo a La Guaira, Puerto Cabello o
+            Maracaibo.
+          </li>
+        </ol>
       </section>
 
       <div className={styles.sectionAlt}>

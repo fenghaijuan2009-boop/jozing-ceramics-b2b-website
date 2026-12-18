@@ -360,10 +360,30 @@ export default function TazasPorMayorPage() {
           Mesa Redonda, importar directo desde China puede bajar tu costo por docena. La cuenta es simple: compara tu
           precio actual por docena con nuestro precio publicado (por ejemplo, US$ 2,52–2,76 por docena en las tazas
           texturadas de 300–350 ml) <strong>más</strong> flete, seguro, aranceles, impuestos y gastos de despacho de tu
-          país. Si después de esos costos el número te sirve, te armamos la cotización con el Incoterm indicado. También
-          atendemos consultas de <Link href="/es/venezuela/">tazas al mayor desde Venezuela</Link> y{" "}
-          <Link href="/es/importar-vajilla-de-china-a-bolivia/">pedidos para Bolivia</Link> por WhatsApp.
+          país. Si después de esos costos el número te sirve, te armamos la cotización con el Incoterm indicado.
         </p>
+
+        <div className={styles.infoGrid}>
+          <div className={styles.infoBox}>
+            <h3>Tazas al mayor para Venezuela</h3>
+            <p>
+              ¿Compras desde Caracas, Valencia, Maracay, Barquisimeto o Maracaibo? Revisa nuestra guía específica de{" "}
+              <Link href="/es/venezuela/">tazas, pocillos para café y vajilla al mayor para Venezuela</Link> con precios
+              en USD por caja para carga consolidada (LCL) hacia La Guaira, Puerto Cabello y Maracaibo.
+            </p>
+          </div>
+          <div className={styles.infoBox}>
+            <h3>Envío de tazas a Bolivia vía Arica e Iquique</h3>
+            <p>
+              Atendemos pedidos de mayoristas en La Paz, El Alto, Santa Cruz y Cochabamba. Consulta rutas referenciales,
+              documentos y ejemplos de costo por caja en{" "}
+              <Link href="/es/importar-vajilla-de-china-a-bolivia/">
+                Cómo importar vajilla y tazas de China a Bolivia
+              </Link>
+              .
+            </p>
+          </div>
+        </div>
 
         <div className={styles.labBox}>
           <h2>Calidad e informes de laboratorio</h2>

@@ -419,9 +419,38 @@ export default function VajillaDePorcelanaPage() {
                 </li>
               </ul>
               <p>
-                En la práctica, muchas fichas de producto dicen &quot;porcelana / cerámica&quot;. Si tu proyecto exige
-                porcelana, por ejemplo para una licitación de hotel, pídelo por escrito en la cotización.
+                En la práctica, muchas fichas de producto dicen &quot;porcelana / cerámica&quot;. Si tu proyecto del
+                canal <strong>HORECA</strong> (hoteles, restaurantes, catering o licitaciones) exige porcelana
+                vitrificada específica, pídelo por escrito en la cotización.
               </p>
+              <div className={styles.tableWrap} role="region" aria-label="Comparativa entre porcelana, gres y loza" tabIndex={0}>
+                <table className={styles.table} style={{ minWidth: "460px" }}>
+                  <thead>
+                    <tr>
+                      <th scope="col">Material</th>
+                      <th scope="col">Absorción y dureza</th>
+                      <th scope="col">Uso B2B habitual</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Porcelana</strong></td>
+                      <td>Vitrificada (1.200–1.400 °C), muy baja absorción</td>
+                      <td>Hoteles, restaurantes (HORECA), banquetes y juegos de vajilla</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Gres (Stoneware)</strong></td>
+                      <td>Alta temperatura, pared más gruesa</td>
+                      <td>Cafeterías de especialidad, mugs y vajilla de esmalte reactivo</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Loza</strong></td>
+                      <td>Menor temperatura, más porosa</td>
+                      <td>Uso doméstico económico; mayor riesgo de despostillado en uso intensivo</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
             </div>
 
             <div className={styles.infoBox}>

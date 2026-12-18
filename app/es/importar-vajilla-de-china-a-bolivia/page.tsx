@@ -196,6 +196,14 @@ const faqs: EsFaqItem[] = [
     q: "¿Su vajilla tiene certificación sanitaria?",
     a: "Publicamos dos reportes de laboratorio de 2023, SGS CANHG2307611901 y ZTS23090909ZRCR1, que corresponden solo a las muestras analizadas. No son una certificación de todos los productos. Si necesita un análisis del producto exacto que va a importar, indíquelo al cotizar.",
   },
+  {
+    q: "¿Conviene comprar a importadoras en Bolivia o importar directo desde China?",
+    a: "Si necesita solo una o dos cajas urgentes, comprar a importadoras locales en Bolivia ahorra espera. Cuando su negocio compra desde 6 cajas de tazas, 200 piezas por modelo o lotes desde 1 tonelada, comprar productos en stock directo al proveedor en Chaozhou, China, y coordinar el tránsito por Arica o Iquique con su agente de carga permite acceder a precios mayoristas de origen en USD.",
+  },
+  {
+    q: "¿Tienen vajilla HORECA para restaurantes y tazas personalizadas con logo?",
+    a: "Sí. Contamos con platos de porcelana blanca, bowls, pocillos y lotes hoteleros por tonelada para el canal HORECA (hoteles, restaurantes y cafeterías), además de fabricación OEM/ODM de tazas personalizadas con logo horneado a alta temperatura.",
+  },
 ];
 
 export default function ImportarVajillaBoliviaPage() {
@@ -419,20 +427,36 @@ export default function ImportarVajillaBoliviaPage() {
           <Link href="/guides/ceramic-price-per-ton-to-price-per-piece/">guía en inglés</Link>).
         </p>
 
-        <h2>Productos sugeridos para el mercado boliviano</h2>
+        <h2>¿Comprar a importadoras en Bolivia o importar directo de proveedores chinos?</h2>
+        <p>
+          Quienes comparan <strong>importadoras en Bolivia</strong> frente a la compra directa a{" "}
+          <strong>proveedores chinos</strong> suelen evaluar dos factores: capital mínimo y margen por docena. Para
+          reposiciones inmediatas de una o dos cajas, el mayorista local resuelve la urgencia. En cambio, si usted
+          abastece mercados mayoristas, cadenas gastronómicas o tiendas con <strong>ventas por mayor y menor</strong> y
+          puede programar pedidos de <strong>productos en stock</strong> desde 6 cajas, 200 piezas por referencia o 1
+          tonelada, cotizar directo con nuestro almacén de 6.000 m² en Chaozhou le permite conocer el precio real de
+          origen en USD y trabajar con el agente de carga de su confianza vía Arica o Iquique.
+        </p>
+
+        <h2>Vajilla HORECA y tazas personalizadas para el mercado boliviano</h2>
         <ul>
           <li>
-            <strong>Platos y bowls blancos</strong> para restaurantes, pensiones, hoteles y salones de eventos.
+            <strong>Canal HORECA (hoteles, restaurantes, pensiones y catering):</strong> platos de porcelana blanca,
+            bowls apilables, pocillos y lotes hoteleros por tonelada de alta rotación.
           </li>
           <li>
-            <strong>Tazas y juegos de café</strong> para cafeterías y tiendas de regalos.
+            <strong>Tazas de cerámica y pocillos en stock:</strong> modelos desde 200 piezas o cajas cerradas de 60
+            unidades para cafeterías, bazares y distribuidores.
           </li>
           <li>
-            <strong>Tazas en caja de regalo</strong> para temporadas como el Día de la Madre, el Día del Padre y
-            Navidad.
+            <strong>Tazas personalizadas con logo (OEM / ODM) y cajas de regalo:</strong> las tazas de stock no incluyen
+            recubrimiento para sublimación, pero fabricamos{" "}
+            <Link href="/oem-odm/custom-ceramic-mugs/">tazas personalizadas con logo horneado (en inglés)</Link> para
+            empresas y marcas, además de tazas en caja de regalo para el Día de la Madre, Día del Padre y Navidad.
           </li>
           <li>
-            <strong>Lotes mixtos por tonelada</strong> para mayoristas que revenden por docena en los mercados.
+            <strong>Lotes mixtos por tonelada:</strong> para importadores y mayoristas que revenden por docena en La
+            Paz, El Alto, Cochabamba y Santa Cruz.
           </li>
         </ul>
 
