@@ -59,9 +59,9 @@ export const buyingPages: Record<string, BuyingPage> = {
   },
   "hot-sale-by-ton-carton": {
     selections: { title: "Compare mixed tableware lots", description: "Start with white, colorful or black tableware. Ask for the actual assortment and confirm the weight basis before comparing ton prices. Freight and sorting requirements are quoted separately.", codes: ["JZ-A11000037703372", "STOCK · 13", "STOCK · 14"] },
-    title: "Ceramic Stock Lots by Ton & Carton | JOZING Wholesale",
-    description: "Browse ceramic stock lots sold by ton or carton. Compare MOQ, assortment, weight basis and packing before requesting a mixed-shipment quotation.",
-    intro: "Buy ceramic stock lots by ton or carton for wholesale distribution. Each offer has its own selling unit, assortment and MOQ; compare the full packing list before comparing prices.",
+    title: "Clearance Ceramic Tableware by Ton & Carton | JOZING",
+    description: "Buy clearance ceramic tableware, cheap white plates & hotel stocklots by ton ($228/t+) or carton from China. Compare MOQ, assortment, weight basis & packing.",
+    intro: "Source clearance ceramic tableware, cheap white ceramic plates, bowls, mugs and hotel porcelain stocklots by the ton or carton directly from our 6,000 m² Chaozhou warehouse. Compare each lot's selling unit, weight basis, MOQ and packing list before requesting an FOB or CIF mixed-container quote.",
     questions: [
       { question: "What does a price per ton include?", answer: "Confirm whether the quoted ton means 1,000 kg of net ceramic weight or gross packed weight. Ask which designs, sizes and condition grades are included, and whether the price includes loading or other services. Do not treat different weight bases as equivalent offers." },
       { question: "How do I estimate the cost per piece?", answer: "Divide the lot price by the confirmed saleable piece count. For illustration only, a $600 lot containing 2,000 saleable pieces has a goods cost of $0.30 per piece before freight and other costs. This example is not a JOZING quotation." },

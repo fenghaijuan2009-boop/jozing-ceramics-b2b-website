@@ -22,6 +22,10 @@ const sourcePaths = [
   "/africa/south-africa-wholesale-crockery/",
   "/africa/nigeria-wholesale-ceramic-plates/",
   "/pt/louca-por-grosso-angola/",
+  "/sea/wholesale-ceramic-tableware/",
+  "/vi/bat-dia-nha-hang-gia-si/",
+  "/id/grosir-piring-keramik-hotel/",
+  "/th/ceramic-tableware-wholesale/",
 ];
 // Only published routes, never query strings or contact details.
 export function safeSourcePath(value: string | null): string | null {
@@ -34,7 +38,7 @@ export function safeSourcePath(value: string | null): string | null {
   } catch { return null; }
 }
 export function procurementGroup(path: string): string {
-  if (path === "/es/vajilla-por-tonelada/" || path.startsWith("/africa/") || path === "/pt/louca-por-grosso-angola/" || path === "/es/importar-vajilla-de-china-a-bolivia/" || path === "/es/venezuela/") return "stock";
+  if (path === "/es/vajilla-por-tonelada/" || path.startsWith("/africa/") || path.startsWith("/sea/") || path.startsWith("/vi/") || path.startsWith("/id/") || path.startsWith("/th/") || path === "/pt/louca-por-grosso-angola/" || path === "/es/importar-vajilla-de-china-a-bolivia/" || path === "/es/venezuela/") return "stock";
   if (path === "/stock/ceramic-plates/" || path === "/es/vajilla-por-mayor/") return "plates";
   if (path === "/stock/dinner-set-tableware/" || path === "/fr/vaisselle-professionnelle/" || path === "/ar/restaurant-tableware/" || path === "/es/vajilla-de-porcelana-por-mayor/") return "dinnerware";
   if (path === "/stock/ceramic-mug-cup/" || path === "/es/tazas-por-mayor/") return "mugs";
