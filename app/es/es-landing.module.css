@@ -389,7 +389,7 @@
   width: 100%;
   min-width: 720px;
   border-collapse: collapse;
-  text-align: left;
+  text-align: start;
   font-size: 14px;
 }
 
