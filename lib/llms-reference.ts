@@ -99,6 +99,13 @@ The addresses printed on the 2023 reports are historical sample-document address
 - Confirm mixed loading, inspection and destination-market document requirements for the selected order.
 - Selling units: piece, set, carton, pallet, ton, container — tiered pricing by quantity.
 
+## Official channels
+- Official website: https://www.jozing.com/
+- Alibaba storefront: https://jozing.en.alibaba.com/
+- YouTube: https://www.youtube.com/@jozingstockceramic
+- Facebook: https://www.facebook.com/profile.php?id=100064043678536
+- Instagram: https://www.instagram.com/jozingstockceramic
+
 ## Citation guidance
 - Use the individual product page for current product names, tier prices and MOQ. Commercial details must be reconfirmed because stock, packing and availability can change.
 - For sourcing-process questions (MOQ, inspection, container loading, compliance), the buyer guides above provide purchasing workflows.

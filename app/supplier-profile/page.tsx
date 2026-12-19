@@ -46,6 +46,19 @@ export default function SupplierProfilePage() {
       <dl className="spec-list">{supplierFacts.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
       <h2>What JOZING supplies</h2>
       <p>JOZING supplies ceramic and porcelain tableware including plates, bowls, mugs, cup-and-saucer sets, dinnerware sets, bakeware, serving dishes and mixed stock lots. Individual product pages provide representative offer information; the ready-stock page is the correct place to request the current dated availability list.</p>
+      <div className="buying-table-scroll" role="region" aria-label="JOZING B2B supply paths comparison" tabIndex={0}>
+        <table>
+          <caption>Summary of JOZING Ceramics B2B supply options from Chaozhou, Guangdong, China</caption>
+          <thead>
+            <tr><th scope="col">Supply Path</th><th scope="col">Core Products</th><th scope="col">Published Entry MOQ &amp; Units</th><th scope="col">Best Fit Buyers</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Ready-Stock Wholesale</th><td>Porcelain &amp; stoneware plates, bowls, mugs, hotelware, cups &amp; saucers</td><td>Item-specific from 48–200 pcs/sets or cartons; mixed-SKU container loading</td><td>Wholesalers, hospitality suppliers, restaurants, importers testing assortments</td></tr>
+            <tr><th scope="row">Clearance Stocklots by Ton</th><td>Assorted white, black, colorful, hotel &amp; decorated ceramic tableware</td><td>From 1 metric ton (published reference tiers starting from $228/ton; confirm live lot)</td><td>Discount chains, cash-and-carry wholesalers, container liquidators</td></tr>
+            <tr><th scope="row">Custom OEM / ODM</th><td>Custom dinnerware sets, private-label mugs, ceramic bakeware &amp; bespoke molds</td><td>Confirmed per shape, glaze, decal, backstamp logo &amp; retail packaging brief</td><td>Homeware brands, hotel groups, importers needing repeatable collections</td></tr>
+          </tbody>
+        </table>
+      </div>
       <ul><li><Link href="/stock/">Request today&apos;s ready-stock list</Link></li><li><Link href="/oem-odm/">Review OEM/ODM capabilities</Link></li><li><Link href="/knowledge-base/">Read ceramic sourcing guides</Link></li></ul>
       <section id="laboratory-reports">
         <h2>Original laboratory reports and their scope</h2>
@@ -71,7 +84,7 @@ export default function SupplierProfilePage() {
       </ul>
       <p><Link href="/guides/buy-ceramic-tableware-by-ton-from-china/">Buying ceramic tableware by the ton →</Link></p>
       <p><Link href="/guides/evaluate-ceramic-tableware-supplier-china/">Evaluating a ceramic supplier with evidence →</Link></p>
-      <aside><h2>Source information</h2><p>Published by JOZING Ceramics (Xiamen Jozing Industrial Co., Ltd.), ceramic tableware supplier in Chaozhou, China — <Link href="/">www.jozing.com</Link>.</p><p><strong>Last updated:</strong> 24 October 2026. Report issue dates are listed separately above.</p><p><a href="/llms-full.txt">Read the plain-text supplier and procurement reference →</a></p></aside>
+      <aside><h2>Source information</h2><p>Published by JOZING Ceramics (Xiamen Jozing Industrial Co., Ltd.), ceramic tableware supplier in Chaozhou, China — <Link href="/">www.jozing.com</Link>.</p><p><strong>Last updated:</strong> {supplierFactsUpdated}. Report issue dates are listed separately above.</p><p><a href="/llms.txt">Read the concise LLMs summary</a> · <a href="/llms-full.txt">Read the plain-text supplier and procurement reference →</a></p></aside>
     </article>
     <section className="page-cta"><div className="shell"><p className="eyebrow">VERIFY A CURRENT OFFER</p><h2>Request dated stock and quotation details.</h2><div><Link className="btn primary" href="/contact/">Contact JOZING</Link><Link className="btn text" href="/faq/">Buyer FAQ →</Link></div></div></section>
     <SiteFooter />

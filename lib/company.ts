@@ -21,6 +21,7 @@ export const companyFacility = `Our ${company.facilityArea} facility and warehou
 
 // Add LinkedIn/Wikidata only after the exact company entities have been confirmed.
 export const companySameAs = [
+  "https://jozing.en.alibaba.com/",
   "https://www.youtube.com/@jozingstockceramic",
   "https://www.facebook.com/profile.php?id=100064043678536",
   "https://www.instagram.com/jozingstockceramic",

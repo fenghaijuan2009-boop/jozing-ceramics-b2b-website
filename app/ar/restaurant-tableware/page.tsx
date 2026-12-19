@@ -14,7 +14,7 @@ const frenchPath = "/fr/vaisselle-professionnelle/";
 export const metadata: Metadata = {
   title: "أطباق بورسلين وأواني مائدة للمطاعم بالجملة | JOZING",
   description: "قارن بين الأطباق البيضاء الموحدة، وأكواب القهوة مع الصحون، ولوتات البورسلين المشكّلة بالطن. اطلب صور المخزون وقائمة التعبئة وعرض سعر من الصين.",
-  alternates: { canonical: arabicPath, languages: { ar: arabicPath, en: englishPath, fr: frenchPath } },
+  alternates: { canonical: arabicPath, languages: { ar: arabicPath, en: englishPath, fr: frenchPath, "x-default": englishPath } },
 };
 
 const offers = [

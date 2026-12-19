@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: pagePath,
     languages: {
+      pt: pagePath,
       "pt-AO": pagePath,
     },
   },

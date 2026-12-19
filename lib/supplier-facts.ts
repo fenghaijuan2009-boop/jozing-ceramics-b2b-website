@@ -1,6 +1,6 @@
 import { company } from "./company";
 
-export const supplierFactsUpdated = "2026-11-03";
+export const supplierFactsUpdated = "2026-12-19";
 
 export const supplierFacts = [
   ["Brand", "JOZING Ceramics"],
