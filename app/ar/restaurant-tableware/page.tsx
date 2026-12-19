@@ -265,24 +265,24 @@ export default function ArabicTableware() {
       <section className={styles.hero}>
         <div>
           <span className={styles.eyebrow}>مخزون تصفية جاهز من الصين · بيع بالطن والكرتون لتجار الجملة</span>
-          <h1 className={styles.h1}>
+          <h1>
             أطباق وصحون سيراميك وبورسلين بالجملة بالطن والكرتون لمحلات التخفيضات والمطاعم
           </h1>
-          <p className={styles.lead}>
+          <p>
             مباشرة من مستودعنا في تشاوتشو (6,000 متر مربع): لوتات تصفية أطباق وصحون وزبديات سيراميك بيضاء تبدأ من{" "}
             <strong dir="ltr">$228/ton</strong>، أطباق فردانية من <strong dir="ltr">$0.17</strong> للقطعة، زبديات رامكين
             من <strong dir="ltr">$0.10</strong>، وأكواب قهوة سيراميك بالكرتون (60 كوباً/كرتون) من{" "}
             <strong dir="ltr">$12.70</strong> للكرتون. مخصص لمحلات أبو 5 ريال و1–10 درهم وتجار الجملة وموردي المطاعم
             والفنادق.
           </p>
-          <div className={styles.ctaRow}>
-            <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer" className={styles.btnPrimary}>
+          <div className={styles.heroActions}>
+            <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer" className={styles.waButton}>
               تواصل واتساب للحصول على الأسعار والصور الحديثة
             </a>
-            <a href="#ton-lots" className={styles.btnSecondary}>
+            <a href="#ton-lots" className={styles.secondaryButton}>
               استعرض أسعار الطن والكرتون ↓
             </a>
-            <a href="/JOZING-Stock-Ceramic-Catalog-2026.pdf" className={styles.btnGhost}>
+            <a href="/JOZING-Stock-Ceramic-Catalog-2026.pdf" className={styles.textLink}>
               تنزيل كتالوج 2026 (PDF)
             </a>
           </div>
@@ -308,7 +308,7 @@ export default function ArabicTableware() {
 
         <figure className={styles.heroMedia}>
           <Image
-            src="/products/import-11000037703372/main-01.webp"
+            src={tonItems[0].product.image}
             alt="أطباق وصحون سيراميك بيضاء بالجملة بالطن من مصنع جوزينغ في الصين لمحلات التخفيضات والمطاعم"
             width={640}
             height={640}
@@ -322,7 +322,7 @@ export default function ArabicTableware() {
       </section>
 
       <div className={styles.section}>
-        <div className={styles.noteBox}>
+        <div className={styles.disclaimer}>
           <strong>هل تبحث عن خطوات الاستيراد بالطن والصحون الفردانية من الصين؟</strong> راجع صفحتنا المخصصة للمستوردين:{" "}
           <Link href="/ar/import-ceramic-china-wholesale/">
             دليل استيراد أواني وصحون السيراميك والبورسلين الفرداني بالجملة من الصين
@@ -336,8 +336,8 @@ export default function ArabicTableware() {
       </div>
 
       <section id="ton-lots" className={styles.section}>
-        <h2 className={styles.sectionTitle}>1. لوتات أطباق وصحون سيراميك وبورسلين بالطن (تبدأ من $228/طن)</h2>
-        <p className={styles.sectionIntro}>
+        <h2>1. لوتات أطباق وصحون سيراميك وبورسلين بالطن (تبدأ من $228/طن)</h2>
+        <p>
           الخيار الأكثر توفيراً لسلاسل التخفيضات (5 ريال / 1–10 درهم) ومستوردي الحاويات الكاملة وموردي مستلزمات المطاعم
           في الخليج ومصر. تأكد دائماً من أساس الوزن (صافي الخزف أم إجمالي بالكراتين) وتوزيع المقاسات في عرض السعر.
         </p>
@@ -382,7 +382,7 @@ export default function ArabicTableware() {
                       href={buildRowWa(item.product.code)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={styles.waBtn}
+                      className={styles.rowWa}
                     >
                       طلب سعر
                     </a>
@@ -395,8 +395,8 @@ export default function ArabicTableware() {
       </section>
 
       <section id="plates" className={styles.section}>
-        <h2 className={styles.sectionTitle}>2. أطباق وصحون سيراميك بيضاء وزبديات رامكين بالقطعة (مقاسات محددة)</h2>
-        <p className={styles.sectionIntro}>
+        <h2>2. أطباق وصحون سيراميك بيضاء وزبديات رامكين بالقطعة (مقاسات محددة)</h2>
+        <p>
           لتجهيز المطاعم والفنادق أو تجديد أرفف محلات الأدوات المنزلية بمقاسات ثابتة دون تشكيلة عشوائية، اختر من الصحون
           البيضاء المسطحة والمربعة والرامكين الجاهزة للشحن المشترك.
         </p>
@@ -441,7 +441,7 @@ export default function ArabicTableware() {
                       href={buildRowWa(item.product.code)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={styles.waBtn}
+                      className={styles.rowWa}
                     >
                       طلب سعر
                     </a>
@@ -454,8 +454,8 @@ export default function ArabicTableware() {
       </section>
 
       <section id="mugs" className={styles.section}>
-        <h2 className={styles.sectionTitle}>3. أكواب قهوة سيراميك بالكرتون، فناجين بالطن وأطقم صحون</h2>
-        <p className={styles.sectionIntro}>
+        <h2>3. أكواب قهوة سيراميك بالكرتون، فناجين بالطن وأطقم صحون</h2>
+        <p>
           أضف كراتين أكواب القهوة (60 كوباً/كرتون) وفناجين البورسلين مع الصحون وأطقم السفرة المعبأة في علب لاستغلال
           الحجم العلوي داخل الحاوية وزيادة هامش الربح في التجزئة والمقاهي.
         </p>
@@ -500,7 +500,7 @@ export default function ArabicTableware() {
                       href={buildRowWa(item.product.code)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={styles.waBtn}
+                      className={styles.rowWa}
                     >
                       طلب سعر
                     </a>
@@ -510,7 +510,7 @@ export default function ArabicTableware() {
             </tbody>
           </table>
         </div>
-        <p className={styles.noteBox}>
+        <p className={styles.disclaimer}>
           <strong>ملاحظة تسعير مهمة:</strong> الأسعار المعروضة هي أسعار مرجعية للكتالوج المنشور بالدولار الأمريكي وفق
           وحدة البيع والحد الأدنى لكل صنف، ويتم تأكيد توفر الكمية وتكلفة الشحن البحري FOB أو CIF كتابياً في عرض السعر
           الرسمي.
@@ -518,7 +518,7 @@ export default function ArabicTableware() {
       </section>
 
       <section id="ports" className={styles.section}>
-        <h2 className={styles.sectionTitle}>4. الشحن البحري للموانئ العربية وفحوصات الجودة</h2>
+        <h2>4. الشحن البحري للموانئ العربية وفحوصات الجودة</h2>
         <div className={styles.stepGrid}>
           <div className={styles.stepCard}>
             <span>01</span>
@@ -559,7 +559,7 @@ export default function ArabicTableware() {
       </section>
 
       <section id="faq" className={styles.section}>
-        <h2 className={styles.sectionTitle}>5. الأسئلة الشائعة لتجار الجملة ومشتري المطاعم</h2>
+        <h2>5. الأسئلة الشائعة لتجار الجملة ومشتري المطاعم</h2>
         <div className={styles.faqList}>
           {faqs.map((item) => (
             <article key={item.q} className={styles.faqItem}>
@@ -572,7 +572,7 @@ export default function ArabicTableware() {
 
       <section id="quote" className={styles.quoteSection}>
         <div className={styles.quoteGrid}>
-          <div className={styles.quoteCopy}>
+          <div>
             <span className={styles.eyebrow}>عرض سعر مباشر من مستودع تشاوتشو بالصين</span>
             <h2>اطلب صور المخزون الحالية وعرض سعر FOB أو CIF إلى مينائك</h2>
             <p>
@@ -634,6 +634,10 @@ export default function ArabicTableware() {
           </div>
         </div>
       </footer>
+      <a className={styles.waFloat} href={pageWhatsApp} target="_blank" rel="noopener noreferrer" aria-label="تواصل مع جوزينغ عبر واتساب">
+        <b>WA</b>
+        <span>واتساب طلب سعر</span>
+      </a>
     </main>
   );
 }

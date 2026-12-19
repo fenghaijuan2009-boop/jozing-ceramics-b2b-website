@@ -256,24 +256,24 @@ export default function MenaWholesaleCrockeryPage() {
       <section className={styles.hero}>
         <div>
           <span className={styles.eyebrow}>MIDDLE EAST &amp; GCC · CLEARANCE CROCKERY BY TON &amp; CARTON</span>
-          <h1 className={styles.h1}>
+          <h1>
             Wholesale Crockery, Cheap White Ceramic Plates &amp; Stocklots for Dubai, Saudi Arabia &amp; GCC
           </h1>
-          <p className={styles.lead}>
+          <p>
             Source factory-direct clearance ceramic tableware from our 6,000 m² Chaozhou warehouse: white ceramic plates
             and bowls by the ton from <strong>$228/ton</strong>, white ramekins from <strong>$0.10/pc</strong>, plain
             white plates from <strong>$0.17/pc</strong>, and 60-piece coffee mug cartons from{" "}
             <strong>$12.70/carton</strong>. Built for 1–10 AED / 5 SAR discount chains, Dubai re-exporters, wholesale
             crockery markets and HORECA distributors.
           </p>
-          <div className={styles.ctaRow}>
-            <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer" className={styles.btnPrimary}>
+          <div className={styles.heroActions}>
+            <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer" className={styles.waButton}>
               WhatsApp for Current Stock &amp; FOB/CIF Quote
             </a>
-            <a href="#ton-lots" className={styles.btnSecondary}>
+            <a href="#ton-lots" className={styles.secondaryButton}>
               View Ton &amp; Carton Price Tables ↓
             </a>
-            <a href="/JOZING-Stock-Ceramic-Catalog-2026.pdf" className={styles.btnGhost}>
+            <a href="/JOZING-Stock-Ceramic-Catalog-2026.pdf" className={styles.textLink}>
               Download 2026 Stock PDF
             </a>
           </div>
@@ -299,7 +299,7 @@ export default function MenaWholesaleCrockeryPage() {
 
         <figure className={styles.heroMedia}>
           <Image
-            src="/products/import-11000037703372/main-01.webp"
+            src={tonItems[0].product.image}
             alt="Clearance white ceramic plates, bowls and dishes sold by the ton for Dubai, UAE, Saudi Arabia and GCC wholesale crockery buyers"
             width={640}
             height={640}
@@ -313,7 +313,7 @@ export default function MenaWholesaleCrockeryPage() {
       </section>
 
       <div className={styles.section}>
-        <div className={styles.noteBox}>
+        <div className={styles.disclaimer}>
           <strong>Arabic buyer or Moroccan French importer?</strong> Read our Arabic B2B hubs at{" "}
           <Link href="/ar/restaurant-tableware/" lang="ar">
             أطباق سيراميك وبورسلين بالجملة بالطن (العربية)
@@ -331,8 +331,8 @@ export default function MenaWholesaleCrockeryPage() {
       </div>
 
       <section id="ton-lots" className={styles.section}>
-        <h2 className={styles.sectionTitle}>1. Clearance Ceramic Tableware Sold by the Ton (From $228/Ton)</h2>
-        <p className={styles.sectionIntro}>
+        <h2>1. Clearance Ceramic Tableware Sold by the Ton (From $228/Ton)</h2>
+        <p>
           Designed for Dubai Jebel Ali re-exporters, 1–10 AED and 5 SAR discount store groups, open-market wholesalers
           and commercial kitchen distributors seeking low landed unit cost per plate or bowl. Confirm net vs. gross
           weight basis and current assortment mix on your written quotation.
@@ -376,7 +376,7 @@ export default function MenaWholesaleCrockeryPage() {
                       href={buildRowWa(item.product.code)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={styles.waBtn}
+                      className={styles.rowWa}
                     >
                       Quote
                     </a>
@@ -389,8 +389,8 @@ export default function MenaWholesaleCrockeryPage() {
       </section>
 
       <section id="plates" className={styles.section}>
-        <h2 className={styles.sectionTitle}>2. Cheap White Ceramic Plates, Square Plates &amp; Ramekins (By Piece)</h2>
-        <p className={styles.sectionIntro}>
+        <h2>2. Cheap White Ceramic Plates, Square Plates &amp; Ramekins (By Piece)</h2>
+        <p>
           When your retail shelves or catering clients need fixed diameters instead of mixed ton-lots, compare our
           fastest-moving white ceramic plates, square pierced plates and white fluted ramekins—all available for mixed
           container loading alongside ton stocklots.
@@ -434,7 +434,7 @@ export default function MenaWholesaleCrockeryPage() {
                       href={buildRowWa(item.product.code)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={styles.waBtn}
+                      className={styles.rowWa}
                     >
                       Quote
                     </a>
@@ -447,8 +447,8 @@ export default function MenaWholesaleCrockeryPage() {
       </section>
 
       <section id="mugs" className={styles.section}>
-        <h2 className={styles.sectionTitle}>3. Wholesale Coffee Mugs by Carton, Cup &amp; Saucer Sets &amp; Promo Sets</h2>
-        <p className={styles.sectionIntro}>
+        <h2>3. Wholesale Coffee Mugs by Carton, Cup &amp; Saucer Sets &amp; Promo Sets</h2>
+        <p>
           Fill upper container volume efficiently with carton-packed coffee mugs (60 pcs/carton from $12.70/carton),
           white 220 ml cup-and-saucer sets, 90 ml porcelain espresso sets sold by the ton, and boxed 4-piece dinnerware
           sets for seasonal promotions.
@@ -492,7 +492,7 @@ export default function MenaWholesaleCrockeryPage() {
                       href={buildRowWa(item.product.code)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={styles.waBtn}
+                      className={styles.rowWa}
                     >
                       Quote
                     </a>
@@ -502,7 +502,7 @@ export default function MenaWholesaleCrockeryPage() {
             </tbody>
           </table>
         </div>
-        <p className={styles.noteBox}>
+        <p className={styles.disclaimer}>
           <strong>Pricing accuracy notice:</strong> All USD prices above reflect published catalog reference tiers for
           the specific SKU code and selling unit shown. Current warehouse stock, carton CBM, net/gross weight and FOB
           or CIF freight to your Middle East port are confirmed in writing on your quotation.
@@ -510,8 +510,8 @@ export default function MenaWholesaleCrockeryPage() {
       </section>
 
       <section id="ports" className={styles.section}>
-        <h2 className={styles.sectionTitle}>4. Middle East Shipping Corridors, HS Code Reference &amp; Import Checklist</h2>
-        <p className={styles.sectionIntro}>
+        <h2>4. Middle East Shipping Corridors, HS Code Reference &amp; Import Checklist</h2>
+        <p>
           We load 20GP and 40HQ export containers from Chaozhou via nearby South China ports (Shantou, Shenzhen or
           Xiamen, confirmed per booking) and coordinate standard export documents for buyers across the GCC, Levant and
           North Africa.
@@ -601,7 +601,7 @@ export default function MenaWholesaleCrockeryPage() {
       </section>
 
       <section id="faq" className={styles.section}>
-        <h2 className={styles.sectionTitle}>5. Frequently Asked Questions for Middle East &amp; GCC Buyers</h2>
+        <h2>5. Frequently Asked Questions for Middle East &amp; GCC Buyers</h2>
         <div className={styles.faqList}>
           {faqs.map((item) => (
             <article key={item.q} className={styles.faqItem}>
@@ -614,7 +614,7 @@ export default function MenaWholesaleCrockeryPage() {
 
       <section id="quote" className={styles.quoteSection}>
         <div className={styles.quoteGrid}>
-          <div className={styles.quoteCopy}>
+          <div>
             <span className={styles.eyebrow}>DIRECT B2B QUOTATION · CHAOZHOU WAREHOUSE</span>
             <h2>Request Current Stock Photos, Packing List &amp; FOB/CIF GCC Quote</h2>
             <p>
@@ -671,6 +671,10 @@ export default function MenaWholesaleCrockeryPage() {
           </div>
         </div>
       </footer>
+      <a className={styles.waFloat} href={pageWhatsApp} target="_blank" rel="noopener noreferrer" aria-label="Contact JOZING on WhatsApp">
+        <b>WA</b>
+        <span>WhatsApp GCC Quote</span>
+      </a>
     </main>
   );
 }

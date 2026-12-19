@@ -222,23 +222,23 @@ export default function ArabicImportChinaWholesalePage() {
       <section className={styles.hero}>
         <div>
           <span className={styles.eyebrow}>دليل المستوردين وتجار الجملة · استيراد أدوات منزلية وسيراميك من الصين</span>
-          <h1 className={styles.h1}>
+          <h1>
             استيراد صحون وأواني السيراميك والبورسلين بالجملة من الصين بالطن والكرتون
           </h1>
-          <p className={styles.lead}>
+          <p>
             موجّه لمستوردي الأدوات المنزلية بالجملة، وتجار <strong>أطباق البورسلين الفرداني</strong> في مصر والأردن
             والعراق، وسلاسل التخفيضات في السعودية والإمارات. اشترِ مباشرة من مخزون التصفية الجاهز في تشاوتشو بدءاً من{" "}
             <strong dir="ltr">$228/ton</strong> للصحون البيضاء المشكّلة و<strong dir="ltr">$12.70</strong> لكرتون 60
             كوب قهوة، مع شفافية كاملة في الوزن والتعبئة قبل الشحن.
           </p>
-          <div className={styles.ctaRow}>
-            <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer" className={styles.btnPrimary}>
+          <div className={styles.heroActions}>
+            <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer" className={styles.waButton}>
               اطلب أسعار الحاوية وصور المخزون عبر واتساب
             </a>
-            <a href="#steps" className={styles.btnSecondary}>
+            <a href="#steps" className={styles.secondaryButton}>
               خطوات الاستيراد والتخليص ↓
             </a>
-            <a href="/JOZING-Stock-Ceramic-Catalog-2026.pdf" className={styles.btnGhost}>
+            <a href="/JOZING-Stock-Ceramic-Catalog-2026.pdf" className={styles.textLink}>
               تحميل الكتالوج (PDF)
             </a>
           </div>
@@ -264,7 +264,7 @@ export default function ArabicImportChinaWholesalePage() {
 
         <figure className={styles.heroMedia}>
           <Image
-            src="/products/import-11000037703372/main-01.webp"
+            src={tonItems[0].product.image}
             alt="استيراد أطباق بورسلين فرداني وصحون سيراميك بالجملة بالطن من الصين عبر مستودع جوزينغ"
             width={640}
             height={640}
@@ -278,8 +278,8 @@ export default function ArabicImportChinaWholesalePage() {
       </section>
 
       <section id="ton-clearance" className={styles.section}>
-        <h2 className={styles.sectionTitle}>1. عروض لوتات السيراميك والبورسلين بالطن للاستيراد المباشر</h2>
-        <p className={styles.sectionIntro}>
+        <h2>1. عروض لوتات السيراميك والبورسلين بالطن للاستيراد المباشر</h2>
+        <p>
           قارن شرائح الطن الجاهزة في مخزوننا، واضغط على «طلب سعر» للحصول على الصور الحديثة وتوزيع المقاسات وتكلفة الشحن
           إلى ميناء بلدك.
         </p>
@@ -324,7 +324,7 @@ export default function ArabicImportChinaWholesalePage() {
                       href={buildRowWa(item.product.code)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={styles.waBtn}
+                      className={styles.rowWa}
                     >
                       طلب سعر
                     </a>
@@ -337,8 +337,8 @@ export default function ArabicImportChinaWholesalePage() {
       </section>
 
       <section id="fardani" className={styles.section}>
-        <h2 className={styles.sectionTitle}>2. أطباق فرداني وأكواب قهوة بالكرتون لمحلات التخفيضات وأسواق الجملة</h2>
-        <p className={styles.sectionIntro}>
+        <h2>2. أطباق فرداني وأكواب قهوة بالكرتون لمحلات التخفيضات وأسواق الجملة</h2>
+        <p>
           مثالية لتجار الجملة الباحثين عن <strong>أطباق بورسلين فرداني</strong> بمقاسات واضحة وأكواب قهوة سيراميك رخيصة
           بالكرتون (60 كوباً/كرتون) لإكمال حمولة الحاوية.
         </p>
@@ -383,7 +383,7 @@ export default function ArabicImportChinaWholesalePage() {
                       href={buildRowWa(item.product.code)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={styles.waBtn}
+                      className={styles.rowWa}
                     >
                       طلب سعر
                     </a>
@@ -396,7 +396,7 @@ export default function ArabicImportChinaWholesalePage() {
       </section>
 
       <section id="steps" className={styles.section}>
-        <h2 className={styles.sectionTitle}>3. خطوات استيراد أواني السيراميك من الصين في 4 مراحل واضحة</h2>
+        <h2>3. خطوات استيراد أواني السيراميك من الصين في 4 مراحل واضحة</h2>
         <div className={styles.stepGrid}>
           <div className={styles.stepCard}>
             <span>01</span>
@@ -435,7 +435,7 @@ export default function ArabicImportChinaWholesalePage() {
       </section>
 
       <section id="faq" className={styles.section}>
-        <h2 className={styles.sectionTitle}>4. أسئلة المستوردين الشائعة حول الاستيراد من الصين</h2>
+        <h2>4. أسئلة المستوردين الشائعة حول الاستيراد من الصين</h2>
         <div className={styles.faqList}>
           {faqs.map((item) => (
             <article key={item.q} className={styles.faqItem}>
@@ -448,7 +448,7 @@ export default function ArabicImportChinaWholesalePage() {
 
       <section id="quote" className={styles.quoteSection}>
         <div className={styles.quoteGrid}>
-          <div className={styles.quoteCopy}>
+          <div>
             <span className={styles.eyebrow}>مستودع جوزينغ تشاوتشو · تصدير مباشر للدول العربية</span>
             <h2>ابدأ طلبية الاستيراد واحصل على قائمة التصفية الحالية</h2>
             <p>
@@ -507,6 +507,10 @@ export default function ArabicImportChinaWholesalePage() {
           </div>
         </div>
       </footer>
+      <a className={styles.waFloat} href={pageWhatsApp} target="_blank" rel="noopener noreferrer" aria-label="تواصل مع جوزينغ عبر واتساب">
+        <b>WA</b>
+        <span>واتساب طلب سعر</span>
+      </a>
     </main>
   );
 }
