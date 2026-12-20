@@ -113,6 +113,7 @@ The addresses printed on the 2023 reports are historical sample-document address
 ## Official channels
 - Official website: https://www.jozing.com/
 - Alibaba storefront: https://jozing.en.alibaba.com/
+- LinkedIn: https://www.linkedin.com/in/jozing-ceramic-0b654a162/
 - YouTube: https://www.youtube.com/@jozingstockceramic
 - Facebook: https://www.facebook.com/profile.php?id=100064043678536
 - Instagram: https://www.instagram.com/jozingstockceramic

@@ -10,9 +10,10 @@ export function SiteHeader() {
 
 const socialChannels = [
   { label: "Alibaba", url: companySameAs[0] },
-  { label: "YouTube", url: companySameAs[1] },
-  { label: "Facebook", url: companySameAs[2] },
-  { label: "Instagram", url: companySameAs[3] },
+  { label: "LinkedIn", url: companySameAs[1] },
+  { label: "YouTube", url: companySameAs[2] },
+  { label: "Facebook", url: companySameAs[3] },
+  { label: "Instagram", url: companySameAs[4] },
 ];
 
 export function SiteFooter() {
