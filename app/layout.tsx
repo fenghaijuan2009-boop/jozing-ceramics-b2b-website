@@ -56,7 +56,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       "custom ceramic mug manufacturing",
       "ceramic export packing",
     ],
-    knowsLanguage: ["en", "zh", "es", "fr", "pt", "ar", "vi", "id", "th"],
+    knowsLanguage: ["en", "zh", "es", "fr", "pt", "ar", "vi", "id", "th", "de"],
     areaServed: "Worldwide",
     sameAs: companySameAs,
     hasOfferCatalog: {
@@ -72,7 +72,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       ],
     },
     address: { "@type": "PostalAddress", streetAddress: company.streetAddress, addressLocality: company.addressLocality, addressRegion: company.addressRegion, addressCountry: company.addressCountry },
-    contactPoint: { "@type": "ContactPoint", telephone: company.telephone, email: company.email, contactType: "sales", areaServed: "Worldwide", availableLanguage: ["English", "Chinese", "Spanish", "French", "Arabic", "Portuguese", "Vietnamese", "Indonesian", "Thai"] },
+    contactPoint: { "@type": "ContactPoint", telephone: company.telephone, email: company.email, contactType: "sales", areaServed: "Worldwide", availableLanguage: ["English", "Chinese", "Spanish", "French", "Arabic", "Portuguese", "Vietnamese", "Indonesian", "Thai", "German"] },
   };
   const organizationWithReports = { ...organization, legalName: company.legalName, subjectOf: reportStructuredData };
   const website = {
