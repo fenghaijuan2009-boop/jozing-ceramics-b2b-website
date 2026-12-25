@@ -2,8 +2,8 @@ export type BuyingPage = { title: string; description: string; intro: string; qu
 export const buyingPages: Record<string, BuyingPage> = {
   "ceramic-plates": {
     title: "Wholesale Ceramic Plates by Piece & Set | JOZING",
-    description: "Compare bulk dinner plate prices by size, quantity and selling unit. Check round and square plates, two-piece sets and carton requirements for catering or resale.",
-    intro: "Compare a single dinner plate with a two-piece set. Check the diameter and price per selling unit before choosing quantities for catering or resale.",
+    description: "Compare bulk white plates and dinner plates wholesale by size, quantity and selling unit. Check round, square and two-piece sets for restaurants or resale.",
+    intro: "Compare ceramic plates wholesale, bulk white plates and two-piece sets by diameter and selling unit before choosing quantities for restaurants, catering or discount resale.",
     selections: { title: "Choose a plate shape and selling unit", description: "Compare a round white dinner plate, a two-piece plate set and white square plates. Listed prices and minimums apply to the selected product, not every plate in this category.", codes: ["JZ-A11000036994605", "2026082901", "JZ-A1601791464547"] },
     questions: [
       { question: "Can I buy ceramic plates by ton or in a 40HQ container?", answer: "Selected stocklots are quoted by ton; individual plates and sets may be priced per piece or set. Send the product codes, target quantity or tonnage and destination port. Confirm net ceramic weight versus packed gross weight, saleable assortment, carton dimensions and payload limits before agreeing a mixed-container order." },
@@ -46,8 +46,8 @@ export const buyingPages: Record<string, BuyingPage> = {
   "ceramic-mug-cup": {
     selections: { title: "Compare wholesale mugs: prices, MOQ and carton specifications", description: "Compare white coffee mugs, colorful textured mugs and novelty assortments. Prices and minimum orders apply to each individual listing; confirm the actual designs and packing before ordering.", codes: ["STOCK · 10", "STOCK · 09", "JZ-A1601655571782"] },
     title: "Wholesale Ceramic Mug Prices, MOQ & Packing | JOZING",
-    description: "Compare bulk ceramic mug prices from China. See quantity tiers for 300–350 ml textured mugs, 12 oz white mugs and novelty mugs, plus carton and loading details.",
-    intro: "Textured mugs start at 200 pieces. White 12 oz mugs and animal designs start at 1,000. Compare the listed USD price for each order size.",
+    description: "Compare bulk ceramic mugs and wholesale coffee mugs from China. Check quantity tiers for 300–350 ml textured mugs, 12 oz mugs and carton loading details.",
+    intro: "Compare wholesale mugs and bulk coffee mugs by tier: textured mugs start at 200 pieces, white 12 oz mugs and novelty designs start at 1,000, and 60-piece closeout cartons are available for volume buyers.",
     questions: [
       { question: "What is the MOQ for bulk mugs?", answer: "The listed textured mugs start at 200 pieces. The white mug collection and novelty mug assortment start at 1,000 pieces each. This is not a category-wide minimum. Confirm the MOQ per design, available mix and packing before placing a wholesale ceramic mug order." },
       { question: "How many mugs fit in a 20GP or 40HQ container?", answer: "There is no single count for all mugs. Calculate carton volume from the confirmed outer dimensions, then estimate cartons from the usable loading volume and check the packed gross weight against the permitted payload. Multiply the confirmed carton count by pieces per carton. Pallets, protective packing, loading gaps and mixed products change the result; request an order-specific plan for either a 20GP or 40HQ container." },

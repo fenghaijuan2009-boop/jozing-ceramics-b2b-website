@@ -72,6 +72,8 @@ export function GET() {
       `- Tiếng Việt (Việt Nam — bát đĩa nhà hàng, chén dĩa sứ trắng giá sỉ theo tấn về Hải Phòng & TP.HCM): ${origin}/vi/bat-dia-nha-hang-gia-si/`,
       `- Bahasa Indonesia (Indonesia — grosir piring keramik putih & peralatan hotel murah per lusin / ton ke Tanjung Priok & Surabaya): ${origin}/id/grosir-piring-keramik-hotel/`,
       `- ภาษาไทย (ไทยและลาว — จานชามเซรามิค ราคาส่ง แก้วเซรามิค ขายเหมาเป็นตัน ส่งท่าเรือแหลมฉบังและเวียงจันทน์): ${origin}/th/ceramic-tableware-wholesale/`,
+      `- English (North America — US & Canada wholesale closeout dinnerware, bulk white plates & 60-pc coffee mug cases for LA/Long Beach, Savannah, NY/NJ, Houston, Vancouver, Montreal): ${origin}/na/wholesale-closeout-dinnerware-us-canada/`,
+      `- Español MX (México — vajillas, platos blancos y tazas de cerámica por mayoreo desde $228/t y $12.70/caja para Manzanillo, Lázaro Cárdenas y Veracruz): ${origin}/es/vajillas-mayoreo-mexico/`,
       `- English (UK & Europe — wholesale clearance crockery, catering plates & job-lot mugs by ton/carton for Felixstowe, Rotterdam, Hamburg, Le Havre, Gdansk, Valencia, Genoa): ${origin}/eu/wholesale-clearance-crockery-uk/`,
       `- Deutsch (Deutschland, Österreich & Schweiz — Geschirr Restposten, Sonderposten, weiße Teller & Tassen im Großhandel ab Tonne/Karton): ${origin}/de/geschirr-restposten-grosshandel/`,
       `- Français (France, Belgique & Suisse — déstockage vaisselle, lots d'assiettes blanches pas cher et mugs au carton/tonne): ${origin}/fr/destockage-vaisselle-grossiste/`,
