@@ -11,6 +11,7 @@ import { stockCategories } from "../../stock-categories";
 import { SiteFooter, SiteHeader } from "../../site-shell";
 import { offerQuantity, unitPrice } from "../../offer-quantity";
 import { ProductGallery } from "../product-gallery";
+import "./product-actions.css";
 
 const origin = "https://www.jozing.com";
 
@@ -73,7 +74,22 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         <nav className="breadcrumbs"><Link href="/">Home</Link><span>/</span><a href={categoryUrl}>{categoryName}</a><span>/</span><b>{breadcrumbName ?? product.code}</b></nav>
           <p className="eyebrow">{isOem ? "OEM / ODM" : "READY STOCK"} · {product.code}</p><h1>{product.name}</h1>
           {product.tiers ? <div className="detail-prices" data-price-layout={product.priceLayout}><h2>{product.priceLabel ?? "Tier pricing"}</h2>{product.tiers.map((tier) => <div key={tier.quantity}><strong>{tier.price}</strong><span>{tier.quantity}</span></div>)}</div> : null}
-        <div className="product-quote-actions"><a className="btn primary" href={inquiryUrl}>Request a quote</a><a className="btn text" href={whatsappUrl} target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div>
+        <div className="product-quote-actions">
+          <a className="btn primary" href={inquiryUrl}>Request a quote</a>
+          <a
+            className="btn product-wa"
+            href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Chat on WhatsApp about ${product.name} (opens in a new tab)`}
+          >
+            <span className="product-wa-logo" aria-hidden="true" />
+            <span><span className="product-wa-prefix">Chat on </span>WhatsApp</span>
+            <svg className="product-wa-arrow" aria-hidden="true" viewBox="0 0 16 16" fill="none">
+              <path d="M3.5 12.5l9-9m-8 0h8v8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </a>
+        </div>
         <p className="product-intro">{product.type.trim().replace(/\.$/, "")}. {isOem ? "Discuss customization, order quantity, sampling, packaging and production lead time with our team." : "Availability changes quickly; confirm current quantity, condition, packing and loading plan before ordering."}</p>
         {product.description ? <p className="product-description">{product.description}</p> : null}
         <dl className="spec-list">

@@ -1,0 +1,80 @@
+/* JOZING • product detail actions only */
+.product-detail .product-quote-actions {
+  container: product-cta / inline-size;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 12px;
+}
+.product-quote-actions > .btn {
+  box-sizing: border-box;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 22px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-align: center;
+  border-radius: 999px;
+}
+.product-quote-actions > .product-wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-inline: 20px;
+  color: #082d21;
+  background: #25d366;
+  box-shadow: 0 5px 14px rgb(14 123 61 / 14%);
+  text-decoration: none;
+  transition: background-color 160ms ease, box-shadow 160ms ease;
+}
+.product-wa > .product-wa-logo {
+  flex: none;
+  width: 23px;
+  height: 23px;
+  background: currentColor;
+  -webkit-mask: url("/social/whatsapp.svg") center / contain no-repeat;
+  mask: url("/social/whatsapp.svg") center / contain no-repeat;
+}
+.product-wa > .product-wa-arrow {
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+@media (hover: hover) {
+  .product-quote-actions > .product-wa:hover {
+    background: #20c75e;
+    box-shadow: 0 6px 16px rgb(14 123 61 / 22%);
+  }
+}
+.product-quote-actions > .product-wa:active {
+  background: #1cba58;
+}
+.product-quote-actions > .btn:focus-visible {
+  outline: 3px solid #0d2b22;
+  outline-offset: 3px;
+}
+@container product-cta (width < 405px) {
+  .product-quote-actions > .btn {
+    flex: 1 1 130px;
+    padding-inline: 8px;
+    gap: 8px;
+    font-size: 14px;
+  }
+  .product-wa .product-wa-prefix { display: none; }
+}
+@container product-cta (width < 340px) {
+  .product-wa > .product-wa-arrow { display: none; }
+  .product-quote-actions > .btn { font-size: 13px; }
+}
+@container product-cta (width < 280px) {
+  .product-quote-actions > .btn { flex-basis: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .product-quote-actions > .product-wa { transition: none; }
+}
+@media (forced-colors: active) {
+  .product-quote-actions > .btn { border: 1px solid LinkText; }
+  .product-wa > .product-wa-logo { background: LinkText; forced-color-adjust: none; }
+}
