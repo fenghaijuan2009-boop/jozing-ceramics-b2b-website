@@ -1,3 +1,4 @@
+import { GuideDirectory } from "../guides/guide-directory";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,7 +7,7 @@ import styles from "./catalog.module.css";
 
 const pdf = "/JOZING-Stock-Ceramic-Catalog-2026.pdf";
 const catalogTitle = "Download Wholesale Ceramic Tableware PDF Catalog | JOZING";
-const catalogDescription = "View or download the 93-page 2026 JOZING wholesale ceramic tableware PDF catalog and price list. Send your selected product codes and quantities for a factory quotation.";
+const catalogDescription = "View or download the 93-page 2026 JOZING wholesale ceramic tableware PDF catalog and price list. Send your selected product codes and quantities for a wholesale quotation.";
 export const metadata: Metadata = {
   title: catalogTitle,
   description: catalogDescription,
@@ -55,6 +56,7 @@ export default function ProductCatalogPage() {
         <span>Product Catalog and Price from JOZING ↗</span>
       </a>
     </section>
+    <GuideDirectory />
     <SiteFooter />
   </main>;
 }

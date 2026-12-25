@@ -9,7 +9,7 @@ import { InquiryForm } from "../../inquiry-form";
 const pagePath = "/ar/import-ceramic-china-wholesale/";
 const pageTitle = "استيراد أواني وصحون سيراميك بالجملة من الصين | JOZING";
 const pageDescription =
-  "دليل استيراد أطباق البورسلين الفرداني وصحون السيراميك وأكواب القهوة بالطن من $228/طن من الصين لتجار الجملة في السعودية والإمارات ومصر والأردن والعراق.";
+  "دليل استيراد أطباق البورسلين الفرداني وصحون السيراميك وأكواب القهوة بالطن من الصين لتجار الجملة في السعودية والإمارات ومصر والأردن والعراق.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20JOZING%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%8A%D8%B1%D8%A7%D8%AF%20%D8%A3%D8%B7%D8%A8%D8%A7%D9%82%20%D8%A8%D9%88%D8%B1%D8%B3%D9%84%D9%8A%D9%86%20%D9%81%D8%B1%D8%AF%D8%A7%D9%86%D9%8A%20%D9%88%D8%B5%D8%AD%D9%88%D9%86%20%D8%B3%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D9%83%20%D8%A8%D8%A7%D9%84%D8%B7%D9%86%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%8A%D9%86%20(ar%2Fimport-ceramic-china-wholesale).%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9%2F%D8%A7%D9%84%D9%85%D9%8A%D9%86%D8%A7%D8%A1%3A%20___%20%2F%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9%3A%20___";
@@ -228,7 +228,7 @@ export default function ArabicImportChinaWholesalePage() {
           <p>
             موجّه لمستوردي الأدوات المنزلية بالجملة، وتجار <strong>أطباق البورسلين الفرداني</strong> في مصر والأردن
             والعراق، وسلاسل التخفيضات في السعودية والإمارات. اشترِ مباشرة من مخزون التصفية الجاهز في تشاوتشو بدءاً من{" "}
-            <strong dir="ltr">$228/ton</strong> للصحون البيضاء المشكّلة و<strong dir="ltr">$12.70</strong> لكرتون 60
+            <strong dir="ltr">$228/ton</strong> عند طلب 28 طنًا فأكثر للصحون البيضاء المشكّلة و<strong dir="ltr">$12.70</strong> لكرتون 60
             كوب قهوة، مع شفافية كاملة في الوزن والتعبئة قبل الشحن.
           </p>
           <div className={styles.heroActions}>
@@ -244,7 +244,7 @@ export default function ArabicImportChinaWholesalePage() {
           </div>
           <div className={styles.trustGrid}>
             <div className={styles.trustItem}>
-              <strong dir="ltr">$228 – $588 / طن</strong>
+              <strong dir="ltr">$228 – $588 / طن</strong> (سعر 228 دولارًا يخص التشكيلة البيضاء من 28 طنًا)
               <span>لوتات تصفية بيضاء، فندقية، سوداء وملونة</span>
             </div>
             <div className={styles.trustItem}>

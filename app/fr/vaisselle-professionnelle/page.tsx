@@ -10,7 +10,7 @@ const path = "/fr/vaisselle-professionnelle/";
 const englishPath = "/stock/dinner-set-tableware/";
 const pageTitle = "Vaisselle en Gros de Chine | Assiettes & Lots | JOZING";
 const pageDescription =
-  "Fournisseur chinois de vaisselle en gros : assiettes en porcelaine dès 0,17 $, mugs et lots dès 228 $/t. Expédition vers Dakar, Abidjan, Cotonou et Matadi.";
+  "Fournisseur chinois de vaisselle en gros : assiettes en porcelaine dès 0,17 $, mugs et lots à la tonne. Expédition vers Dakar, Abidjan, Cotonou et Matadi.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Bonjour%20JOZING%2C%20je%20souhaite%20un%20devis%20de%20vaisselle%20en%20gros%20(page%20fr%2Fvaisselle-professionnelle).%20Pays%20%3A%20___%20%2F%20Port%20ou%20ville%20%3A%20___%20%2F%20R%C3%A9f%C3%A9rence%20%3A%20___%20%2F%20Quantit%C3%A9%20%3A%20___";
@@ -154,7 +154,7 @@ const faqs = [
   },
   {
     q: "Pourquoi acheter des lots de vaisselle à la tonne pour un magasin discount ou un marché de gros ?",
-    a: "L’achat à la tonne (dès 228 $ US/t sur la vaisselle blanche assortie STOCK · 15) permet aux grands grossistes d’obtenir un coût par pièce très bas pour la revente en gros et demi-gros. Demandez toujours la liste de colisage (nombre de pièces vendables, poids net céramique vs poids brut emballé) avant de calculer votre prix de revient.",
+    a: "L’achat à la tonne (228 $ US/t dès 28 tonnes sur la vaisselle blanche assortie STOCK · 15) permet aux grands grossistes d’obtenir un coût par pièce très bas pour la revente en gros et demi-gros. Demandez toujours la liste de colisage (nombre de pièces vendables, poids net céramique vs poids brut emballé) avant de calculer votre prix de revient.",
   },
   {
     q: "Peut-on mélanger plusieurs modèles dans un conteneur 20GP ou 40HQ ou expédier en groupage (LCL) ?",
@@ -314,7 +314,7 @@ export default function ProfessionalTableware() {
         <div>
           <p className={styles.eyebrow}>FOURNISSEUR CHINOIS DIRECT · SÉNÉGAL · CÔTE D&apos;IVOIRE · BÉNIN · RD CONGO · MAROC</p>
           <h1>Vaisselle en gros depuis la Chine : assiettes, tasses et lots à la tonne pour grossistes</h1>
-          <p className={styles.badges}>Lots dès 228 $ US/tonne · Assiettes dès 0,17 $ US · Mugs par carton ou conteneur</p>
+          <p className={styles.badges}>Lots à 228 $ US/tonne dès 28 tonnes · Assiettes dès 0,17 $ US · Mugs par carton ou conteneur</p>
           <p>
             JOZING Ceramics ({company.legalName}, expérience céramique depuis 2003) est un{" "}
             <strong>fournisseur chinois de vaisselle en gros</strong> disposant d&apos;un entrepôt de 6 000 m² à

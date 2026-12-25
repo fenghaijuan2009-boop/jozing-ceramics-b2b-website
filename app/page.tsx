@@ -24,14 +24,14 @@ import { SiteHeader, SiteFooter } from "./site-shell";
 import "./home-optimization.css";
 import { ProductCard } from "./product-card";
 
-const homeTitle = "Ceramic Tableware Manufacturer & Wholesale Ready Stock | JOZING";
-const homeDescription = "Factory-direct ceramic tableware manufacturer and ceramics wholesaler in Chaozhou, China. Buy wholesale ready stock by piece, carton or ton, or custom OEM/ODM dinnerware.";
+const homeTitle = "Wholesale Ceramic Tableware Supplier | Ready Stock & OEM | JOZING";
+const homeDescription = "Source wholesale ceramic plates, bowls, mugs and dinnerware from Chaozhou, China. Compare ready stock by piece, carton or ton and request custom OEM/ODM supply.";
 export const metadata: Metadata = {
   title: homeTitle,
   description: homeDescription,
-  keywords: ["ceramic tableware manufacturer", "tableware supplier", "ceramics wholesaler", "wholesale ceramic tableware", "wholesale dinnerware", "custom dinnerware", "clearance ceramic tableware", "stocklot porcelain dinnerware", "bulk porcelain by ton", "jozing"],
+  keywords: ["ceramic tableware supplier", "tableware supplier", "ceramics wholesaler", "wholesale ceramic tableware", "wholesale dinnerware", "custom dinnerware", "clearance ceramic tableware", "stocklot porcelain dinnerware", "bulk porcelain by ton", "jozing"],
   alternates: { canonical: "https://www.jozing.com/" },
-  openGraph: { title: homeTitle, description: homeDescription, url: "https://www.jozing.com/", type: "website", images: [{ url: "/og.png", width: 1734, height: 907, alt: "JOZING ceramic tableware manufacturer and wholesale ready stock" }] },
+  openGraph: { title: homeTitle, description: homeDescription, url: "https://www.jozing.com/", type: "website", images: [{ url: "/og.png", width: 1734, height: 907, alt: "JOZING ceramic tableware supplier and wholesale ready stock" }] },
   twitter: { card: "summary_large_image", title: homeTitle, description: homeDescription, images: ["/og.png"] },
 };
 export type PriceTier = { price: string; quantity: string };
@@ -1323,7 +1323,7 @@ export const allProducts: StockLot[] = [
     ]
   },
   { code:"STOCK · 14", name:"Ready Stock Black Porcelain Dinnerware by the Ton", type:"Modern black porcelain plates and bowls", pack:"Sold by ton", stock:"1 ton", image:"/products/black-dinnerware-1600788258230/main-01.webp", gallery:["/products/black-dinnerware-1600788258230/main-01.webp","/products/black-dinnerware-1600788258230/main-02.webp","/products/black-dinnerware-1600788258230/main-03.webp","/products/black-dinnerware-1600788258230/main-04.webp","/products/black-dinnerware-1600788258230/main-05.webp","/products/black-dinnerware-1600788258230/main-06.webp"], priceLabel:"Price / ton", tiers:[{price:"$515",quantity:"1–14 tons"},{price:"$485",quantity:"15–27 tons"},{price:"$455",quantity:"≥28 tons"}], material:"Ceramic / porcelain", colors:"Black", microwaveSafe:true, dishwasherSafe:true, description:"Modern black ceramic dinnerware stock lot with assorted plates, bowls and serving pieces. Suitable for home, hotel, restaurant, coffee service and mixed-container buyers. Availability changes quickly; confirm the current quantity, condition, packing and loading plan before ordering.", specificationsOnly:true, specifications:[{label:"Product code",value:"STOCK · 14"},{label:"Model number",value:"2026062101"},{label:"Material",value:"Ceramic"},{label:"Dinnerware type",value:"Dinnerware sets"},{label:"Shape",value:"Multiple"},{label:"Style",value:"Modern"},{label:"Color",value:"Black"},{label:"Features",value:"Durable, stocked, eco-friendly, microwave safe"},{label:"Microwave safe",value:"Yes"},{label:"Dishwasher safe",value:"Yes"},{label:"Usage",value:"Home, hotel, restaurant, coffee, salad and beverages"},{label:"Quality grade",value:"A grade"},{label:"Brand",value:"JOZING"},{label:"Place of origin",value:"Guangdong, China"},{label:"Starting MOQ",value:"1 ton"},{label:"Delivery time",value:"1–7 days; confirm before ordering"},{label:"Carton size",value:"50 × 30 × 30 cm"},{label:"Weight per carton",value:"23–24 kg / carton"},{label:"Packing quantity",value:"60–70 pieces / carton"},{label:"Cartons per ton",value:"40–43 cartons"},{label:"OEM / ODM",value:"Subject to order quantity"}] },
-  { code:"STOCK · 15", name:"Factory Direct White Ceramic Plates Bowls Dishes Mix Packaging", type:"White ceramic mixed packaging", pack:"Sold by ton", stock:"1 ton", image:"/products/featured-row-15.webp", tiers:[{price:"$258",quantity:"1–9 tons"},{price:"$242",quantity:"10–27 tons"},{price:"$228",quantity:"≥28 tons"}] },
+  { code:"STOCK · 15", name:"Mixed White Ceramic Plates, Bowls and Dishes by the Ton", type:"White ceramic mixed packaging", pack:"Sold by ton", stock:"1 ton", image:"/products/featured-row-15.webp", tiers:[{price:"$258",quantity:"1–9 tons"},{price:"$242",quantity:"10–27 tons"},{price:"$228",quantity:"≥28 tons"}] },
   { code:"STOCK · 16", name:"Unbeatable Bulk Pricing Porcelain Stackable Baking Pans Mixed Sale by Ton", type:"Stackable baking pans · mixed sale", pack:"Sold by ton", stock:"1 ton", image:"/products/featured-row-16.webp", gallery:["/products/bakeware-1601779255006/main-01.webp","/products/bakeware-1601779255006/main-02.webp","/products/bakeware-1601779255006/main-03.webp","/products/bakeware-1601779255006/main-04.webp","/products/bakeware-1601779255006/main-05.webp","/products/bakeware-1601779255006/main-06.webp"], specificationsOnly:true, specifications:[{label:"Product code",value:"STOCK · 16"},{label:"Baking dishes & pans type",value:"Souffle Dishes & Ramekins"},{label:"Material",value:"Ceramic"},{label:"Shape",value:"Various"},{label:"Coating",value:"Ceramic Coating"},{label:"Thickness",value:"Various"},{label:"Feature",value:"Durable, Eco-Friendly, food safe"},{label:"Model number",value:"2026050702"},{label:"Place of origin",value:"Guangdong, China"},{label:"Brand name",value:"Jozing"},{label:"Usage",value:"Home Kitchen"},{label:"Carton Size",value:"44*44*31CM"},{label:"Weight Per Box",value:"22-23KG/CTN"},{label:"Quantity of Each Carton",value:"30-35PCS/CTN"},{label:"Per ton, Number of Boxes",value:"43-45CTN"},{label:"Color",value:"Mix"}], tiers:[{price:"$609",quantity:"1–9 tons"},{price:"$594",quantity:"10–27 tons"},{price:"$565",quantity:"≥28 tons"}] },
   { code:"STOCK · 17", name:"3.5inch Fluted Ceramic Ramekin Set", type:"Colorful fluted ceramic ramekins", pack:"Sold by piece", stock:"200 pieces", image:"/products/featured-row-17.webp", priceLabel:"Price / piece", tiers:[{price:"$0.15",quantity:"200–1,999 pieces"},{price:"$0.13",quantity:"2,000–9,999 pieces"},{price:"$0.12",quantity:"≥10,000 pieces"}] },
   {
@@ -1508,7 +1508,7 @@ export const allProducts: StockLot[] = [
   { code:"STOCK · 19", name:"Clearance Stock Unbeatable Bulk Pricing Porcelain Wavy Edge Serving Dish", type:"Wavy-edge porcelain serving dishes", pack:"Sold by piece", stock:"200 pieces", image:"/products/featured-row-19.webp", priceLabel:"Price / piece", tiers:[{price:"$0.41",quantity:"200–2,999 pieces"},{price:"$0.40",quantity:"3,000–49,999 pieces"},{price:"$0.39",quantity:"≥50,000 pieces"}] },
   importedStockProducts.find(product => product.code === "STOCK · 20")!,
   { code:"STOCK · 21", name:"Wholesale Vintage Embossed White Ceramic 8-inch and 10-inch Dinnerware Set for Wedding", type:"Vintage embossed white ceramic dinnerware", pack:"Sold by set", stock:"200 sets", image:"/products/featured-row-21.webp", priceLabel:"Price / set", tiers:[{price:"$0.90",quantity:"200–999 sets"},{price:"$0.80",quantity:"1,000–4,999 sets"},{price:"$0.70",quantity:"≥5,000 sets"}] },
-  { code:"STOCK · 22", name:"Factory Direct Large 14–20 inch Porcelain White Serving Platters Stocked Sell by Ton", type:"Large white porcelain serving platters", pack:"Sold by ton", stock:"1 ton", image:"/products/featured-row-22.webp", priceLabel:"Price / ton", tiers:[{price:"$430",quantity:"1–14 tons"},{price:"$420",quantity:"15–27 tons"},{price:"$410",quantity:"≥28 tons"}] },
+  { code:"STOCK · 22", name:"14–20 Inch White Porcelain Serving Platters by the Ton", type:"Large white porcelain serving platters", pack:"Sold by ton", stock:"1 ton", image:"/products/featured-row-22.webp", priceLabel:"Price / ton", tiers:[{price:"$430",quantity:"1–14 tons"},{price:"$420",quantity:"15–27 tons"},{price:"$410",quantity:"≥28 tons"}] },
   { code:"STOCK · 23", name:"Romantic Heart Lace Pink Ceramic Dessert Plate Set Sell by Cartons", type:"Pink heart-lace ceramic dessert plates", pack:"Sold by carton", stock:"6 cartons", image:"/products/featured-row-23.webp", gallery:["/products/pink-lace-1601769468616/main-01.webp","/products/pink-lace-1601769468616/main-02.webp","/products/pink-lace-1601769468616/main-03.webp","/products/pink-lace-1601769468616/main-04.webp","/products/pink-lace-1601769468616/main-05.webp","/products/pink-lace-1601769468616/main-06.webp"], priceLabel:"Price / carton", tiers:[{price:"$24",quantity:"6–99 cartons"},{price:"$23",quantity:"100–299 cartons"},{price:"$22",quantity:"≥300 cartons"}] },
   { code:"STOCK · 24", name:"Wholesale Price Ready Stock Mix Gold Inlay Luxury Porcelain Ceramic Tableware Set Sell by Ton", type:"Mixed gold-inlay luxury porcelain", pack:"Sold by ton", stock:"1 ton", image:"/products/featured-row-24.webp", gallery:["/products/gold-inlay-1601699109013/main-01.webp","/products/gold-inlay-1601699109013/main-02.webp","/products/gold-inlay-1601699109013/main-03.webp","/products/gold-inlay-1601699109013/main-04.webp","/products/gold-inlay-1601699109013/main-05.webp","/products/gold-inlay-1601699109013/main-06.webp"], priceLabel:"Price / ton", tiers:[{price:"$1,172",quantity:"1–4 tons"},{price:"$1,128",quantity:"5–9 tons"},{price:"$1,100",quantity:"≥10 tons"}] },
 ];
@@ -1536,15 +1536,15 @@ const realPhotos = [
 const homeFaqs = [
   {
     q: "Where can I buy wholesale ceramic tableware and clearance stocklots directly from China?",
-    a: "Source factory-direct wholesale ceramic tableware and clearance stocklots from JOZING in Chaozhou, Guangdong, China. Our ready-stock range includes porcelain and stoneware plates, bowls, mugs, serving platters and hotel dinnerware for importers, wholesalers and hospitality buyers.",
+    a: "Source wholesale ceramic tableware and clearance stocklots from JOZING in Chaozhou, Guangdong, China. Our ready-stock range includes porcelain and stoneware plates, bowls, mugs, serving platters and hotel dinnerware for importers, wholesalers and hospitality buyers.",
   },
   {
     q: "How is JOZING stocklot porcelain priced and what is the MOQ?",
     a: "Pricing depends on the product and order quantity, with lots sold by piece, set, carton or ton. Selected ready-stock items start from 200 pieces (such as 3.5-inch fluted ramekins at $0.15/piece for 200–1,999 pieces), while mixed ton-priced stocklots start from 1 ton. Mixed-SKU container loading is available against your shortlist.",
   },
   {
-    q: "Does JOZING offer OEM and ODM custom ceramic dinnerware manufacturing?",
-    a: "Yes. Beyond ready stock, JOZING operates as an OEM and ODM ceramic dinnerware and ceramic mug manufacturer. Buyers can customize existing shapes (ODM) with custom glazes, reactive finishes, decals, backstamp logos and retail packaging, or develop bespoke molds (OEM) for repeatable hotel and retail collections.",
+    q: "Can JOZING arrange custom ceramic dinnerware and mugs?",
+    a: "Yes. JOZING coordinates OEM and ODM sourcing for ceramic dinnerware and mugs. Buyers can customize existing shapes (ODM) with custom glazes, reactive finishes, decals, backstamp logos and retail packaging, or develop bespoke molds (OEM) for repeatable hotel and retail collections.",
   },
   {
     q: "How fast can JOZING ship clearance ceramic stocklots and what trade terms apply?",
@@ -1565,15 +1565,20 @@ export default function Home() {
   return <main className="optimized-home"><SiteHeader />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     <section className="sourcing-hero shell" id="top" aria-labelledby="home-title">
-      <div><p className="eyebrow">JOZING · CERAMIC TABLEWARE MANUFACTURER &amp; WHOLESALE SUPPLIER</p>
-        <h1 id="home-title">Ceramic tableware manufacturer.<br /><em>Ready stock &amp; custom supply.</em></h1>
-        <p className="sourcing-lead">Factory-direct ceramics wholesaler in Chaozhou, China. Source wholesale ceramic plates, bowls, mugs and dinnerware sets by piece, carton or ton—or develop custom OEM/ODM collections for your brand.</p>
+      <div><p className="eyebrow">JOZING · CHAOZHOU, CHINA</p>
+        <h1 id="home-title">Wholesale ceramic tableware.<br /><em>Ready stock &amp; custom orders.</em></h1>
+        <p className="sourcing-lead">JOZING supplies importers and wholesalers with ceramic plates, bowls, mugs and dinnerware sets. Compare stock by piece, carton or ton, or request a custom OEM/ODM collection.</p>
         <div className="sourcing-actions"><Link className="btn primary" href="/stock/">Browse ready stock</Link><Link className="btn text" href="/oem-odm/">OEM / ODM custom →</Link><Link className="btn text" href="/contact/">Request a quotation →</Link></div>
         <ul className="sourcing-benefits"><li>6,000 m² Chaozhou facility</li><li>Product-specific USD prices &amp; MOQs</li><li>Mixed-container &amp; OEM / ODM supply</li></ul>
       </div>
-      <figure><img src="/factory/jozing-stock-ceramic-poster-768.webp" srcSet="/factory/jozing-stock-ceramic-poster-480.webp 480w, /factory/jozing-stock-ceramic-poster-768.webp 768w, /factory/jozing-stock-ceramic-poster-1100.webp 1100w" sizes="(max-width: 620px) calc(100vw - 28px), (max-width: 1000px) 46vw, 550px" alt="JOZING ceramic tableware manufacturer and ready-stock ceramics poster featuring the facility, warehouse and ceramic plates" width="1392" height="1130" fetchPriority="high" /><figcaption>JOZING · Ceramic tableware manufacturer &amp; ready stock</figcaption></figure>
+      <figure>
+        <Link href="/stock/hot-sale-by-ton-carton/">
+          <img src="/products/cards-v2/2cd47379b4876f-720.webp" srcSet="/products/cards-v2/2cd47379b4876f-360.webp 360w, /products/cards-v2/2cd47379b4876f-720.webp 720w" sizes="(max-width: 620px) calc(100vw - 28px), (max-width: 1000px) 46vw, 550px" alt="Assorted colourful ceramic mugs, plates and serving dishes packed in open cartons" width="720" height="720" fetchPriority="high" />
+        </Link>
+        <figcaption>Mixed ceramic stock · <Link href="/stock/hot-sale-by-ton-carton/">Compare ton and carton prices →</Link></figcaption>
+      </figure>
     </section>
-    <section className="shell sourcing-nav" aria-label="Choose your purchasing route"><ProcurementNav /><div className="document-links"><Link href="/factory/test-reports/">SGS &amp; ZTS test reports →</Link><Link href="/supplier-profile/">Supplier facts →</Link><Link href="/oem-odm/custom-ceramic-mugs/">Custom ceramic mug manufacturer →</Link><Link href="/factory/culture/">Our culture &amp; values →</Link></div></section>
+    <section className="shell sourcing-nav" aria-label="Choose your purchasing route"><ProcurementNav /><div className="document-links"><Link href="/factory/test-reports/">SGS &amp; ZTS test reports →</Link><Link href="/supplier-profile/">Supplier facts →</Link><Link href="/oem-odm/custom-ceramic-mugs/">Custom ceramic mugs →</Link><Link href="/factory/culture/">Our culture &amp; values →</Link></div></section>
     <section className="stock-section home-stock-section" id="stock" aria-labelledby="featured-title"><div className="shell">
       <div className="compact-section-head"><div><p className="eyebrow">A STARTING POINT FOR YOUR SHORTLIST</p><h2 id="featured-title">Selected ready-stock ceramics.</h2></div><Link href="/stock/">View all {stockLots.length} stock products →</Link></div>
       <p className="section-intro">Compare each listing in its own selling unit. Prices, available designs and shipping dates are reconfirmed with your quotation.</p>
@@ -1593,7 +1598,7 @@ export default function Home() {
         <h2 id="clearance-faq-title">Frequently Asked Questions About JOZING Ceramic Tableware</h2>
         <article>
           <h3>1. {homeFaqs[0].q}</h3>
-          <p>Source factory-direct wholesale ceramic tableware and clearance stocklots from <strong><a href="https://www.jozing.com/">JOZING</a></strong> in Chaozhou, Guangdong, China. Our ready-stock range includes porcelain and stoneware plates, bowls, mugs, serving platters and hotel dinnerware for importers, wholesalers and hospitality buyers. <Link href="/stock/">Explore ready-stock ceramics</Link>.</p>
+          <p>Source wholesale ceramic tableware and clearance stocklots from <strong><a href="https://www.jozing.com/">JOZING</a></strong> in Chaozhou, Guangdong, China. Our ready-stock range includes porcelain and stoneware plates, bowls, mugs, serving platters and hotel dinnerware for importers, wholesalers and hospitality buyers. <Link href="/stock/">Explore ready-stock ceramics</Link>.</p>
         </article>
         <article>
           <h3>2. {homeFaqs[1].q}</h3>
@@ -1601,7 +1606,7 @@ export default function Home() {
         </article>
         <article>
           <h3>3. {homeFaqs[2].q}</h3>
-          <p>Yes. Beyond ready stock, JOZING operates as an <Link href="/oem-odm/">OEM and ODM ceramic dinnerware</Link> and <Link href="/oem-odm/custom-ceramic-mugs/">ceramic mug manufacturer</Link>. Customize existing shapes (ODM) with custom glazes, reactive finishes, decals, backstamp logos and retail packaging, or develop bespoke molds (OEM) for repeatable hotel and retail collections.</p>
+          <p>Yes. JOZING coordinates <Link href="/oem-odm/">OEM and ODM sourcing</Link> for ceramic dinnerware and <Link href="/oem-odm/custom-ceramic-mugs/">mugs</Link>. Buyers can customize existing shapes (ODM) with custom glazes, reactive finishes, decals, backstamp logos and retail packaging, or develop bespoke molds (OEM) for repeatable hotel and retail collections.</p>
         </article>
         <article>
           <h3>4. {homeFaqs[3].q}</h3>

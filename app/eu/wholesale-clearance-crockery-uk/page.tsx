@@ -9,7 +9,7 @@ import { InquiryForm } from "../../inquiry-form";
 const pagePath = "/eu/wholesale-clearance-crockery-uk/";
 const pageTitle = "Wholesale Clearance Crockery & White Plates UK/EU | JOZING";
 const pageDescription =
-  "Clearance white ceramic plates, bowls & mugs by ton ($228/t+) or carton from China for UK, EU discount chains, job lot buyers & catering wholesalers.";
+  "Clearance white ceramic plates, bowls & mugs by ton or carton from China for UK, EU discount chains, job lot buyers & catering wholesalers.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hello%20JOZING%2C%20I%20am%20a%20UK%20%2F%20European%20B2B%20crockery%20buyer%20(page%20eu%2Fwholesale-clearance-crockery-uk).%20Country%20%2F%20Port%3A%20___%20%2F%20Product%20code%3A%20___%20%2F%20Quantity%3A%20___";
@@ -215,7 +215,7 @@ export default function EuUkWholesaleClearancePage() {
 
       <div className={styles.topbar}>
         <div className={styles.topbarInner}>
-          <span>China Factory-Direct → UK (Felixstowe) · Rotterdam · Hamburg · Le Havre · Gdansk · Valencia · Genoa</span>
+          <span>China → UK (Felixstowe) · Rotterdam · Hamburg · Le Havre · Gdansk · Valencia · Genoa</span>
           <span>
             <a href={`mailto:${company.email}`}>{company.email}</a> ·{" "}
             <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer">
@@ -258,8 +258,8 @@ export default function EuUkWholesaleClearancePage() {
           <span className={styles.eyebrow}>UK &amp; EUROPE · WHOLESALE CLEARANCE CROCKERY &amp; CATERING PLATES</span>
           <h1>Wholesale Clearance Crockery, Cheap White Plates &amp; Stocklots for UK &amp; Europe</h1>
           <p>
-            Source factory-direct clearance ceramic tableware from our 6,000 m² Chaozhou warehouse: assorted white
-            ceramic plates and bowls by the ton from <strong>$228/ton</strong>, white fluted ramekins from{" "}
+            Source clearance ceramic tableware from our 6,000 m² Chaozhou warehouse: assorted white
+            ceramic plates and bowls by the ton from <strong>$228/ton at 28+ tons</strong>, white fluted ramekins from{" "}
             <strong>$0.10/pc</strong>, cheap white plates from <strong>$0.17/pc</strong>, and 60-piece 12 oz ceramic mug
             cartons from <strong>$12.70/carton</strong>. Built for UK/EU discount chains, job-lot clearance wholesalers
             and trade catering crockery distributors.
@@ -277,7 +277,7 @@ export default function EuUkWholesaleClearancePage() {
           </div>
           <div className={styles.trustGrid}>
             <div className={styles.trustItem}>
-              <strong>From $228 / ton</strong>
+              <strong>From $228 / ton at 28+ tons</strong>
               <span>Assorted white ceramic plates, bowls &amp; dishes (≥28 tons)</span>
             </div>
             <div className={styles.trustItem}>
@@ -329,7 +329,7 @@ export default function EuUkWholesaleClearancePage() {
       </div>
 
       <section id="ton-lots" className={styles.section}>
-        <h2>1. Clearance Crockery &amp; Job-Lot Tableware Sold by the Ton (From $228/Ton)</h2>
+        <h2>1. Clearance Crockery &amp; Job-Lot Tableware Sold by the Ton (From $228/ton at 28+ tons)</h2>
         <p>
           Designed for UK job-lot wholesalers, pound/value retail groups, European liquidation buyers (Restposten /
           Partijhandel / Déstockage) and trade hospitality distributors. Confirm net vs. gross weight basis and current

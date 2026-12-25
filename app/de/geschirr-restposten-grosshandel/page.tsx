@@ -9,7 +9,7 @@ import { InquiryForm } from "../../inquiry-form";
 const pagePath = "/de/geschirr-restposten-grosshandel/";
 const pageTitle = "Geschirr Restposten & Keramik Großhandel ab Tonne | JOZING";
 const pageDescription =
-  "Geschirr Restposten, weiße Teller & Tassen im Großhandel direkt ab Lager China ab $228/Tonne oder Karton. EU 84/500/EEC-Musterbericht & Containerversand.";
+  "Geschirr Restposten, weiße Teller & Tassen im Großhandel direkt aus China nach Gewicht oder Karton. EU 84/500/EEC-Musterbericht & Containerversand.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hallo%20JOZING%2C%20ich%20suche%20Geschirr%20Restposten%20%2F%20Keramikgeschirr%20im%20Gro%C3%9Fhandel%20(Seite%20de%2Fgeschirr-restposten-grosshandel).%20Land%2FHafen%3A%20___%20%2F%20Artikelcode%3A%20___%20%2F%20Menge%3A%20___";
@@ -264,7 +264,7 @@ export default function GermanRestpostenGrosshandelPage() {
           <h1>Geschirr Restposten, weiße Teller &amp; Tassen im Großhandel direkt ab Lager China</h1>
           <p>
             Beziehen Sie ab unserem 6.000 m² großen Lager in Chaozhou weiße Keramikteller und Schalen als Restposten ab{" "}
-            <strong>$228/Tonne</strong>, weiße Ramekins ab <strong>$0,10/Stück</strong>, günstige weiße Teller ab{" "}
+            <strong>$228/Tonne ab 28 Tonnen</strong>, weiße Ramekins ab <strong>$0,10/Stück</strong>, günstige weiße Teller ab{" "}
             <strong>$0,17/Stück</strong> sowie 60er-Kartons Kaffeebecher ab <strong>$12,70/Karton</strong>. Ideal für
             Sonderpostenmärkte, Postenhändler, Discounter und Gastronomie-Großhändler.
           </p>
@@ -281,7 +281,7 @@ export default function GermanRestpostenGrosshandelPage() {
           </div>
           <div className={styles.trustGrid}>
             <div className={styles.trustItem}>
-              <strong>Ab $228 / Tonne</strong>
+              <strong>Ab 28 Tonnen für $228 / Tonne</strong>
               <span>Weiße Keramik-Restposten (Teller &amp; Schalen ab 28 t)</span>
             </div>
             <div className={styles.trustItem}>
@@ -315,7 +315,7 @@ export default function GermanRestpostenGrosshandelPage() {
       </section>
 
       <section id="ton-lots" className={styles.section}>
-        <h2>1. Geschirr &amp; Porzellan Restposten nach Tonnen (ab $228/Tonne)</h2>
+        <h2>1. Geschirr &amp; Porzellan Restposten nach Tonnen ($228/Tonne ab 28 Tonnen)</h2>
         <p>
           Besonders attraktiv für Postenhändler, Sonderpostenketten und Gastronomie-Importeure mit eigenem
           Containervolumen (20GP / 40HQ). Bitte prüfen Sie im Angebot stets das exakte Sortiment sowie die

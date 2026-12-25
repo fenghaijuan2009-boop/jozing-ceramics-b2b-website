@@ -9,7 +9,7 @@ import { InquiryForm } from "../../inquiry-form";
 const pagePath = "/africa/wholesale-crockery/";
 const pageTitle = "Wholesale Crockery & Bulk Ceramic Plates for Africa | JOZING";
 const pageDescription =
-  "Wholesale crockery, bulk ceramic plates, mugs & stocklots from $228/ton for discount stores & importers across South Africa, Nigeria, Kenya, Ghana & Tanzania.";
+  "Wholesale crockery, bulk ceramic plates, mugs & stocklots by the ton for discount stores & importers across South Africa, Nigeria, Kenya, Ghana & Tanzania.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hello%20JOZING%2C%20I%20am%20a%20wholesale%20crockery%20importer%20in%20Africa.%20Country%3A%20___%20%2F%20Port%20or%20city%3A%20___%20%2F%20Product%20code%3A%20___%20%2F%20Quantity%20(tons%2C%20cartons%20or%20container)%3A%20___";
@@ -148,7 +148,7 @@ const mugRows: AfricaRow[] = [
 const faqs = [
   {
     q: "Why do African cash-and-carry discount stores and wholesalers buy crockery by the ton?",
-    a: "Buying ready-stock ceramic tableware by the ton (starting from 1 ton, with mixed white ceramic stocklots listed from $228–$258/ton) lowers your landed goods cost per piece compared with regular factory production. Always check the confirmed saleable piece count, net vs. gross weight basis and carton CBM on the packing list before comparing offers.",
+    a: "Buying ready-stock ceramic tableware by the ton (starting from 1 ton, with mixed white ceramic stocklots listed at $258/ton for 1–9 tons or $228/ton for 28+ tons) can reduce your goods cost per piece depending on the saleable count and freight. Always check the confirmed saleable piece count, net vs. gross weight basis and carton CBM on the packing list before comparing offers.",
   },
   {
     q: "What is the minimum order quantity (MOQ) for shipping to South Africa, Nigeria, Kenya, Tanzania or Ghana?",
@@ -315,7 +315,7 @@ export default function AfricaWholesaleCrockeryPage() {
         <div>
           <p className={styles.eyebrow}>DIRECT CHINA WAREHOUSE SUPPLY · DISCOUNT STORES &amp; LARGE WHOLESALERS</p>
           <h1>Wholesale Crockery, Bulk Ceramic Plates &amp; Stocklots by the Ton for African Importers</h1>
-          <p className={styles.badges}>Stocklots from $228/Ton · Plates from $0.17/pc · Mugs from $0.21/pc · 20GP &amp; 40HQ Loading</p>
+          <p className={styles.badges}>Stocklots from $228/ton at 28+ tons · Plates from $0.17/pc · Mugs from $0.21/pc · 20GP &amp; 40HQ Loading</p>
           <p>
             JOZING Ceramics ({company.legalName}, ceramic experience since 2003) supplies high-volume, low-cost{" "}
             <strong>wholesale crockery</strong>, <strong>catering plates wholesale</strong>,{" "}
@@ -358,7 +358,7 @@ export default function AfricaWholesaleCrockeryPage() {
             priority
           />
           <p className={styles.heroCaption}>
-            Code {heroProduct.code}: white assorted ceramic plates, bowls and dishes sold by the ton from $228–$258/ton.
+            Code {heroProduct.code}: white assorted ceramic plates, bowls and dishes sold by the ton at $258/ton for 1–9 tons or $228/ton for 28+ tons.
           </p>
         </div>
       </section>

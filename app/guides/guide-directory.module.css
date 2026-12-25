@@ -1,0 +1,6 @@
+.library { padding-block:32px 64px; color:#113b31 }
+.library h2 { font:inherit; font-size:clamp(26px,3vw,40px); letter-spacing:-.035em; font-weight:600; margin:0 0 24px; line-height:1.12 }
+.library ul { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr)); gap:0 28px; list-style:none; padding:0; margin:0 }
+.library li { border-top:1px solid #ccdad2 }
+.library a { display:flex; justify-content:space-between; gap:16px; padding:18px 0; min-height:54px; line-height:1.45; font-weight:600; text-decoration:none; font-size:16px }
+.library a:hover { text-decoration:underline; color:#146043 }

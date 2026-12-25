@@ -64,7 +64,7 @@ const featuredBolivia: EsFeaturedCard[] = [
   {
     slug: "factory-direct-white-ceramic-plates-bowls-dishes-mix-packaging",
     title: "Lote de vajilla blanca surtida por tonelada",
-    note: "Para mayoristas que llenan contenedor y revenden por docena en La Paz, El Alto o Santa Cruz: desde US$ 228–258/t.",
+    note: "Para mayoristas que llenan contenedor y revenden por docena en La Paz, El Alto o Santa Cruz: US$ 258/t de 1 a 9 t y US$ 228/t a partir de 28 t.",
   },
 ];
 

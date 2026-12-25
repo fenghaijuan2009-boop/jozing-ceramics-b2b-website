@@ -6,14 +6,14 @@ import { productSlug } from "../product-utils";
 import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "../site-shell";
 
-const oemTitle = "Custom Ceramic Dinnerware Manufacturer (OEM & ODM) | JOZING";
-const oemDescription = "Chaozhou OEM & ODM ceramic dinnerware and ceramic mug manufacturer. Develop bespoke ceramic tableware with custom shapes, reactive glazes, brand backstamps & export packing.";
+const oemTitle = "Custom Ceramic Dinnerware Supplier (OEM & ODM) | JOZING";
+const oemDescription = "Chaozhou OEM & ODM ceramic dinnerware and ceramic mug supplier. Develop bespoke ceramic tableware with custom shapes, reactive glazes, brand backstamps & export packing.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/oem-odm/" },
   title: oemTitle,
   description: oemDescription,
-  openGraph: { title: oemTitle, description: oemDescription, url: "https://www.jozing.com/oem-odm/", type: "website", images: [{ url: "/og.png", width: 1734, height: 907, alt: "JOZING OEM and ODM custom ceramic dinnerware manufacturer" }] },
+  openGraph: { title: oemTitle, description: oemDescription, url: "https://www.jozing.com/oem-odm/", type: "website", images: [{ url: "/og.png", width: 1734, height: 907, alt: "JOZING OEM and ODM custom ceramic dinnerware supplier" }] },
   twitter: { card: "summary_large_image", title: oemTitle, description: oemDescription, images: ["/og.png"] },
 };
 
@@ -24,7 +24,7 @@ const oemFaqs = [
   },
   {
     q: "Does JOZING manufacture custom ceramic mugs as well as full dinnerware sets?",
-    a: "Yes. As an integrated ceramic tableware and ceramic mug manufacturer in Chaozhou, we produce custom porcelain and stoneware coffee mugs, cups and saucers, dinner and dessert plates, bowls, baking dishes and complete 12-piece or 16-piece dinnerware sets.",
+    a: "Yes. We source custom porcelain and stoneware coffee mugs, cups and saucers, dinner and dessert plates, bowls, baking dishes and complete 12-piece or 16-piece dinnerware sets.",
   },
   {
     q: "Can you develop custom reactive glazes or match brand colors?",
@@ -75,9 +75,9 @@ export default function OemOdmPage() {
       <SiteHeader />
       <h1 className="shell listing-heading">OEM &amp; ODM Custom Ceramic Dinnerware Manufacturing</h1>
       <section className="shell stock-category-content">
-        <p className="section-intro">Partner directly with a Chaozhou ceramic dinnerware and ceramic mug manufacturer to build bespoke ceramic tableware for retail brands, hospitality groups and importers. Start from our proven ODM molds or commission exclusive OEM shapes with custom glazes, decals, backstamps and retail packaging.</p>
+        <p className="section-intro">Work with JOZING in Chaozhou to develop bespoke ceramic tableware for retail brands, hospitality groups and importers. Ask about existing ODM molds or commission exclusive OEM shapes with custom glazes, decals, backstamps and retail packaging.</p>
         <nav className="stock-buying-nav" aria-label="OEM and ODM custom ceramic categories">
-          <Link href="/oem-odm/custom-ceramic-mugs/">Custom Ceramic Mug Manufacturer →</Link>
+          <Link href="/oem-odm/custom-ceramic-mugs/">Custom Ceramic Mug Supplier →</Link>
           <Link href="/oem-odm/bakeware/">Custom Ceramic Bakeware Sets →</Link>
           <Link href="/factory/test-reports/">SGS &amp; ZTS Lab Reports →</Link>
           <Link href="/stock/">Need fast dispatch? Browse Ready Stock →</Link>

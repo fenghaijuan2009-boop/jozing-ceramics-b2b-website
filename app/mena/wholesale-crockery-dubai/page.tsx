@@ -9,7 +9,7 @@ import { InquiryForm } from "../../inquiry-form";
 const pagePath = "/mena/wholesale-crockery-dubai/";
 const pageTitle = "Wholesale Crockery & Clearance Plates Dubai/GCC | JOZING";
 const pageDescription =
-  "Clearance white ceramic plates, bowls & mugs by ton ($228/t+) or carton from China for Dubai, UAE, Saudi & GCC discount chains, wholesalers & hotels.";
+  "Clearance white ceramic plates, bowls & mugs by ton or carton from China for Dubai, UAE, Saudi & GCC discount chains, wholesalers & hotels.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hello%20JOZING%2C%20I%20am%20a%20B2B%20crockery%20%26%20ceramic%20tableware%20buyer%20in%20the%20Middle%20East%20(page%20mena%2Fwholesale-crockery-dubai).%20Country%20%2F%20Port%3A%20___%20%2F%20Product%20code%3A%20___%20%2F%20Quantity%3A%20___";
@@ -215,7 +215,7 @@ export default function MenaWholesaleCrockeryPage() {
 
       <div className={styles.topbar}>
         <div className={styles.topbarInner}>
-          <span>China Factory-Direct → Dubai (Jebel Ali) · Saudi Arabia · Qatar · Kuwait · Oman · Bahrain · Egypt</span>
+          <span>China → Dubai (Jebel Ali) · Saudi Arabia · Qatar · Kuwait · Oman · Bahrain · Egypt</span>
           <span>
             <a href={`mailto:${company.email}`}>{company.email}</a> ·{" "}
             <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer">
@@ -260,8 +260,8 @@ export default function MenaWholesaleCrockeryPage() {
             Wholesale Crockery, Cheap White Ceramic Plates &amp; Stocklots for Dubai, Saudi Arabia &amp; GCC
           </h1>
           <p>
-            Source factory-direct clearance ceramic tableware from our 6,000 m² Chaozhou warehouse: white ceramic plates
-            and bowls by the ton from <strong>$228/ton</strong>, white ramekins from <strong>$0.10/pc</strong>, plain
+            Source clearance ceramic tableware from our 6,000 m² Chaozhou warehouse: white ceramic plates
+            and bowls by the ton from <strong>$228/ton at 28+ tons</strong>, white ramekins from <strong>$0.10/pc</strong>, plain
             white plates from <strong>$0.17/pc</strong>, and 60-piece coffee mug cartons from{" "}
             <strong>$12.70/carton</strong>. Built for 1–10 AED / 5 SAR discount chains, Dubai re-exporters, wholesale
             crockery markets and HORECA distributors.
@@ -279,7 +279,7 @@ export default function MenaWholesaleCrockeryPage() {
           </div>
           <div className={styles.trustGrid}>
             <div className={styles.trustItem}>
-              <strong>From $228 / ton</strong>
+              <strong>From $228 / ton at 28+ tons</strong>
               <span>Assorted white ceramic plates, bowls &amp; dishes (≥28 tons)</span>
             </div>
             <div className={styles.trustItem}>
@@ -331,7 +331,7 @@ export default function MenaWholesaleCrockeryPage() {
       </div>
 
       <section id="ton-lots" className={styles.section}>
-        <h2>1. Clearance Ceramic Tableware Sold by the Ton (From $228/Ton)</h2>
+        <h2>1. Clearance Ceramic Tableware Sold by the Ton (From $228/ton at 28+ tons)</h2>
         <p>
           Designed for Dubai Jebel Ali re-exporters, 1–10 AED and 5 SAR discount store groups, open-market wholesalers
           and commercial kitchen distributors seeking low landed unit cost per plate or bowl. Confirm net vs. gross

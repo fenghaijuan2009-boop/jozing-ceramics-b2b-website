@@ -3,6 +3,7 @@ const sourcePaths = [
   "/",
   "/stock/",
   "/stock/ceramic-plates/",
+  "/stock/ceramic-bowl/",
   "/stock/dinner-set-tableware/",
   "/stock/ceramic-mug-cup/",
   "/stock/hot-sale-by-ton-carton/",

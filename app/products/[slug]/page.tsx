@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const product = allProducts.find((item) => productSlug(item.name) === slug);
   if (!product) return {};
   const title = productSeoTitles[product.code] ?? productSeoTitlesBySlug[slug] ?? `${product.name} | JOZING`;
-  const description = productSeoDescriptions[product.code] ?? `${product.type}. ${product.pack}; MOQ ${product.stock}. Request current availability, packing details and a factory-direct quotation from JOZING.`;
+  const description = productSeoDescriptions[product.code] ?? `${product.type}. ${product.pack}; MOQ ${product.stock}. Request current availability, packing details and a wholesale quotation from JOZING.`;
   const url = `${origin}/products/${slug}/`;
   const images = (product.gallery?.length ? product.gallery : [product.image]).map(image => ({ url: `${origin}${image}`, alt: product.name }));
   return {
@@ -49,8 +49,28 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const breadcrumbName = product.code === "JZ-A1601694009977" ? "White Hotel Dinnerware by the Ton" : undefined;
   const inquiryUrl = `/contact/?product=${encodeURIComponent(`${product.code} - ${product.name}`)}&productUrl=${encodeURIComponent(url)}${isOem ? "&purchaseType=OEM%20%2F%20ODM" : ""}`;
   const whatsappUrl = `https://wa.me/8617825907898?text=${encodeURIComponent(`Hello JOZING, please quote ${product.code} - ${product.name}.\nProduct: ${url}\nPlease confirm availability, MOQ and packing.`)}`;
-  const offers = product.tiers?.map((tier) => ({ "@type": "Offer", priceCurrency: "USD", price: tier.price.replace(/[$,]/g, ""), eligibleQuantity: offerQuantity(tier.quantity), priceSpecification: unitPrice(product.priceLabel ?? product.pack, tier.price.replace(/[$,]/g, "")), businessFunction: "http://purl.org/goodrelations/v1#Sell", eligibleCustomerType: "http://purl.org/goodrelations/v1#Business", description: `${product.priceLabel ?? product.pack}. Order tier: ${tier.quantity}. Availability and final commercial terms require confirmation.`, availability: isOem ? "https://schema.org/PreOrder" : "https://schema.org/LimitedAvailability", itemCondition: "https://schema.org/NewCondition", seller: { "@id": `${origin}/#organization` }, url })) ?? [];
-  const productSchema = { "@context": "https://schema.org", "@type": "Product", "@id": `${url}#product`, name: product.name, sku: product.code, url, image: images.map((image) => `${origin}${image}`), description: `${product.type}. ${product.pack}. Starting MOQ: ${product.stock}.`, additionalProperty: [{ "@type": "PropertyValue", name: "Starting MOQ", value: product.stock }, { "@type": "PropertyValue", name: "Pricing basis", value: product.priceLabel ?? product.pack }], category: "Ceramic Tableware", material: product.material, color: product.colors, size: product.size ?? product.capacity, brand: { "@type": "Brand", name: "JOZING" }, manufacturer: { "@id": `${origin}/#organization` }, audience: { "@type": "BusinessAudience", audienceType: "Importers, wholesalers, hospitality suppliers and brands" }, offers: offers.length ? offers : undefined };
+  const offers = product.tiers?.flatMap<Record<string, unknown>>(tier => {
+    const price = tier.price.replace(/[$,]/g, "");
+    const terms = {
+      priceCurrency: "USD", url,
+      seller: { "@id": `${origin}/#organization` },
+      description: `${product.priceLabel ?? product.pack}. Order tier: ${tier.quantity}. Availability and final commercial terms require confirmation.`,
+    };
+    // A size range is not a single orderable price. Keep its endpoints separate.
+    const range = price.match(/^(\d+(?:\.\d+)?)\s*[–-]\s*(\d+(?:\.\d+)?)$/);
+    if (range) return [{ ...terms, "@type": "AggregateOffer", lowPrice: range[1], highPrice: range[2] }];
+    if (!/^\d+(?:\.\d+)?$/.test(price)) return [];
+    return [{
+      ...terms, "@type": "Offer", price,
+      eligibleQuantity: offerQuantity(tier.quantity),
+      priceSpecification: unitPrice(product.priceLabel ?? product.pack, price),
+      businessFunction: "http://purl.org/goodrelations/v1#Sell",
+      eligibleCustomerType: "http://purl.org/goodrelations/v1#Business",
+      availability: isOem ? "https://schema.org/PreOrder" : "https://schema.org/LimitedAvailability",
+      itemCondition: "https://schema.org/NewCondition",
+    }];
+  }) ?? [];
+  const productSchema = { "@context": "https://schema.org", "@type": "Product", "@id": `${url}#product`, name: product.name, sku: product.code.startsWith("STOCK · ") ? undefined : product.code, url, image: images.map((image) => `${origin}${image}`), description: `${product.type}. ${product.pack}. Starting MOQ: ${product.stock}.`, additionalProperty: [{ "@type": "PropertyValue", name: "Product reference", value: product.code }, { "@type": "PropertyValue", name: "Starting MOQ", value: product.stock }, { "@type": "PropertyValue", name: "Pricing basis", value: product.priceLabel ?? product.pack }], category: "Ceramic Tableware", material: product.material, color: product.colors, size: product.size ?? product.capacity, brand: { "@type": "Brand", name: "JOZING" }, offers: offers.length ? offers : undefined };
   const breadcrumbSchema = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${origin}/` }, { "@type": "ListItem", position: 2, name: categoryName, item: `${origin}${categoryUrl}` }, { "@type": "ListItem", position: 3, name: breadcrumbName ?? product.name, item: url }] };
   const relatedProducts = allProducts
     .filter(item => item.code !== product.code && oemProductCodes.includes(item.code) === isOem)

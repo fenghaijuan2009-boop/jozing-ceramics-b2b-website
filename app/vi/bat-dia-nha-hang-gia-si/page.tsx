@@ -9,7 +9,7 @@ import { InquiryForm } from "../../inquiry-form";
 const pagePath = "/vi/bat-dia-nha-hang-gia-si/";
 const pageTitle = "Bát Đĩa Nhà Hàng & Sứ Trắng Giá Sỉ Theo Tấn | JOZING";
 const pageDescription =
-  "Bát đĩa nhà hàng, chén dĩa sứ trắng giá sỉ theo tấn từ $228/tấn & theo thùng từ Triều Châu, Trung Quốc. Nhập hàng về Hải Phòng & TP.HCM. Báo giá WhatsApp.";
+  "Bát đĩa nhà hàng, chén dĩa sứ trắng giá sỉ theo tấn & theo thùng từ Triều Châu, Trung Quốc. Nhập hàng về Hải Phòng & TP.HCM. Báo giá WhatsApp.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Xin%20ch%C3%A0o%20JOZING%2C%20t%C3%B4i%20mu%E1%BB%91n%20b%C3%A1o%20gi%C3%A1%20b%C3%A1t%20%C4%91%C4%A9a%20nh%C3%A0%20h%C3%A0ng%20v%C3%A0%20ch%C3%A9n%20d%C4%A9a%20gi%C3%A1%20s%E1%BB%89%20t%E1%BB%AB%20Trung%20Qu%E1%BB%91c%20(trang%20vi%2Fbat-dia-nha-hang-gia-si).%20C%E1%BA%A3ng%20%2F%20T%E1%BB%89nh%3A%20___%20%2F%20M%C3%A3%20h%C3%A0ng%3A%20___%20%2F%20S%E1%BB%91%20l%C6%B0%E1%BB%A3ng%3A%20___";
@@ -142,7 +142,7 @@ const faqs = [
   },
   {
     q: "Làm sao tính giá vốn mỗi chiếc khi mua bát đĩa sứ trắng theo tấn?",
-    a: "Công thức chuẩn: Giá vốn/chiếc = Tổng tiền lô hàng ÷ Tổng số chiếc đạt chuẩn trong packing list, sau đó cộng thêm cước vận chuyển và thuế nhập khẩu. Ví dụ lô STOCK · 15 có giá công bố $228–$258/tấn; chúng tôi gửi hình ảnh lô hàng thực tế, trọng lượng tịnh/tổng và số lượng từng mẫu trước khi chốt đơn.",
+    a: "Công thức chuẩn: Giá vốn/chiếc = Tổng tiền lô hàng ÷ Tổng số chiếc đạt chuẩn trong packing list, sau đó cộng thêm cước vận chuyển và thuế nhập khẩu. Ví dụ lô STOCK · 15 có giá công bố $258/tấn cho 1–9 tấn và $228/tấn từ 28 tấn; chúng tôi gửi hình ảnh lô hàng thực tế, trọng lượng tịnh/tổng và số lượng từng mẫu trước khi chốt đơn.",
   },
   {
     q: "JOZING giao hàng về Cảng Hải Phòng, Cảng Cát Lái TP.HCM hay kho ghép hàng đường bộ?",
@@ -290,7 +290,7 @@ export default function VietnamWholesaleTablewarePage() {
         <div>
           <p className={styles.eyebrow}>NHẬP HÀNG TRUNG QUỐC TRỰC TIẾP · TỔNG KHO SỨ TRIỀU CHÂU → VIỆT NAM</p>
           <h1>Bát đĩa nhà hàng, chén dĩa sứ trắng giá sỉ theo tấn &amp; thùng trực tiếp từ Trung Quốc</h1>
-          <p className={styles.badges}>Thanh lý theo tấn từ $228/tấn · Đĩa trắng từ $0.17 · Ly sứ thùng 60 chiếc</p>
+          <p className={styles.badges}>Thanh lý theo tấn từ $228/tấn cho đơn từ 28 tấn · Đĩa trắng từ $0.17 · Ly sứ thùng 60 chiếc</p>
           <p>
             JOZING Ceramics ({company.legalName}, kinh nghiệm gốm sứ từ năm 2003) cung cấp <strong>bát đĩa nhà hàng</strong>,{" "}
             <strong>chén dĩa giá sỉ</strong>, <strong>bát đĩa sứ trắng</strong> và <strong>ly sứ giá sỉ</strong> trực tiếp

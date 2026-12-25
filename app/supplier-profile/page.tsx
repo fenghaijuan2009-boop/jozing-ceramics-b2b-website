@@ -44,6 +44,7 @@ export default function SupplierProfilePage() {
       <h2>Company and supply facts</h2>
       <p>{supplierFactsScope}</p>
       <dl className="spec-list">{supplierFacts.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+      <p><Link href="/guides/chaozhou-ceramic-industry-guide/">How ceramic sourcing works in Chaozhou →</Link></p>
       <h2>What JOZING supplies</h2>
       <p>JOZING supplies ceramic and porcelain tableware including plates, bowls, mugs, cup-and-saucer sets, dinnerware sets, bakeware, serving dishes and mixed stock lots. Individual product pages provide representative offer information; the ready-stock page is the correct place to request the current dated availability list.</p>
       <div className="buying-table-scroll" role="region" aria-label="JOZING B2B supply paths comparison" tabIndex={0}>
@@ -54,7 +55,7 @@ export default function SupplierProfilePage() {
           </thead>
           <tbody>
             <tr><th scope="row">Ready-Stock Wholesale</th><td>Porcelain &amp; stoneware plates, bowls, mugs, hotelware, cups &amp; saucers</td><td>Item-specific from 48–200 pcs/sets or cartons; mixed-SKU container loading</td><td>Wholesalers, hospitality suppliers, restaurants, importers testing assortments</td></tr>
-            <tr><th scope="row">Clearance Stocklots by Ton</th><td>Assorted white, black, colorful, hotel &amp; decorated ceramic tableware</td><td>From 1 metric ton (published reference tiers starting from $228/ton; confirm live lot)</td><td>Discount chains, cash-and-carry wholesalers, container liquidators</td></tr>
+            <tr><th scope="row">Clearance Stocklots by Ton</th><td>Assorted white, black, colorful, hotel &amp; decorated ceramic tableware</td><td>From 1 metric ton (STOCK · 15 lists $258/ton for 1–9 tons and $228/ton for 28+ tons. Confirm the current lot)</td><td>Discount chains, cash-and-carry wholesalers, container liquidators</td></tr>
             <tr><th scope="row">Custom OEM / ODM</th><td>Custom dinnerware sets, private-label mugs, ceramic bakeware &amp; bespoke molds</td><td>Confirmed per shape, glaze, decal, backstamp logo &amp; retail packaging brief</td><td>Homeware brands, hotel groups, importers needing repeatable collections</td></tr>
           </tbody>
         </table>

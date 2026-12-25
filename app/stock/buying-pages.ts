@@ -1,9 +1,9 @@
 export type BuyingPage = { title: string; description: string; intro: string; questions: { question: string; answer: string }[]; guide: string; guideLabel: string; selections?: { title: string; description: string; codes: string[] } };
 export const buyingPages: Record<string, BuyingPage> = {
   "ceramic-plates": {
-    title: "Wholesale Ceramic Plates | Bulk Dinner & Catering | JOZING",
-    description: "Catering plates wholesale & dinner plates for sale in bulk from China. Buy wholesale ceramic plates by piece, set or ton for hotels, events & discount stores.",
-    intro: "Sourcing catering plates wholesale, dinner plates for sale in bulk or bulk ceramic plates for restaurants, weddings, cash-and-carry discount stores and retail distribution? Compare round, square and hotel porcelain silhouettes from 6\" side plates to 12\" chargers, and request current photos, carton CBM and container loading plans.",
+    title: "Wholesale Ceramic Plates by Piece & Set | JOZING",
+    description: "Compare bulk dinner plate prices by size, quantity and selling unit. Check round and square plates, two-piece sets and carton requirements for catering or resale.",
+    intro: "Compare a single dinner plate with a two-piece set. Check the diameter and price per selling unit before choosing quantities for catering or resale.",
     selections: { title: "Choose a plate shape and selling unit", description: "Compare a round white dinner plate, a two-piece plate set and white square plates. Listed prices and minimums apply to the selected product, not every plate in this category.", codes: ["JZ-A11000036994605", "2026082901", "JZ-A1601791464547"] },
     questions: [
       { question: "Can I buy ceramic plates by ton or in a 40HQ container?", answer: "Selected stocklots are quoted by ton; individual plates and sets may be priced per piece or set. Send the product codes, target quantity or tonnage and destination port. Confirm net ceramic weight versus packed gross weight, saleable assortment, carton dimensions and payload limits before agreeing a mixed-container order." },
@@ -16,9 +16,10 @@ export const buyingPages: Record<string, BuyingPage> = {
     ], guide: "ceramic-container-loading-guide", guideLabel: "Plan export packing for ceramic plates"
   },
   "ceramic-bowl": {
-    title: "Wholesale Ceramic Bowls & Deep Pasta Bowls | Ready Stock | JOZING",
-    description: "Compare wholesale ceramic soup bowls, deep plates, cereal and serving bowls from China. Check capacity, rim style, selling units and MOQ; request current stock and packing.",
-    intro: "Source wholesale ceramic bowls, deep pasta bowls and shallow serving dishes for retail and hospitality food service. Choose by usable capacity, diameter, handles and nesting depth, then confirm specifications and export packing for the selected lot.",
+    title: "Wholesale Ceramic Bowls by Size & MOQ | JOZING",
+    description: "Compare wholesale ceramic bowl prices and minimum orders by piece or set. Check shallow serving bowls, handled cereal bowls and soup bowls with saucers.",
+    intro: "Choose a shallow bowl for serving, a handled bowl for cereal or a soup bowl with a matching saucer. Check whether each price covers one piece or a set.",
+    selections: { title: "Compare bowl sizes and set contents", description: "To compare packing, request the nesting height and pieces per carton for each design.", codes: ["JZ-A1601732826384", "JZ-A1601706217060", "JZ-A1601682686265"] },
     questions: [
       { question: "Which bowl size should I choose?", answer: "Send the intended portion size and use, such as soup, cereal or sharing dishes. Compare capacity and outer dimensions on the individual listing; diameter alone does not describe usable volume." },
       { question: "Are lids, handles or saucers included?", answer: "Check the selected listing and ask for an itemized quote. A bowl, bowl-and-saucer set and lidded cocotte have different contents and selling units." },
@@ -43,12 +44,12 @@ export const buyingPages: Record<string, BuyingPage> = {
     ], guide: "ceramic-stock-lots-vs-regular-production", guideLabel: "Choose ready stock or repeatable production"
   },
   "ceramic-mug-cup": {
-    selections: { title: "Compare wholesale mugs: prices, MOQ and carton specifications", description: "Compare white coffee mugs, colorful textured mugs and novelty assortments. Prices and minimum orders apply to each individual listing; confirm the actual designs and packing before ordering.", codes: ["STOCK · 09", "STOCK · 10", "JZ-A1601655571782"] },
-    title: "Wholesale Ceramic Mugs & Cups Supplier | Bulk Mugs | JOZING",
-    description: "Direct ceramic mug supplier in China. Bulk buy coffee mugs, stoneware cups & wholesale mugs from 200 pcs MOQ. Compare prices, packing & container loading.",
-    intro: "Source ceramic mugs wholesale directly from a Chaozhou ceramic mug supplier. Whether you need to bulk buy mugs for café service, corporate gifts or retail shelves, compare textured 300–350 ml mugs from 200 pieces alongside 12oz white coffee mug lots and novelty assortments from 1,000 pieces. Need private-label logos or Pantone glazes? Explore our OEM ceramic mug manufacturing.",
+    selections: { title: "Compare wholesale mugs: prices, MOQ and carton specifications", description: "Compare white coffee mugs, colorful textured mugs and novelty assortments. Prices and minimum orders apply to each individual listing; confirm the actual designs and packing before ordering.", codes: ["STOCK · 10", "STOCK · 09", "JZ-A1601655571782"] },
+    title: "Wholesale Ceramic Mug Prices, MOQ & Packing | JOZING",
+    description: "Compare bulk ceramic mug prices from China. See quantity tiers for 300–350 ml textured mugs, 12 oz white mugs and novelty mugs, plus carton and loading details.",
+    intro: "Textured mugs start at 200 pieces. White 12 oz mugs and animal designs start at 1,000. Compare the listed USD price for each order size.",
     questions: [
-      { question: "What is the MOQ for bulk mugs?", answer: "MOQ depends on the product and assortment. The listed white mug collection and novelty mug assortment start at 1,000 pieces each. This is not a category-wide minimum. Confirm the MOQ per design, available mix and packing before placing a wholesale ceramic mug order." },
+      { question: "What is the MOQ for bulk mugs?", answer: "The listed textured mugs start at 200 pieces. The white mug collection and novelty mug assortment start at 1,000 pieces each. This is not a category-wide minimum. Confirm the MOQ per design, available mix and packing before placing a wholesale ceramic mug order." },
       { question: "How many mugs fit in a 20GP or 40HQ container?", answer: "There is no single count for all mugs. Calculate carton volume from the confirmed outer dimensions, then estimate cartons from the usable loading volume and check the packed gross weight against the permitted payload. Multiply the confirmed carton count by pieces per carton. Pallets, protective packing, loading gaps and mixed products change the result; request an order-specific plan for either a 20GP or 40HQ container." },
       { question: "Can I buy mugs in bulk by the ton?", answer: "Ask for current ton-based stocklots and their assortment rules. A per-piece mug listing does not automatically have a ton price. Confirm whether the quote uses net ceramic weight or gross packed weight, the saleable quantity, condition criteria and any sorting or packing charges." },
       { question: "Can I mix mug designs in one order?", answer: "Send the product codes, preferred designs and quantities. We will confirm the available assortment, minimum quantity per design and whether the items can share a shipment. Ready-stock patterns may not be repeatable once sold." },
@@ -58,10 +59,10 @@ export const buyingPages: Record<string, BuyingPage> = {
     ], guide: "ceramic-container-loading-guide", guideLabel: "Plan carton quantities and mixed loading"
   },
   "hot-sale-by-ton-carton": {
-    selections: { title: "Compare mixed tableware lots", description: "Start with white, colorful or black tableware. Ask for the actual assortment and confirm the weight basis before comparing ton prices. Freight and sorting requirements are quoted separately.", codes: ["JZ-A11000037703372", "STOCK · 13", "STOCK · 14"] },
+    selections: { title: "Order tiers for mixed lots and carton packs", description: "Ask whether weight includes packaging. Confirm the assortment, condition, freight and sorting charges with your quotation.", codes: ["STOCK · 15", "JZ-A1601682648513", "JZ-A11000037694588"] },
     title: "Clearance Ceramic Tableware by Ton & Carton | JOZING",
-    description: "Buy clearance ceramic tableware, cheap white plates & hotel stocklots by ton ($228/t+) or carton from China. Compare MOQ, assortment, weight basis & packing.",
-    intro: "Source clearance ceramic tableware, cheap white ceramic plates, bowls, mugs and hotel porcelain stocklots by the ton or carton directly from our 6,000 m² Chaozhou warehouse. Compare each lot's selling unit, weight basis, MOQ and packing list before requesting an FOB or CIF mixed-container quote.",
+    description: "Compare mixed white ceramics and hand-painted dinnerware by the ton with coffee mugs by the carton. Check price tiers, packing and weight basis before ordering.",
+    intro: "Mixed ceramics are priced by the ton. The mug offer covers 60 mugs per carton. Ask for dated lot photos, a packing list and the weight basis for your destination.",
     questions: [
       { question: "What does a price per ton include?", answer: "Confirm whether the quoted ton means 1,000 kg of net ceramic weight or gross packed weight. Ask which designs, sizes and condition grades are included, and whether the price includes loading or other services. Do not treat different weight bases as equivalent offers." },
       { question: "How do I estimate the cost per piece?", answer: "Divide the lot price by the confirmed saleable piece count. For illustration only, a $600 lot containing 2,000 saleable pieces has a goods cost of $0.30 per piece before freight and other costs. This example is not a JOZING quotation." },
@@ -72,8 +73,8 @@ export const buyingPages: Record<string, BuyingPage> = {
   "dinner-set-tableware": {
     selections: { title: "Compare defined dinnerware sets with bulk crockery stock", description: "Check the pieces included in each matching set. For the hotel stocklot, ask for quantities by shape, saleable piece count and carton weights before comparing its cost per cover.", codes: ["JZ-A1601777397875", "STOCK · 21", "JZ-A1601694009977"] },
     title: "Wholesale Dinnerware Sets & Bulk Crockery Suppliers | JOZING",
-    description: "Factory-direct wholesale dinnerware suppliers for restaurants, hotels & caterers. Compare wholesale dinnerware sets, restaurant crockery & white hotel porcelain by carton or ton.",
-    intro: "Partner with factory-direct wholesale dinnerware suppliers for restaurants, hotels, caterers and retail distributors. Compare defined wholesale dinnerware sets and four-piece place settings alongside bulk crockery and white hotel porcelain sold by the ton—serving buyers across the US, UK, Europe, Middle East and Africa.",
+    description: "Wholesale dinnerware for restaurants, hotels & caterers. Compare wholesale dinnerware sets, restaurant crockery & white hotel porcelain by carton or ton.",
+    intro: "Source wholesale dinnerware for restaurants, hotels, caterers and retail distributors. Compare defined wholesale dinnerware sets and four-piece place settings alongside bulk crockery and white hotel porcelain sold by the ton—serving buyers across the US, UK, Europe, Middle East and Africa.",
     questions: [
       { question: "How do UK, US and international buyers order wholesale crockery and restaurant dinnerware?", answer: "List each plate diameter, bowl capacity and the required count of matching pieces for service and replacements. Whether you search for restaurant crockery, catering crockery suppliers in the UK or restaurant dinnerware wholesale in the US, send your piece counts, preferred packing and discharge port (such as Felixstowe, Los Angeles, Rotterdam, Durban, Mombasa or Jebel Ali) for an itemized FOB or CIF quote." },
       { question: "How is wholesale crockery packed for catering orders?", answer: "When ordering catering crockery, send the required piece count for each plate size, bowl or cup. Ask for pieces per case, full case quantities and the minimum per design. For mixed pallet or container orders, request case dimensions and gross weights so your freight forwarder can compare the shipment." },

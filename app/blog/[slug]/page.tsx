@@ -1,3 +1,4 @@
+import { BuyerEstimate } from "../../buyer-estimate";
 import { Fragment } from "react";
 import { SourcingCallout, sourcingCalloutSlugs, sourcingCalloutUpdated } from "../sourcing-callout";
 import { BuyerNextStep, buyerNextStepSlugs } from "../buyer-next-step";
@@ -21,7 +22,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = blogPosts.find((p) => p.slug === slug);
   if (!post) return {};
   const searchCopy: Record<string, { title: string; description: string }> = {
-    "how-many-plates-does-a-restaurant-need": { title: "B2B Plate Sizing Standards: Dinner Plate Size Chart | JOZING", description: "B2B plate sizing standards for dinnerware manufacturing: dessert & dinner plate size chart (in/cm) plus the 4-set restaurant plate count formula." },
+    "how-many-plates-does-a-restaurant-need": { title: "Restaurant Plate Calculator & Size Chart | JOZING", description: "Estimate how many plates your restaurant needs by seating, wash cycle and spares. Compare dessert and dinner plate sizes in inches and centimetres." },
+    "restaurant-dinnerware-breakage": { title: "Restaurant Plate Breakage Cost Calculator | JOZING", description: "Calculate annual replacement costs for chipped plates. Trace damage from receiving to dish racks and compare replacement options for restaurant dinnerware." },
     "is-ceramic-dinnerware-from-china-safe": { title: "Is Dinnerware from China Safe? Buyer Testing Checklist | JOZING", description: "Buying ceramic dinnerware from China? Review glaze and decoration risks, lab reports and the questions to ask your supplier before placing a wholesale order." },
     "ceramic-vs-porcelain-vs-bone-china": { title: "Stoneware vs Porcelain vs Bone China: B2B Material Guide | JOZING", description: "Compare stoneware vs porcelain, bone china and porcelain vs ceramic mugs by firing temperature, durability, weight and wholesale cost for hospitality and retail buyers." },
     "what-is-crockery-b2b-wholesale-guide": { title: "What Is Crockery? Wholesale & Restaurant Crockery Guide | JOZING", description: "Understand crockery vs dinnerware vs tableware, commercial materials, and how UK, US and international buyers source wholesale and catering crockery from China." },
@@ -53,13 +55,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const hasSourcingCallout = sourcingCalloutSlugs.includes(slug);
   const paragraphOffsets = post.sections.map((_, index) => post.sections.slice(0, index).reduce((sum, section) => sum + section.paragraphs.length, 0));
 
+  const calculator = slug === "how-many-plates-does-a-restaurant-need" ? "plates" : slug === "restaurant-dinnerware-breakage" ? "breakage" : null;
+  const updated = calculator || slug === "is-ceramic-dinnerware-from-china-safe" ? "2026-12-26" : hasSourcingCallout ? sourcingCalloutUpdated : null;
+
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: post.title,
     description: post.description,
     datePublished: post.date,
-    ...(hasSourcingCallout ? { dateModified: sourcingCalloutUpdated } : buyerNextStepSlugs.includes(slug) ? { dateModified: "2026-09-24" } : relatedProducts.length ? { dateModified: blogProductLinksUpdated } : {}),
+    ...(updated ? { dateModified: updated } : buyerNextStepSlugs.includes(slug) ? { dateModified: "2026-09-24" } : relatedProducts.length ? { dateModified: blogProductLinksUpdated } : {}),
     author: { "@type": "Organization", name: "JOZING Industrial Co., Ltd." },
     publisher: { "@type": "Organization", name: "JOZING Ceramics", url: "https://www.jozing.com/" },
     mainEntityOfPage: `https://www.jozing.com/blog/${post.slug}/`,
@@ -84,9 +89,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <SiteHeader />
       <article className="shell" style={{ maxWidth: "820px", paddingTop: "3rem", paddingBottom: "3rem" }}>
-        <p style={{ fontSize: "0.8rem", color: "#9ca3af", letterSpacing: "0.06em", textTransform: "uppercase", margin: "0 0 0.5rem" }}>{post.date}{hasSourcingCallout ? ` · Updated ${sourcingCalloutUpdated}` : ""} · {post.readingTime} · JOZING Export Team</p>
+        <p style={{ fontSize: "0.8rem", color: "#9ca3af", letterSpacing: "0.06em", textTransform: "uppercase", margin: "0 0 0.5rem" }}>{post.date}{updated ? ` · Updated ${updated}` : ""} · {post.readingTime} · JOZING Export Team</p>
         <h1 style={{ fontSize: "clamp(1.7rem, 4vw, 2.4rem)", lineHeight: 1.25, margin: "0 0 1rem" }}>{post.title}</h1>
         <p style={{ fontSize: "1.05rem", color: "#4b5563", lineHeight: 1.7, margin: "0 0 2rem" }}>{post.description}</p>
+        {calculator && <BuyerEstimate key={calculator} kind={calculator} />}
+        {slug === "is-ceramic-dinnerware-from-china-safe" && <p><Link href="/guides/ceramic-tableware-compliance-coc-rohs-food-contact/">Check which food-contact documents apply to your order →</Link></p>}
         {post.sections.map((section, sectionIndex) => (
           <section key={section.h2} style={sectionStyle}>
             <h2 style={{ fontSize: "1.3rem", margin: "0 0 0.8rem" }}>{section.h2}</h2>

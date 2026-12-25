@@ -9,7 +9,7 @@ import { InquiryForm } from "../../inquiry-form";
 const pagePath = "/fr/destockage-vaisselle-grossiste/";
 const pageTitle = "Déstockage Vaisselle & Grossiste Assiettes Tonne | JOZING";
 const pageDescription =
-  "Déstockage vaisselle, lots d'assiettes blanches pas cher et mugs par carton ou tonne dès 228 $/t depuis la Chine pour solderies et grossistes en France/UE.";
+  "Déstockage vaisselle, lots d'assiettes blanches pas cher et mugs par carton ou tonne depuis la Chine pour solderies et grossistes en France/UE.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Bonjour%20JOZING%2C%20je%20recherche%20du%20d%C3%A9stockage%20vaisselle%20et%20des%20lots%20d%27assiettes%20blanches%20en%20gros%20(page%20fr%2Fdestockage-vaisselle-grossiste).%20Pays%2FPort%20%3A%20___%20%2F%20R%C3%A9f%C3%A9rence%20%3A%20___%20%2F%20Quantit%C3%A9%20%3A%20___";
@@ -262,7 +262,7 @@ export default function FrenchDestockageVaissellePage() {
           <h1>Déstockage vaisselle, lots d’assiettes blanches et mugs en gros depuis la Chine</h1>
           <p>
             Approvisionnez-vous directement dans notre entrepôt de 6 000 m² à Chaozhou : lots d’assiettes et bols blancs
-            à la tonne dès <strong>228 $ US/tonne</strong>, ramequins blancs dès <strong>0,10 $ US/pièce</strong>,
+            à la tonne dès <strong>228 $ US/tonne à partir de 28 tonnes</strong>, ramequins blancs dès <strong>0,10 $ US/pièce</strong>,
             assiettes blanches pas cher dès <strong>0,17 $ US/pièce</strong> et cartons de 60 mugs café dès{" "}
             <strong>12,70 $ US/carton</strong>. Conçu pour solderies, déstockeurs, enseignes discount et grossistes CHR.
           </p>
@@ -279,7 +279,7 @@ export default function FrenchDestockageVaissellePage() {
           </div>
           <div className={styles.trustGrid}>
             <div className={styles.trustItem}>
-              <strong>Dès 228 $ US / tonne</strong>
+              <strong>228 $ US / tonne dès 28 tonnes</strong>
               <span>Lots déstockage vaisselle blanche (≥28 tonnes)</span>
             </div>
             <div className={styles.trustItem}>
@@ -313,7 +313,7 @@ export default function FrenchDestockageVaissellePage() {
       </section>
 
       <section id="ton-lots" className={styles.section}>
-        <h2>1. Déstockage vaisselle &amp; lots d’assiettes à la tonne (dès 228 $ US/t)</h2>
+        <h2>1. Déstockage vaisselle &amp; lots d’assiettes à la tonne (228 $ US/t dès 28 tonnes)</h2>
         <p>
           Solution privilégiée par les soldeurs, enseignes discount et grossistes en conteneur complet (20GP / 40HQ)
           pour abaisser le prix unitaire rendu par assiette ou bol. Confirmez la base de poids (net vs brut) et le

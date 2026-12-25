@@ -9,7 +9,7 @@ import { InquiryForm } from "../../inquiry-form";
 const pagePath = "/africa/south-africa-wholesale-crockery/";
 const pageTitle = "Wholesale Crockery South Africa | Bulk Plates | JOZING";
 const pageDescription =
-  "Import wholesale crockery, catering plates wholesale & dinner plates for sale in bulk from China to Durban & Cape Town. Stocklots from $228/ton for SA buyers.";
+  "Import wholesale crockery, catering plates wholesale & dinner plates for sale in bulk from China to Durban & Cape Town. Stocklots by the ton for SA buyers.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hello%20JOZING%2C%20I%20am%20importing%20wholesale%20crockery%20to%20South%20Africa%20(page%20africa%2Fsouth-africa-wholesale-crockery).%20Port%20(Durban%20%2F%20Cape%20Town)%3A%20___%20%2F%20Product%20code%3A%20___%20%2F%20Quantity%3A%20___";
@@ -251,7 +251,7 @@ export default function SouthAfricaWholesaleCrockeryPage() {
         <div>
           <p className={styles.eyebrow}>CHINA TO SOUTH AFRICA · CASH &amp; CARRY · CATERING WHOLESALERS</p>
           <h1>Wholesale Crockery, Catering Plates &amp; Bulk Dinner Plates for South Africa</h1>
-          <p className={styles.badges}>Stocklots from $228/Ton · Catering Plates from $0.17 · Durban &amp; Cape Town</p>
+          <p className={styles.badges}>Stocklots from $228/ton at 28+ tons · Catering Plates from $0.17 · Durban &amp; Cape Town</p>
           <p>
             Skip middleman markups when sourcing <strong>catering plates wholesale</strong>,{" "}
             <strong>dinner plates for sale in bulk</strong>, <strong>bulk coffee mugs</strong> and{" "}

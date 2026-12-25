@@ -9,7 +9,7 @@ import { InquiryForm } from "../../inquiry-form";
 const pagePath = "/africa/nigeria-wholesale-ceramic-plates/";
 const pageTitle = "Wholesale Ceramic Plates Nigeria | Bulk Import | JOZING";
 const pageDescription =
-  "Import ceramic plates, wholesale crockery, bulk mugs & stocklots from $228/ton from China to Lagos (Apapa/Tin Can), Onitsha & Tema. Packing lists & SONCAP info.";
+  "Import ceramic plates, wholesale crockery, bulk mugs & stocklots by the ton from China to Lagos (Apapa/Tin Can), Onitsha & Tema. Packing lists & SONCAP info.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hello%20JOZING%2C%20I%20am%20importing%20ceramic%20plates%20and%20crockery%20to%20Nigeria%20(page%20africa%2Fnigeria-wholesale-ceramic-plates).%20City%20%2F%20Port%20(Lagos%20%2F%20Onitsha%20%2F%20Tema)%3A%20___%20%2F%20Product%20code%3A%20___%20%2F%20Quantity%3A%20___";
@@ -117,7 +117,7 @@ const faqs = [
   },
   {
     q: "Why do Idumota, Trade Fair and Onitsha wholesalers buy ceramic stocklots by the ton?",
-    a: "Ton-priced ready-stock lots (starting from $228–$258/ton for mixed white ceramic tableware) lower unit goods cost for high-volume market distribution and discount stores. Always request dated lot photos and confirmed saleable piece counts on the packing list before placing an order.",
+    a: "Ton-priced ready-stock lots (at $258/ton for 1–9 tons or $228/ton for 28+ tons for mixed white ceramic tableware) lower unit goods cost for high-volume market distribution and discount stores. Always request dated lot photos and confirmed saleable piece counts on the packing list before placing an order.",
   },
   {
     q: "Do you also supply importers in Ghana (Tema) and Benin (Cotonou)?",
@@ -248,7 +248,7 @@ export default function NigeriaWholesaleCeramicPlatesPage() {
         <div>
           <p className={styles.eyebrow}>DIRECT CHINA CERAMIC SUPPLIER → LAGOS · ONITSHA · ABUJA · ACCRA</p>
           <h1>Wholesale Ceramic Plates, Bulk Mugs &amp; Stocklots from China to Nigeria &amp; Ghana</h1>
-          <p className={styles.badges}>Plates from $0.17/pc · Stocklots from $228/Ton · LCL Guangzhou Agents or 20GP/40HQ</p>
+          <p className={styles.badges}>Plates from $0.17/pc · Stocklots from $228/ton at 28+ tons · LCL Guangzhou Agents or 20GP/40HQ</p>
           <p>
             Looking for <strong>wholesale ceramic plates</strong>, <strong>crockery</strong>, souvenir gift mugs or{" "}
             <strong>how to import goods from China to Nigeria</strong> directly from the source? JOZING Ceramics (
@@ -270,7 +270,7 @@ export default function NigeriaWholesaleCeramicPlatesPage() {
         <div className={styles.heroMedia}>
           <Image src={hero.image} alt="Wholesale ceramic plates and crockery stocklots for Nigeria importers" width={760} height={700} priority />
           <p className={styles.heroCaption}>
-            Code {hero.code}: mixed white ceramic plates, bowls and dishes from $228–$258/ton.
+            Code {hero.code}: mixed white ceramic plates, bowls and dishes at $258/ton for 1–9 tons or $228/ton for 28+ tons.
           </p>
         </div>
       </section>

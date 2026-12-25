@@ -1,4 +1,7 @@
 export function productSlug(name: string) {
+  // Keep inbound links to the two ton lots when changing their display names.
+  if (name === "Mixed White Ceramic Plates, Bowls and Dishes by the Ton") return "factory-direct-white-ceramic-plates-bowls-dishes-mix-packaging";
+  if (name === "14–20 Inch White Porcelain Serving Platters by the Ton") return "factory-direct-large-14-20-inch-porcelain-white-serving-platters-stocked-sell-by-ton";
   if (name === "Wholesale 6.1-Inch Pineapple Ceramic Dessert Bowls | $0.33 Each, 200-Piece MOQ") return "wholesale-6-1-inch-pineapple-shaped-ceramic-bowls-in-four-colors";
   // Preserve the published hotel dinnerware URL after the November title update.
   if (name === "Bulk White Hotel Dinnerware Stocklots | $400–$420/Ton Porcelain" || name === "Bulk White Hotel Dinnerware Stocklots | $435–$460/Ton Porcelain") return "wholesale-white-hotel-dinnerware-by-the-ton-porcelain-plates-bowls-serving-platters";

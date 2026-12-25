@@ -9,7 +9,7 @@ import { InquiryForm } from "../../inquiry-form";
 const pagePath = "/pt/louca-por-grosso-angola/";
 const pageTitle = "Louça e Loiça por Grosso da China para Angola | JOZING";
 const pageDescription =
-  "Importe louça e loiça de cerâmica por grosso da China para Angola (Luanda e Lobito): pratos desde US$ 0,17, chávenas, canecas e lotes desde US$ 228/tonelada.";
+  "Importe louça e loiça de cerâmica por grosso da China para Angola (Luanda e Lobito): pratos desde US$ 0,17, chávenas, canecas e lotes por tonelada.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Ol%C3%A1%20JOZING%2C%20escrevo%20de%20Angola%20(p%C3%A1gina%20pt%2Flouca-por-grosso-angola).%20Cidade%20ou%20porto%20(Luanda%20%2F%20Lobito)%3A%20___%20%2F%20Produto%20ou%20c%C3%B3digo%3A%20___%20%2F%20Quantidade%3A%20___";
@@ -146,7 +146,7 @@ const faqs = [
   },
   {
     q: "Qual é a vantagem de comprar lotes de louça à tonelada para armazéns e lojas de desconto?",
-    a: "Nos lotes por tonelada (a partir de US$ 228/t na louça branca sortida STOCK · 15), o preço é calculado pelo peso do lote, permitindo aos grandes grossistas em Luanda, Benguela ou Huambo obter um custo unitário reduzido para revenda em mercados e lojas de desconto.",
+    a: "Nos lotes por tonelada (US$ 228/t a partir de 28 t na louça branca sortida STOCK · 15), o preço é calculado pelo peso do lote, permitindo aos grandes grossistas em Luanda, Benguela ou Huambo obter um custo unitário reduzido para revenda em mercados e lojas de desconto.",
   },
   {
     q: "Os preços publicados já incluem o frete até Angola?",
@@ -306,7 +306,7 @@ export default function AngolaPortugueseWholesalePage() {
         <div>
           <p className={styles.eyebrow}>FORNECEDOR B2B NA CHINA → LUANDA · LOBITO · BENGUELA · HUAMBO</p>
           <h1>Louça e loiça de cerâmica por grosso da China para importadores em Angola</h1>
-          <p className={styles.badges}>Lotes desde US$ 228/tonelada · Pratos desde US$ 0,17 · Chávenas e canecas em stock</p>
+          <p className={styles.badges}>Lotes a US$ 228/tonelada a partir de 28 t · Pratos desde US$ 0,17 · Chávenas e canecas em stock</p>
           <p>
             A JOZING Ceramics ({company.legalName}, experiência em cerâmica desde 2003) fornece{" "}
             <strong>louça e loiça por grosso</strong> diretamente do seu armazém de 6.000 m² em Chaozhou (Guangdong,

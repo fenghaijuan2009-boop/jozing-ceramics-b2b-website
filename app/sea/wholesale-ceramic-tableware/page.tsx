@@ -9,7 +9,7 @@ import { InquiryForm } from "../../inquiry-form";
 const pagePath = "/sea/wholesale-ceramic-tableware/";
 const pageTitle = "Wholesale Ceramic Tableware & White Plates by Ton | JOZING";
 const pageDescription =
-  "Clearance ceramic tableware, cheap white plates & hotel porcelain by the ton ($228/t) or carton for Malaysia, Philippines, Bangladesh, Brunei & ASEAN buyers.";
+  "Clearance ceramic tableware, cheap white plates & hotel porcelain by the ton or carton for Malaysia, Philippines, Bangladesh, Brunei & ASEAN buyers.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hello%20JOZING%2C%20I%20am%20a%20B2B%20ceramic%20tableware%20buyer%20in%20Southeast%20%2F%20South%20Asia%20(page%20sea%2Fwholesale-ceramic-tableware).%20Country%20%2F%20Port%3A%20___%20%2F%20Product%20code%3A%20___%20%2F%20Quantity%3A%20___";
@@ -134,7 +134,7 @@ const mugGiftRows: Row[] = [
 const faqs = [
   {
     q: "How cheap are JOZING's clearance white ceramic plates and hotel porcelain sold by the ton?",
-    a: "Published ready-stock ton prices start from $228–$258/ton for white assorted ceramic plates, bowls and dishes (STOCK · 15), $398–$430/ton for pure white 8–16 inch plates, and $435–$460/ton for white hotel porcelain dinnerware lots (MOQ 1 ton). Exact saleable piece counts and net vs. gross weight are confirmed on the lot packing list.",
+    a: "Published ready-stock ton prices are $258/ton for 1–9 tons or $228/ton for 28+ tons for white assorted ceramic plates, bowls and dishes (STOCK · 15), $398–$430/ton for pure white 8–16 inch plates, and $435–$460/ton for white hotel porcelain dinnerware lots (MOQ 1 ton). Exact saleable piece counts and net vs. gross weight are confirmed on the lot packing list.",
   },
   {
     q: "Can buyers in Malaysia, Philippines, Brunei and Bangladesh mix cartons and ton lots in one container?",
@@ -286,7 +286,7 @@ export default function SeaWholesaleCeramicPage() {
         <div>
           <p className={styles.eyebrow}>CHAOZHOU CLEARANCE WAREHOUSE → MALAYSIA · PHILIPPINES · BANGLADESH · BRUNEI · ASEAN</p>
           <h1>Clearance Ceramic Tableware, Cheap White Plates by the Ton &amp; Bulk Hotelware for Southeast Asia</h1>
-          <p className={styles.badges}>White Plates &amp; Hotelware from $228/Ton · Per-Piece from $0.17 · 60-Mug Cartons</p>
+          <p className={styles.badges}>White Plates &amp; Hotelware from $228/ton at 28+ tons · Per-Piece from $0.17 · 60-Mug Cartons</p>
           <p>
             JOZING Ceramics ({company.legalName}, ceramic experience since 2003) supplies factory-clearance{" "}
             <strong>wholesale ceramic tableware</strong>, cheap <strong>white ceramic plates by the ton</strong>,{" "}
@@ -313,7 +313,7 @@ export default function SeaWholesaleCeramicPage() {
         <div className={styles.heroMedia}>
           <Image src={hero.image} alt="Clearance white ceramic plates and hotel tableware by the ton for Southeast Asia" width={760} height={700} priority />
           <p className={styles.heroCaption}>
-            Code {hero.code}: cheap white assorted ceramic plates, bowls &amp; dishes sold by the ton from $228–$258/ton.
+            Code {hero.code}: cheap white assorted ceramic plates, bowls &amp; dishes sold by the ton at $258/ton for 1–9 tons or $228/ton for 28+ tons.
           </p>
         </div>
       </section>

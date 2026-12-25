@@ -49,8 +49,13 @@ export default function StockPage() {
       <SiteHeader />
       <h1 className="shell listing-heading">Wholesale Ceramic Tableware Ready Stock</h1>
       <section className="shell stock-category-content">
-        <p className="section-intro">Compare factory-direct wholesale ceramics currently stocked in our 6,000 m² Chaozhou warehouse. Every listing shows transparent USD pricing, its selling unit and starting MOQ for fast mixed-container consolidation.</p>
+        <p className="section-intro">Compare wholesale ceramics currently stocked in our 6,000 m² Chaozhou warehouse. Every listing shows transparent USD pricing, its selling unit and starting MOQ for fast mixed-container consolidation.</p>
         <ProcurementNav /><CatalogLink />
+        <div className="buying-links">
+          <Link href="/stock/stock-best-sale/">Ready stock picks →</Link>
+          <Link href="/fr/vaisselle-professionnelle/" lang="fr">Vaisselle pour restaurants en gros →</Link>
+          <Link href="/ar/restaurant-tableware/" lang="ar" dir="rtl">أواني المطاعم بالجملة</Link>
+        </div>
         <nav className="stock-buying-nav" aria-label="Popular wholesale categories"><Link href="/stock/ceramic-plates/">Wholesale ceramic plates</Link><Link href="/stock/ceramic-mug-cup/">Wholesale ceramic mugs</Link><Link href="/stock/dinner-set-tableware/">Wholesale dinnerware &amp; crockery</Link><Link href="/stock/ceramic-bowl/">Wholesale ceramic bowls</Link><Link href="/stock/hot-sale-by-ton-carton/">Stock lots by ton &amp; carton</Link><Link href="/es/vajilla-por-tonelada/" hrefLang="es">Tableware by the ton (Spanish)</Link></nav>
         <p>{stockLots.length} ready-stock products</p>
         <div className="product-grid">{stockLots.map(product => <ProductCard key={product.code} item={product} category={"ready-stock"} />)}</div>

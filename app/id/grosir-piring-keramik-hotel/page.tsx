@@ -9,7 +9,7 @@ import { InquiryForm } from "../../inquiry-form";
 const pagePath = "/id/grosir-piring-keramik-hotel/";
 const pageTitle = "Grosir Piring Keramik & Hotel Murah Per Ton/Lusin | JOZING";
 const pageDescription =
-  "Grosir piring keramik putih & peralatan hotel murah dari China mulai US$ 228/ton & US$ 2,04/lusin (terhitung). Kirim ke Tanjung Priok Jakarta & Surabaya.";
+  "Grosir piring keramik putih & peralatan hotel murah dari China per ton dan per karton. Kirim ke Tanjung Priok Jakarta & Surabaya.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Halo%20JOZING%2C%20saya%20dari%20Indonesia%20ingin%20minta%20penawaran%20grosir%20piring%20keramik%20%26%20peralatan%20hotel%20(halaman%20id%2Fgrosir-piring-keramik-hotel).%20Kota%20%2F%20Pelabuhan%3A%20___%20%2F%20Kode%20produk%3A%20___%20%2F%20Jumlah%3A%20___";
@@ -285,7 +285,7 @@ export default function IndonesiaWholesaleCeramicPage() {
         <div>
           <p className={styles.eyebrow}>IMPORT LANGSUNG GUDANG CHINA → JAKARTA · SURABAYA · MEDAN · BALI</p>
           <h1>Grosir Piring Keramik Putih &amp; Peralatan Hotel Murah Per Ton dan Karton dari China</h1>
-          <p className={styles.badges}>Clearance mulai US$ 228/Ton · Piring mulai US$ 2,04/Lusin (terhitung) · Mug 60 pcs/Karton</p>
+          <p className={styles.badges}>Clearance US$ 228/ton untuk 28 ton atau lebih · Piring mulai US$ 2,04/Lusin (terhitung) · Mug 60 pcs/Karton</p>
           <p>
             JOZING Ceramics ({company.legalName}, berpengalaman di industri keramik sejak 2003) melayani{" "}
             <strong>grosir piring keramik</strong>, piring makan putih hotel, mangkok, dan mug keramik langsung dari

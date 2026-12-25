@@ -1,3 +1,4 @@
+import { GuideDirectory } from "../guides/guide-directory";
 import Link from "next/link";
 import { companyHistory, companyFacility } from "../../lib/company";
 import type { Metadata } from "next";
@@ -77,6 +78,7 @@ export default function KnowledgeBasePage() {
 
       <aside><p className="eyebrow">REQUEST CURRENT INFORMATION</p><h2>Ask for the latest stock list.</h2><p>Commercial details change with the actual lot. Contact JOZING to reconfirm quantity, packing, price, MOQ, lead time, loading port and documentation before ordering.</p><a className="btn primary" href="/contact/">Contact JOZING</a></aside>
     </article>
+    <GuideDirectory />
     <SiteFooter />
   </main>;
 }

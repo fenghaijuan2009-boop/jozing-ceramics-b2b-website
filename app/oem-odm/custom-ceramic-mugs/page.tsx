@@ -6,14 +6,14 @@ import { ProductCard } from "../../product-card";
 import { productSlug } from "../../product-utils";
 import { PageHero, SiteFooter, SiteHeader } from "../../site-shell";
 
-const pageTitle = "Custom Ceramic Mug Manufacturer (OEM & Wholesale) | JOZING";
-const pageDescription = "Chaozhou ceramic mug manufacturer for B2B buyers. Custom logo coffee mugs, reactive glaze stoneware, kiln-fired decals, backstamps & retail gift boxes.";
+const pageTitle = "Custom Ceramic Mug Supplier (OEM & Wholesale) | JOZING";
+const pageDescription = "Chaozhou ceramic mug supplier for B2B buyers. Custom logo coffee mugs, reactive glaze stoneware, kiln-fired decals, backstamps & retail gift boxes.";
 
 export const metadata: Metadata = {
   title: pageTitle,
   description: pageDescription,
   alternates: { canonical: "/oem-odm/custom-ceramic-mugs/" },
-  openGraph: { title: pageTitle, description: pageDescription, url: "https://www.jozing.com/oem-odm/custom-ceramic-mugs/", type: "website", images: [{ url: "/og.png", width: 1734, height: 907, alt: "JOZING custom ceramic mug manufacturer OEM and wholesale" }] },
+  openGraph: { title: pageTitle, description: pageDescription, url: "https://www.jozing.com/oem-odm/custom-ceramic-mugs/", type: "website", images: [{ url: "/og.png", width: 1734, height: 907, alt: "JOZING custom ceramic mug supplier OEM and wholesale" }] },
   twitter: { card: "summary_large_image", title: pageTitle, description: pageDescription, images: ["/og.png"] },
 };
 
@@ -73,7 +73,7 @@ export default function CustomCeramicMugsPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <SiteHeader />
       <PageHero
-        eyebrow="OEM / ODM · CERAMIC MUG MANUFACTURER"
+        eyebrow="OEM / ODM · CERAMIC MUG SUPPLIER"
         title="Custom ceramic mug manufacturing for brands, cafés & importers."
         intro="Develop private-label stoneware and porcelain coffee mugs directly with our Chaozhou factory. Customize silhouette, reactive or Pantone-matched glazes, kiln-fired logo decals, backstamps and drop-tested retail packaging."
       />

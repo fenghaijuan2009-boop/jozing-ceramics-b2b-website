@@ -20,7 +20,7 @@ import styles from "../es-landing.module.css";
 const pagePath = "/es/vajilla-por-tonelada/";
 const pageTitle = "Vajilla por Tonelada para Importadoras | Lotes | JOZING";
 const pageDescription =
-  "¿Tienes una importadora por mayor? Lotes de vajilla por tonelada desde China: cerámica blanca surtida desde US$ 228/t. Pide fotos y packing list por WhatsApp.";
+  "¿Tienes una importadora por mayor? Lotes de vajilla por tonelada desde China: cerámica blanca surtida por tramos de peso. Pide fotos y packing list por WhatsApp.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hola%20JOZING%2C%20vi%20la%20p%C3%A1gina%20Vajilla%20por%20tonelada%20%28jozing.com%2Fes%2Fvajilla-por-tonelada%2F%29%20y%20quiero%20cotizar%20un%20lote.%20Pa%C3%ADs%3A%20___%20%2F%20Ciudad%20o%20puerto%3A%20___%20%2F%20Lote%20o%20c%C3%B3digo%3A%20___%20%2F%20Toneladas%3A%20___%20%2F%20%C2%BFAcepto%20surtido%3F%3A%20___";
@@ -56,7 +56,7 @@ const featuredLots: EsFeaturedCard[] = [
   {
     slug: "factory-direct-white-ceramic-plates-bowls-dishes-mix-packaging",
     title: "Vajilla blanca surtida (STOCK · 15)",
-    note: "Platos, bowls y fuentes blancos surtidos desde US$ 228–258 por tonelada según el tramo (desde 1 tonelada).",
+    note: "Platos, bowls y fuentes blancos surtidos a US$ 258/t para 1–9 t, US$ 242/t para 10–27 t y US$ 228/t a partir de 28 t.",
   },
   {
     slug: "wholesale-white-hotel-dinnerware-by-the-ton-porcelain-plates-bowls-serving-platters",

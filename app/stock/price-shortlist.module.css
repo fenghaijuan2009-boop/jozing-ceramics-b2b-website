@@ -1,0 +1,33 @@
+.panel { padding-block: clamp(28px,4vw,62px) 12px; color:#10372e }
+.kicker { font-size:11px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; margin:0 0 14px }
+.panel h1 { font-family:inherit; font-weight:600; font-size:clamp(31px,4.1vw,56px); line-height:1.07; letter-spacing:-.045em; margin:0; text-wrap:balance }
+.intro { font-size:clamp(15px,1.35vw,18px); line-height:1.55; max-width:83ch; color:#435c54; margin:14px 0 24px }
+.items { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px }
+.card { background:white; padding:18px; border-radius:18px; border:1px solid #dce5df; display:flex; flex-direction:column; gap:14px }
+.product { display:flex; align-items:center; gap:14px; text-decoration:none; color:inherit; flex:1 }
+.product img { width:clamp(68px,7vw,104px); height:auto; aspect-ratio:1; object-fit:contain; border-radius:12px }
+.product small { display:block; margin-bottom:6px; font-size:11px; color:#536b63; overflow-wrap:anywhere; letter-spacing:.04em }
+.product strong { font-size:clamp(17px,1.55vw,22px); line-height:1.18; display:block; text-wrap:balance; letter-spacing:-.025em }
+.product:hover strong, .links a:hover { text-decoration:underline }
+.price { border-top:1px solid #dce5df; padding-top:12px; margin:0; display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:4px 8px; font-size:14px; font-weight:500; color:#36584e; font-variant-numeric:tabular-nums }
+.price b { color:#0e392e; font-size:clamp(22px,2.1vw,30px); letter-spacing:-.04em }
+.quote { display:flex; justify-content:space-between; align-items:center; min-height:44px; border-radius:24px; padding:0 18px; color:white; background:#103c31; font-size:14px; font-weight:600; text-decoration:none }
+.quote:hover { background:#17664c }
+.links { display:flex; align-items:center; flex-wrap:wrap; gap:6px 22px; font-size:14px; color:#465f55; margin-top:16px; line-height:1.55 }
+.links span { margin-right:auto }
+.links a { display:inline-flex; min-height:44px; align-items:center; color:#075942; font-weight:600 }
+.panel ~ section :is([id="all-products"],[id="compare-buying-options"]) { scroll-margin-top:112px }
+@media(max-width:950px) {
+  .items { grid-template-columns:1fr; gap:12px }
+  .card { display:grid; grid-template-columns:minmax(0,1fr) minmax(152px, .58fr) auto; align-items:center; padding:14px }
+  .price { flex-direction:column; border:0; padding:0 }
+  .quote { gap:12px }
+}
+@media(max-width:680px) {
+  .card { grid-template-columns:1fr; gap:10px; padding:14px 16px }
+  .product img { width:66px }
+  .price { flex-direction:row; padding-top:8px; border-top:1px solid #e4ebe7 }
+  .intro { margin:10px 0 16px }
+  .kicker { letter-spacing:.09em; font-size:10px }
+  .links { gap:4px 12px }
+}
