@@ -51,6 +51,10 @@ export default async function CategoryPage({ params }: Props) {
         <Link href="/guides/ceramic-price-per-ton-to-price-per-piece/#estimate">Calculate cost per saleable piece →</Link>
         <Link href="/products/wholesale-hand-painted-mixed-ceramic-dinnerware-by-the-ton/">Compare hand-painted mixed dinnerware →</Link>
       </div>}
+      {category === "ceramic-cup-saucers" && <div className="buying-links">
+        <Link href="/products/assorted-ceramic-espresso-cup-and-saucer-sets-by-the-ton/">Compare 150 ml and 200 ml espresso assortments →</Link>
+        <Link href="/guides/ceramic-price-per-ton-to-price-per-piece/#estimate">Estimate cost using complete pairs →</Link>
+      </div>}
       {category === "stock-best-sale" && <p>Compare individual pieces with mixed lots. Check each item&apos;s order minimum and request the latest available assortment before combining products in one shipment.</p>}
       {buying?.selections && <BuyingComparison category={item.name} sourcePath={`/stock/${item.slug}/`} title={buying.selections.title} description={buying.selections.description} products={selected} />}
       {products.length ? <div className="product-grid" id="all-products">{products.map(product => <ProductCard key={product.code} item={product} category={item.slug} />)}</div> : <div className="category-empty"><h2>Ask for current options</h2><p>Products in this category have not yet been published. Contact us for current photos, specifications and availability.</p><a className="btn primary" href={`/contact/?product=${encodeURIComponent(item.name)}&source=${encodeURIComponent(`/stock/${item.slug}/`)}`}>Request this category</a></div>}

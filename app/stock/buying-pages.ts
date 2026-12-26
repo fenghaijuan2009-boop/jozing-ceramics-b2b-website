@@ -28,15 +28,16 @@ export const buyingPages: Record<string, BuyingPage> = {
     ], guide: "ceramic-container-loading-guide", guideLabel: "Compare export packing and loading"
   },
   "ceramic-cup-saucers": {
-    title: "Bulk Tea Cups and Saucers | Wholesale Ceramic Sets | JOZING",
-    description: "Compare bulk tea cups and saucers by capacity, set contents and minimum order. See set prices for 220 ml and 250 ml cups and ton pricing for 90 ml espresso cups.",
-    intro: "For café service or resale, compare matching white ceramic cups and saucers in 220 ml and 250 ml sizes. For espresso service, the 90 ml porcelain cup and saucer is sold by the ton. Ask for the number of complete pairs, carton packing and availability for your order.",
+    title: "Wholesale Tea Cups and Saucers | Bulk Sets & Ton Lots | JOZING",
+    description: "Compare 220 ml and 250 ml ceramic tea cups and saucers from 200 sets with 90 ml porcelain espresso cups sold by the ton. Check minimums and packing for each lot.",
+    intro: "For matching tea or coffee service, compare the 220 ml and 250 ml options from 200 sets. For mixed espresso stock sold by the ton, ask how many complete pairs the lot contains.",
     selections: {
       title: "Compare cup capacities, set prices and ton lots",
       description: "Choose a capacity for your drink menu, then check the minimum order in the same unit as the price. For ton lots, request the counts of cups and saucers separately.",
       codes: ["STOCK · 12", "JZ-A11000037791868", "STOCK · 11"],
     },
     questions: [
+      { question: "How do I compare the cost per matching pair?", answer: "For a set order, confirm the cup and saucer contents. For a ton lot, divide the quoted goods total by the number of usable matching pairs. If 420 cups fit only 380 saucers, budget for at most 380 pairs. Check the actual fit and keep freight and packing on the same basis." },
       { question: "Does a set include one cup and one saucer?", answer: "Confirm the exact contents on the chosen listing. Some offers are assorted lots sold by ton, while others have defined set contents. Milk jugs and accessories are quoted separately unless listed as included." },
       { question: "How do I select an espresso or coffee cup?", answer: "Match the cup capacity to the drinks you serve, then check the outer dimensions, handle clearance and saucer fit. Ask for a sample when stacking, machine clearance or presentation is important." },
       { question: "Can I reorder the same design?", answer: "Confirm remaining stock and replenishment potential before ordering. For a matching collection intended for repeat purchases, discuss an approved OEM specification." },

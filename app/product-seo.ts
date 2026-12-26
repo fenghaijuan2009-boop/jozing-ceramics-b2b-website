@@ -10,7 +10,11 @@ export const productSeoTitles: Record<string, string> = {
   "JZ-A1601758727785": "3-Piece Ribbed Ceramic Dinnerware Set Wholesale | JOZING",
   "JZ-A1601758843227": "Oval Ceramic Baking Dish Set Wholesale | Strawberry Floral | JOZING",
   "JZ-A11000038799156": "Blue & White Ceramic Baking Dish Set Wholesale | OEM | JOZING",
-  "STOCK · 09": "White 12oz Ceramic Mugs Wholesale | JOZING",
+  "STOCK · 09": "12 oz White Ceramic Mugs Wholesale | 1,000 pcs | JOZING",
+  "JZ-A1601682686265": "Cute Soup Bowls with Handles | 15 cm Ceramic Bowls | JOZING",
+  "JZ-A1601713900493": "Espresso Cups & Saucers by the Ton | 150 & 200 ml | JOZING",
+  "JZ-A1600532523997": "White Plates & Serving Dishes by the Ton | AB Grade | JOZING",
+  "JZ-A1601732106162": "8–16 Inch White Salad Plates by the Ton | JOZING",
   "2026071501": "10.2inch White Ceramic Leaf Serving Plate | JOZING",
   "2026082901": "10.2 & 8.3inch White Ceramic Steak Plate Set | JOZING",
   "STOCK · 24": "Mixed Gold-Inlay Porcelain Tableware by Ton | JOZING",
@@ -38,7 +42,16 @@ export const productSeoTitlesBySlug: Record<string, string> = {
   "factory-direct-large-14-20-inch-porcelain-white-serving-platters-stocked-sell-by-ton": "14–20inch White Porcelain Serving Platters by Ton | JOZING",
 };
 
+export const buyingSummaries: Record<string, string> = {
+  "JZ-A1601682686265": "Cute ceramic soup and cereal bowls with fruit and cartoon patterns. Each bowl is 15 cm across and 20 cm including the handle. Wholesale minimum 520 pieces.",
+  "STOCK · 09": "Compare 12 oz white ceramic mugs in assorted shapes with white or coloured handles. The listed 350–400 ml collection starts at 1,000 pieces.",
+  "JZ-A1601713900493": "Compare assorted 150 ml and 200 ml espresso cups with decorative saucers, sold by weight from one ton. Request the number of matching pairs before ordering.",
+  "JZ-A1600532523997": "Source AB-grade white ceramic plates and serving dishes in round, square and rectangular shapes. Order from one metric ton and confirm the mix by shape.",
+  "JZ-A1601732106162": "Mixed white salad plates in 8–16 inch sizes. Allow roughly 1,000–1,100 pieces per ton for planning, depending on the assortment. Request the current packing list.",
+};
+
 export const productSeoDescriptions: Record<string, string> = {
+  ...buyingSummaries,
   "JZ-A11000038535422": "Serve wonton soup or pho with a long-handled white porcelain spoon finished with a pink lotus motif. $43.00 per carton, minimum 2 cartons.",
   "JZ-A1601730386649": "Build a café mug assortment around four matching rim-and-handle colors on a rounded white porcelain body. $0.42 per piece, minimum 200 pieces.",
   "JZ-A11000035885813": "Choose from five 10.6-inch porcelain dinner plates for restaurant entrées, hotel dining rooms and event service. $0.51 per piece, minimum 200 pieces.",

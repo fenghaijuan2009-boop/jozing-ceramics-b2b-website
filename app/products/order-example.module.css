@@ -1,0 +1,6 @@
+.example { background:#edf3ee; color:#10372e; border-radius:16px; padding:18px 20px 10px; margin:20px 0 }
+.example > strong { display:block; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#34574b }
+.example > div { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px 12px; margin:8px 0; font-size:16px; font-weight:600; font-variant-numeric:tabular-nums }
+.example b { font-size:24px; letter-spacing:-.03em }
+.example p { color:#365548; line-height:1.48; font-size:14px; margin:6px 0 }
+.example a { display:inline-flex; align-items:center; min-height:44px; color:#105239; font-weight:600; text-decoration:underline; text-underline-offset:3px; line-height:1.4; font-size:14px }

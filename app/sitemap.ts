@@ -62,6 +62,7 @@ export default function sitemap():MetadataRoute.Sitemap{
     "/sea/wholesale-ceramic-tableware/",
     "/stock/",
     "/stock/ceramic-bowl/",
+    "/stock/ceramic-cup-saucers/",
     "/stock/ceramic-mug-cup/",
     "/stock/ceramic-plates/",
     "/stock/dinner-set-tableware/",

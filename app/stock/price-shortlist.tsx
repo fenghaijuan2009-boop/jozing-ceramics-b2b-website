@@ -4,10 +4,13 @@ import { productSlug } from "../product-utils";
 import cardImages from "../card-images.json";
 import styles from "./price-shortlist.module.css";
 
-const categories = new Set(["ceramic-mug-cup", "ceramic-plates", "ceramic-bowl", "hot-sale-by-ton-carton"]);
+const categories = new Set(["ceramic-mug-cup", "ceramic-plates", "ceramic-bowl", "ceramic-cup-saucers", "hot-sale-by-ton-carton"]);
 export const hasShortlist = (category: string) => categories.has(category);
 
 const labels: Record<string, string> = {
+  "STOCK · 12": "220 ml cup & saucer",
+  "JZ-A11000037791868": "250 ml cup & saucer",
+  "STOCK · 11": "90 ml espresso cup & saucer",
   "STOCK · 10": "300–350 ml textured mugs",
   "STOCK · 09": "12 oz white coffee mugs",
   "JZ-A1601655571782": "3D animal mugs",

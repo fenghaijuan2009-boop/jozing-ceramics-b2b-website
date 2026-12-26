@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OrderExample } from "../order-example";
 import { ProductBuyingNotes } from "../../product-buying-notes";
 import Image from "next/image";
 import Link from "next/link";
@@ -6,7 +7,7 @@ import { notFound } from "next/navigation";
 import { allProducts, oemProductCodes } from "../../page";
 import { oemBakewareCodes } from "../../product-classification";
 import { productSlug } from "../../product-utils";
-import { productSeoDescriptions, productSeoTitles, productSeoTitlesBySlug } from "../../product-seo";
+import { buyingSummaries, productSeoDescriptions, productSeoTitles, productSeoTitlesBySlug } from "../../product-seo";
 import { stockCategories } from "../../stock-categories";
 import { SiteFooter, SiteHeader } from "../../site-shell";
 import { offerQuantity, unitPrice } from "../../offer-quantity";
@@ -70,7 +71,8 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
       itemCondition: "https://schema.org/NewCondition",
     }];
   }) ?? [];
-  const productSchema = { "@context": "https://schema.org", "@type": "Product", "@id": `${url}#product`, name: product.name, sku: product.code.startsWith("STOCK · ") ? undefined : product.code, url, image: images.map((image) => `${origin}${image}`), description: `${product.type}. ${product.pack}. Starting MOQ: ${product.stock}.`, additionalProperty: [{ "@type": "PropertyValue", name: "Product reference", value: product.code }, { "@type": "PropertyValue", name: "Starting MOQ", value: product.stock }, { "@type": "PropertyValue", name: "Pricing basis", value: product.priceLabel ?? product.pack }], category: "Ceramic Tableware", material: product.material, color: product.colors, size: product.size ?? product.capacity, brand: { "@type": "Brand", name: "JOZING" }, offers: offers.length ? offers : undefined };
+  const buyingSummary = buyingSummaries[product.code];
+  const productSchema = { "@context": "https://schema.org", "@type": "Product", "@id": `${url}#product`, name: product.name, sku: product.code.startsWith("STOCK · ") ? undefined : product.code, url, image: images.map((image) => `${origin}${image}`), description: buyingSummary ?? `${product.type}. ${product.pack}. Starting MOQ: ${product.stock}.`, additionalProperty: [{ "@type": "PropertyValue", name: "Product reference", value: product.code }, { "@type": "PropertyValue", name: "Starting MOQ", value: product.stock }, { "@type": "PropertyValue", name: "Pricing basis", value: product.priceLabel ?? product.pack }], category: "Ceramic Tableware", material: product.material, color: product.colors, size: product.size ?? product.capacity, brand: { "@type": "Brand", name: "JOZING" }, offers: offers.length ? offers : undefined };
   const breadcrumbSchema = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${origin}/` }, { "@type": "ListItem", position: 2, name: categoryName, item: `${origin}${categoryUrl}` }, { "@type": "ListItem", position: 3, name: breadcrumbName ?? product.name, item: url }] };
   const relatedProducts = allProducts
     .filter(item => item.code !== product.code && oemProductCodes.includes(item.code) === isOem)
@@ -110,7 +112,9 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             </svg>
           </a>
         </div>
-        <p className="product-intro">{product.type.trim().replace(/\.$/, "")}. {isOem ? "Discuss customization, order quantity, sampling, packaging and production lead time with our team." : "Availability changes quickly; confirm current quantity, condition, packing and loading plan before ordering."}</p>
+        {buyingSummary ? <p className="product-intro">{buyingSummary}</p> :
+          <p className="product-intro">{product.type.trim().replace(/\.$/, "")}. {isOem ? "Discuss customization, order quantity, sampling, packaging and production lead time with our team." : "Availability changes quickly; confirm current quantity, condition, packing and loading plan before ordering."}</p>}
+        {buyingSummary && <OrderExample product={product} />}
         {product.description ? <p className="product-description">{product.description}</p> : null}
         <dl className="spec-list">
           {!product.specificationsOnly ? <>
