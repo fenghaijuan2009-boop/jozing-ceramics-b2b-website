@@ -64,6 +64,7 @@ export default function sitemap():MetadataRoute.Sitemap{
     "/ru/posuda-optom-kazakhstan-almaty/",
     "/sea/wholesale-ceramic-tableware/",
     "/stock/",
+    "/stock/catalog/",
     "/stock/ceramic-bowl/",
     "/stock/ceramic-cup-saucers/",
     "/stock/ceramic-mug-cup/",

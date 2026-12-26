@@ -36,7 +36,7 @@ export default async function CategoryPage({ params }: Props) {
   const products = stockLots.filter(product => item.codes.includes(product.code));
   const selected = buying?.selections?.codes.flatMap(code => products.filter(p => p.code === code)) ?? [];
   const showPrices = hasShortlist(category) && selected.length > 0;
-  const itemListSchema = { "@context": "https://schema.org", "@type": "ItemList", name: `JOZING ${item.name}`, numberOfItems: products.length, itemListElement: products.map((product, index) => ({ "@type": "ListItem", position: index + 1, name: product.name, url: `https://www.jozing.com/products/${productSlug(product.name)}/` })) };
+  const itemListSchema = { "@id": `https://www.jozing.com/stock/${category}/#items`, "@context": "https://schema.org", "@type": "ItemList", name: `JOZING ${item.name}`, numberOfItems: products.length, itemListElement: products.map((product, index) => ({ "@type": "ListItem", position: index + 1, name: product.name, url: `https://www.jozing.com/products/${productSlug(product.name)}/` })) };
   const breadcrumbSchema = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.jozing.com/" }, { "@type": "ListItem", position: 2, name: "Ready Stock", item: "https://www.jozing.com/stock/" }, { "@type": "ListItem", position: 3, name: item.name, item: `https://www.jozing.com/stock/${item.slug}/` }] };
   const faqSchema = buying?.questions.length ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: buying.questions.map(({ question, answer }) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) } : null;
   return <main>

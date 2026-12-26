@@ -35,7 +35,7 @@ export const productSeoTitlesBySlug: Record<string, string> = {
   "jozing-ceramic-coffee-cup-and-flower-shaped-saucer-set-for-cappuccino": "Ceramic Cappuccino Cup & Flower-Shaped Saucer | JOZING",
   "11oz-handmade-ins-style-ceramic-mug-saucer-set-with-underglaze-color": "11oz Ceramic Mug & Saucer with Underglaze Color | JOZING",
   "vintage-cottagecore-porcelain-dinnerware-set-for-home-cafe-gift": "Vintage Cottagecore Porcelain Dinnerware Set | JOZING",
-  "factory-direct-white-ceramic-plates-bowls-dishes-mix-packaging": "Mixed White Ceramic Plates, Bowls & Dishes | JOZING",
+  "factory-direct-white-ceramic-plates-bowls-dishes-mix-packaging": "Mixed White Ceramic Plates & Bowls by the Ton | JOZING",
   "clearance-stock-unbeatable-bulk-pricing-porcelain-wavy-edge-serving-dish": "Porcelain Wavy-Edge Serving Dish — Clearance Stock | JOZING",
   "wholesale-vintage-embossed-white-ceramic-8-inch-and-10-inch-dinnerware-set-for-wedding": "8 & 10inch White Embossed Ceramic Dinnerware Set | JOZING",
   "wholesale-modern-white-ceramic-dinnerware-set-for-restaurant-hotel": "White Ceramic Dinnerware for Restaurants & Hotels | JOZING",
@@ -43,6 +43,7 @@ export const productSeoTitlesBySlug: Record<string, string> = {
 };
 
 export const buyingSummaries: Record<string, string> = {
+  "STOCK · 15": "Mixed white ceramic plates, bowls and dishes start at one metric ton. The mix varies by lot. Request dated photos and a count by shape before ordering.",
   "JZ-A1601682686265": "Cute ceramic soup and cereal bowls with fruit and cartoon patterns. Each bowl is 15 cm across and 20 cm including the handle. Wholesale minimum 520 pieces.",
   "STOCK · 09": "Compare 12 oz white ceramic mugs in assorted shapes with white or coloured handles. The listed 350–400 ml collection starts at 1,000 pieces.",
   "JZ-A1601713900493": "Compare assorted 150 ml and 200 ml espresso cups with decorative saucers, sold by weight from one ton. Request the number of matching pairs before ordering.",

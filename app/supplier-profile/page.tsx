@@ -21,6 +21,7 @@ export default function SupplierProfilePage() {
     url,
     name: "JOZING Supplier Facts & Ceramic Test Reports",
     dateModified: supplierFactsUpdated,
+    mentions: testReports.map(report => ({ "@id": `${origin}${report.file}#report`, "@type": "Report", name: report.title, url: origin + report.file })),
     mainEntity: { "@id": `${origin}/#organization` },
     breadcrumb: { "@id": `${url}#breadcrumb` },
   };

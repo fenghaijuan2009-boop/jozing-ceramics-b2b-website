@@ -5,6 +5,7 @@ import { ProductCard } from "../product-card";
 import { stockLots } from "../page";
 import { productSlug } from "../product-utils";
 import { SiteFooter, SiteHeader } from "../site-shell";
+import { ListingUpdate } from "../listing-update";
 import { CatalogLink } from "./catalog-link";
 
 const stockTitle = "Wholesale Ceramic Tableware Ready Stock: Prices & MOQ | JOZING";
@@ -38,7 +39,8 @@ const stockFaqs = [
 ];
 
 export default function StockPage() {
-  const itemListSchema = { "@context": "https://schema.org", "@type": "ItemList", name: "JOZING Wholesale Ceramic Tableware Ready Stock", numberOfItems: stockLots.length, itemListElement: stockLots.map((product, index) => ({ "@type": "ListItem", position: index + 1, name: product.name, url: `https://www.jozing.com/products/${productSlug(product.name)}/` })) };
+  const url = "https://www.jozing.com/stock/";
+  const itemListSchema = { "@id": url + "#items", "@context": "https://schema.org", "@type": "ItemList", name: "JOZING Wholesale Ceramic Tableware Ready Stock", numberOfItems: stockLots.length, itemListElement: stockLots.map((product, index) => ({ "@type": "ListItem", position: index + 1, name: product.name, url: `https://www.jozing.com/products/${productSlug(product.name)}/` })) };
   const breadcrumbSchema = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.jozing.com/" }, { "@type": "ListItem", position: 2, name: "Wholesale Ready Stock", item: "https://www.jozing.com/stock/" }] };
   const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: stockFaqs.map(({ q, a }) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
   return (
@@ -49,7 +51,8 @@ export default function StockPage() {
       <SiteHeader />
       <h1 className="shell listing-heading">Wholesale Ceramic Tableware Ready Stock</h1>
       <section className="shell stock-category-content">
-        <p className="section-intro">Compare wholesale ceramics currently stocked in our 6,000 m² Chaozhou warehouse. Every listing shows transparent USD pricing, its selling unit and starting MOQ for fast mixed-container consolidation.</p>
+        <p className="section-intro">Compare ceramic tableware by piece, set, carton or ton. Check the minimum order and USD price for each lot before planning a mixed container.</p>
+        <p><small><ListingUpdate url={url} name="Wholesale Ceramic Tableware Ready Stock" /> · Ask for a dated packing list and a quote for the available quantity.</small></p>
         <ProcurementNav /><CatalogLink />
         <div className="buying-links">
           <Link href="/stock/stock-best-sale/">Ready stock picks →</Link>

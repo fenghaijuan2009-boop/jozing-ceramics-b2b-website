@@ -1,3 +1,4 @@
+import { ListingUpdate } from "../listing-update";
 import Image from "next/image";
 import type { StockLot } from "../page";
 import { productSlug } from "../product-utils";
@@ -60,7 +61,7 @@ export function PriceShortlist({ title, intro, category, products, count }: Prop
       })}
     </div>
     <div className={styles.links}>
-      <span>Confirm current stock, packing and freight before ordering.</span>
+      <span><ListingUpdate url={`https://www.jozing.com/stock/${category}/`} name={title} /> · Confirm stock, packing and freight.</span>
       <a href="#compare-buying-options">All price tiers ↓</a>
       <a href="#all-products">View all {count} products ↓</a>
     </div>

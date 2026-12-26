@@ -18,8 +18,25 @@ export default function CatalogPage() {
   const schema = { "@context": "https://schema.org", "@type": "CollectionPage", name: "JOZING Ready Stock Procurement Catalog", url: "https://www.jozing.com/stock/catalog/", dateModified: catalogPrepared, description: catalogNotice, mainEntity: { "@type": "ItemList", numberOfItems: catalogRows.length, itemListElement: catalogRows.map((row, index) => ({ "@type": "ListItem", position: index + 1, name: row.name, url: `https://www.jozing.com${row.href}` })) } };
   return <main><SiteHeader /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replaceAll("<", "\\u003c") }} /><div className="shell procurement-catalog">
     <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/stock/">Ready Stock</Link><span>/</span><span>Procurement catalog</span></nav>
-    <header className="catalog-hero"><div><p className="eyebrow">JOZING BUYER RESOURCES</p><h1>Ready Stock<br />Procurement Catalog</h1><p className="catalog-deck">Compare ceramic stock lots, shortlist your products and prepare a better quotation request.</p><p className="catalog-date">Catalog prepared <time dateTime={catalogPrepared}>{new Date(`${catalogPrepared}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}</time> · {catalogRows.length} published products</p></div><aside className="catalog-download"><span className="eyebrow">TAKE THE LIST WITH YOU</span><h2>Explore our<br />product catalog</h2><p>Download our 93-page ceramic product catalog and price list to share with your team (PDF, 28.7 MB).</p><a className="btn primary" href="/JOZING-Stock-Ceramic-Catalog-2026.pdf" download="JOZING-Stock-Ceramic-Catalog-2026.pdf" data-catalog-download>Download catalog ↓</a></aside></header>
-    <p className="catalog-notice">{catalogNotice} Prices are listed in USD. Selling units differ by product; compare the quantity tier as well as the price.</p>
+    <header className="catalog-hero">
+      <div>
+        <p className="eyebrow">JOZING BUYER RESOURCES</p>
+        <h1>Ready Stock<br />Procurement Catalog</h1>
+        <p className="catalog-deck">Compare prices, minimum orders and packing details for the products on your shortlist.</p>
+        <p className="catalog-date">Online catalog updated <time dateTime={catalogPrepared}>{new Date(catalogPrepared).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}</time> · {catalogRows.length} published products</p>
+      </div>
+      <aside className="catalog-download">
+        <span className="eyebrow">DOWNLOADS</span>
+        <h2>Compare prices offline</h2>
+        <p>Get price tiers, order minimums and product links for all {catalogRows.length} listings.</p>
+        <a className="btn primary" href="/stock/catalog/download.csv" download="jozing-ready-stock-catalog.csv">Download price list (CSV) ↓</a>
+        <div className="catalog-reference">
+          <a href="/JOZING-Stock-Ceramic-Catalog-2026.pdf" download="JOZING-Stock-Ceramic-Catalog-2026.pdf" data-catalog-download>Product catalog (PDF, 28.7 MB) ↓</a>
+          <p>Use the PDF for designs. Printed prices may differ from online prices.</p>
+        </div>
+      </aside>
+    </header>
+    <p className="catalog-notice">{catalogNotice}</p>
     <CatalogBrowser rows={catalogRows} />
     <PackingCalculator />
     <section className="catalog-next"><div><p className="eyebrow">FROM SHORTLIST TO QUOTATION</p><h2>Send us your product codes.</h2><p>Include quantities, destination port and preferred assortment. We will confirm availability, the applicable price tier and the packing list for your order.</p><Link className="btn primary" href="/contact/?product=Ready%20Stock%20Procurement%20Catalog">Request availability & quotation →</Link></div><div><h3>Useful buying guides</h3><Link href="/guides/buy-ceramic-tableware-by-ton-from-china/">Compare ton-based offers →</Link><Link href="/guides/ceramic-container-loading-guide/">Plan cartons and mixed loading →</Link><Link href="/guides/ceramic-stock-lots-vs-regular-production/">Choose stock or OEM/ODM →</Link></div></section>

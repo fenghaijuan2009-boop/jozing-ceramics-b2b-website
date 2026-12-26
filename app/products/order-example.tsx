@@ -4,6 +4,10 @@ import type { StockLot } from "../page";
 import styles from "./order-example.module.css";
 
 const guidance: Record<string, { detail: string; href: string; label: string }> = {
+  "STOCK · 15": {
+    detail: "Ask for pieces per carton, carton dimensions, net and gross weights, and cartons per ton for this lot. Confirm which weight the quote uses.",
+    href: "/guides/ceramic-price-per-ton-to-price-per-piece/#estimate", label: "Estimate cost per saleable piece",
+  },
   "JZ-A1601682686265": {
     detail: "Confirm how patterns are split across cartons and whether each handle has a divider.",
     href: "/stock/ceramic-bowl/", label: "Compare bowls and soup sets",

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ListingUpdate } from "../../listing-update";
 import { OrderExample } from "../order-example";
 import { ProductBuyingNotes } from "../../product-buying-notes";
 import Image from "next/image";
@@ -115,6 +116,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         {buyingSummary ? <p className="product-intro">{buyingSummary}</p> :
           <p className="product-intro">{product.type.trim().replace(/\.$/, "")}. {isOem ? "Discuss customization, order quantity, sampling, packaging and production lead time with our team." : "Availability changes quickly; confirm current quantity, condition, packing and loading plan before ordering."}</p>}
         {buyingSummary && <OrderExample product={product} />}
+        {buyingSummary && <small className="product-revision"><ListingUpdate url={url} name={product.name} product /></small>}
         {product.description ? <p className="product-description">{product.description}</p> : null}
         <dl className="spec-list">
           {!product.specificationsOnly ? <>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader, SiteFooter } from "../../site-shell";
-import { reportScope, testReports } from "../../../lib/test-reports";
+import { reportScope, reportStructuredData, testReports } from "../../../lib/test-reports";
 import styles from "./reports.module.css";
 
 export const metadata: Metadata = {
@@ -11,7 +11,10 @@ export const metadata: Metadata = {
 };
 
 export default function TestReportsPage() {
+  // Only the page displaying the laboratory documents carries their issue dates.
+  const documents = { "@context": "https://schema.org", "@graph": reportStructuredData };
   return <main><SiteHeader />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(documents).replaceAll("<", "\\u003c") }} />
     <article className={styles.page}>
       <nav aria-label="Breadcrumb"><Link href="/">Home</Link><span> / </span><span>Test Reports</span></nav>
       <p className="eyebrow">DOCUMENTED PRODUCT TESTING</p>

@@ -1,6 +1,5 @@
 import { company, companyHistory, companyFacility, companySameAs } from "../lib/company";
 import { InquiryTracking } from "./inquiry-tracking";
-import { reportStructuredData } from "../lib/test-reports";
 import type { Metadata } from "next";
 import { Cormorant_Garamond, DM_Sans } from "next/font/google";
 import "./globals.css";
@@ -37,6 +36,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     "@type": "Organization",
     "@id": "https://www.jozing.com/#organization",
     name: company.legalName,
+    legalName: company.legalName,
+    subjectOf: { "@id": "https://www.jozing.com/supplier-profile/#page", "@type": "ProfilePage", url: "https://www.jozing.com/supplier-profile/" },
     alternateName: ["JOZING", "JOZING Ceramics", "Jozing Wholesale"],
     brand: { "@type": "Brand", name: "JOZING Ceramics", alternateName: "JOZING" },
     url: company.website,
@@ -74,7 +75,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     address: { "@type": "PostalAddress", streetAddress: company.streetAddress, addressLocality: company.addressLocality, addressRegion: company.addressRegion, addressCountry: company.addressCountry },
     contactPoint: { "@type": "ContactPoint", telephone: company.telephone, email: company.email, contactType: "sales", areaServed: "Worldwide", availableLanguage: ["English", "Chinese", "Spanish", "French", "Arabic", "Portuguese", "Vietnamese", "Indonesian", "Thai", "German", "Russian"] },
   };
-  const organizationWithReports = { ...organization, legalName: company.legalName, subjectOf: reportStructuredData };
   const website = {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -86,5 +86,5 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     publisher: { "@id": "https://www.jozing.com/#organization" },
     inLanguage: "en",
   };
-  return <html lang="en"><head><link rel="alternate" type="text/plain" href="/llms.txt" title="JOZING Ceramics LLMs Summary" /><link rel="alternate" type="text/plain" href="/llms-full.txt" title="JOZING Ceramics Full Procurement Reference" /><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(organizationWithReports)}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(website)}}/></head><body className={`${sans.variable} ${serif.variable}`}>{children}<InquiryTracking />{analyticsId && /^G-[A-Z0-9]+$/.test(analyticsId) ? <SiteAnalytics measurementId={analyticsId} /> : null}</body></html>;
+  return <html lang="en"><head><link rel="alternate" type="text/plain" href="/llms.txt" title="JOZING Ceramics LLMs Summary" /><link rel="alternate" type="text/plain" href="/llms-full.txt" title="JOZING Ceramics Full Procurement Reference" /><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(organization)}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(website)}}/></head><body className={`${sans.variable} ${serif.variable}`}>{children}<InquiryTracking />{analyticsId && /^G-[A-Z0-9]+$/.test(analyticsId) ? <SiteAnalytics measurementId={analyticsId} /> : null}</body></html>;
 }
