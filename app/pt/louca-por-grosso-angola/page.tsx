@@ -20,8 +20,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: pagePath,
     languages: {
-      pt: pagePath,
+      pt: "/pt/louca-ceramica-atacado-brasil/",
       "pt-AO": pagePath,
+      "pt-BR": "/pt/louca-ceramica-atacado-brasil/",
     },
   },
   openGraph: {
@@ -286,6 +287,12 @@ export default function AngolaPortugueseWholesalePage() {
             <Link href={pagePath} aria-current="page">
               Português (Angola)
             </Link>
+            <Link href="/pt/louca-ceramica-atacado-brasil/" lang="pt-BR">
+              Brasil (Atacado PT-BR)
+            </Link>
+            <Link href="/pt/louca-ceramica-atacado-brasil/" lang="pt-BR">
+              Brasil (Louça atacado PT-BR)
+            </Link>
             <Link href="/africa/wholesale-crockery/" lang="en">
               English (Africa Crockery)
             </Link>
@@ -474,6 +481,9 @@ export default function AngolaPortugueseWholesalePage() {
             </p>
           </div>
           <nav className={styles.footerLinks} aria-label="Links do rodapé">
+            <Link href="/pt/louca-ceramica-atacado-brasil/" lang="pt-BR">
+              Brasil (Louça atacado PT-BR)
+            </Link>
             <Link href="/africa/wholesale-crockery/" lang="en">
               Africa Wholesale Crockery (EN)
             </Link>
