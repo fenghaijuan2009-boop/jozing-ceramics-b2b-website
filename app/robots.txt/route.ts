@@ -10,7 +10,7 @@ const aiBots = [
 
 export function GET() {
   const groups = ["*", ...aiBots].map(bot =>
-    `User-agent: ${bot}\nAllow: /\nDisallow: /wp-admin/\nDisallow: /cgi-bin/`
+    `User-agent: ${bot}\nAllow: /\nDisallow: /contact/?\nDisallow: /wp-admin/\nDisallow: /cgi-bin/`
   );
   const text = [
     "# JOZING public website crawling rules",

@@ -18,6 +18,6 @@ export function BuyingComparison({ products, category, sourcePath, title, descri
         </tr>)}</tbody>
       </table>
     </div>
-    <div className="buying-links"><a className="btn primary" href={`/contact/?product=${encodeURIComponent(category)}&purchaseType=Ready%20stock&source=${encodeURIComponent(sourcePath)}`}>Request assortment & packing</a><Link href="/guides/ceramic-container-loading-guide/">Plan carton and container quantities →</Link></div>
+    <div className="buying-links"><a className="btn primary" href={`/contact/?product=${encodeURIComponent(category)}&purchaseType=Ready%20stock&source=${encodeURIComponent(sourcePath)}`} rel="nofollow">Request assortment & packing</a><Link href="/guides/ceramic-container-loading-guide/">Plan carton and container quantities →</Link></div>
   </section>;
 }

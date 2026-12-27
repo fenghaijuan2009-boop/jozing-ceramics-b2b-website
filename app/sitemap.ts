@@ -39,9 +39,14 @@ export default function sitemap():MetadataRoute.Sitemap{
     "/ar/import-ceramic-china-wholesale/",
     "/ar/restaurant-tableware/",
     "/blog/",
+    "/blog/ceramic-mug-wholesale-guide/",
     "/blog/how-many-plates-does-a-restaurant-need/",
+    "/blog/how-to-import-ceramic-tableware-from-china/",
     "/blog/is-ceramic-dinnerware-from-china-safe/",
     "/blog/restaurant-dinnerware-breakage/",
+    "/blog/restaurant-tableware-procurement/",
+    "/blog/vitrified-porcelain-vs-stoneware-hospitality-tableware/",
+    "/blog/wholesale-dinnerware-pricing/",
     "/de/geschirr-restposten-grosshandel/",
     "/es/importar-vajilla-de-china-a-bolivia/",
     "/es/vajilla-por-tonelada/",
@@ -51,7 +56,9 @@ export default function sitemap():MetadataRoute.Sitemap{
     "/fr/vaisselle-professionnelle/",
     "/guides/",
     "/guides/buy-ceramic-tableware-by-ton-from-china/",
+    "/guides/ceramic-container-loading-guide/",
     "/guides/ceramic-price-per-ton-to-price-per-piece/",
+    "/guides/ceramic-tableware-quality-inspection-checklist/",
     "/id/grosir-piring-keramik-hotel/",
     "/knowledge-base/",
     "/mena/wholesale-crockery-dubai/",
@@ -79,7 +86,7 @@ export default function sitemap():MetadataRoute.Sitemap{
   return entries.map(entry => {
     const path = new URL(entry.url).pathname;
     if (!revised.has(path) && !path.startsWith("/products/")) return entry;
-    const updated = new Date("2026-12-26");
+    const updated = new Date("2026-12-27");
     return entry.lastModified && new Date(entry.lastModified) > updated ? entry : { ...entry, lastModified: updated };
   });
 }

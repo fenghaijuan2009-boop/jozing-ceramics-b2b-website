@@ -9,7 +9,7 @@ export function ProductCard({ item, category, children, imageSizes = "(max-width
   const image = (cardImages as Record<string, { "360": string; "720": string }>)[item.image];
   return (<article className="home-stock-tile home-stock-priced">
               <div className="home-stock-priced-image">
-              <Link className="home-stock-link" href={"/products/" + productSlug(item.name)} prefetch={false} aria-label={item.name}>
+              <Link className="home-stock-link" href={"/products/" + productSlug(item.name) + "/"} prefetch={false} aria-label={item.name}>
                 <img src={image?.["720"] ?? item.image} srcSet={image ? `${image["360"]} 360w, ${image["720"]} 720w` : undefined} sizes={image ? imageSizes : undefined} alt={item.name} loading="lazy" decoding="async" width="600" height="600" />
               </Link>
                 <a className="home-stock-whatsapp" href={`https://wa.me/8617825907898?text=${encodeURIComponent(`Hello JOZING, I am interested in ${item.name} (${item.code}). Please confirm pricing and availability. https://www.jozing.com/products/${productSlug(item.name)}/`)}`} target="_blank" rel="noopener noreferrer" data-inquiry-item={item.code} data-inquiry-category={category} aria-label={`Contact JOZING on WhatsApp about ${item.name}`}>
@@ -17,7 +17,7 @@ export function ProductCard({ item, category, children, imageSizes = "(max-width
                 </a>
               </div>
               <div className="home-stock-priced-copy">
-                <h2><Link href={"/products/" + productSlug(item.name)} prefetch={false}>{item.name}</Link></h2>
+                <h2><Link href={"/products/" + productSlug(item.name) + "/"} prefetch={false}>{item.name}</Link></h2>
                 <div className="home-stock-prices" data-price-layout={item.priceLayout} aria-label={`${item.name} prices`}>
                   <span>{item.priceLabel ?? item.pack}</span>
                   {item.tiers?.map((tier) => <div key={tier.quantity}><strong>{tier.price}</strong>{" "}<small>{tier.quantity}</small></div>)}

@@ -98,7 +98,7 @@ export default function CustomCeramicMugsPage() {
             </table>
           </div>
           <div className="buying-links">
-            <Link className="btn primary" href="/contact/?product=Custom%20ceramic%20mugs&purchaseType=OEM%20%2F%20ODM&source=%2Foem-odm%2Fcustom-ceramic-mugs%2F">Request a custom mug quotation</Link>
+            <Link className="btn primary" href="/contact/?product=Custom%20ceramic%20mugs&purchaseType=OEM%20%2F%20ODM&source=%2Foem-odm%2Fcustom-ceramic-mugs%2F" rel="nofollow">Request a custom mug quotation</Link>
             <Link href="/stock/ceramic-mug-cup/">Need ready stock? Browse wholesale ceramic mugs →</Link>
             <Link href="/factory/test-reports/">Review SGS &amp; ZTS lab reports →</Link>
           </div>
@@ -124,7 +124,7 @@ export default function CustomCeramicMugsPage() {
           <p className="eyebrow">CUSTOM CERAMIC MUGS</p>
           <h2>Send your mug reference, logo artwork and target quantity.</h2>
           <div>
-            <Link className="btn primary" href="/contact/?product=Custom%20ceramic%20mugs&purchaseType=OEM%20%2F%20ODM&source=%2Foem-odm%2Fcustom-ceramic-mugs%2F">Discuss custom mugs</Link>
+            <Link className="btn primary" href="/contact/?product=Custom%20ceramic%20mugs&purchaseType=OEM%20%2F%20ODM&source=%2Foem-odm%2Fcustom-ceramic-mugs%2F" rel="nofollow">Discuss custom mugs</Link>
             <Link className="btn text" href="/stock/ceramic-mug-cup/">Browse ready-stock mugs instead →</Link>
           </div>
         </div>

@@ -33,10 +33,18 @@ const sourcingCopy: Record<string, { title: string; text: string }> = {
     title: "Compare white hotel porcelain, deep plates and lab reports",
     text: "Shortlist commercial porcelain plates, bowls and mugs, then check our downloadable SGS and ZTS food-contact reports against your selected SKU and destination market.",
   },
+  "ceramic-mug-wholesale-guide": {
+    title: "Compare live wholesale ceramic mug prices, MOQs and cartons",
+    text: "Check ready-stock 300–350 ml textured mugs ($0.23/pc at 200+ pcs), 12 oz white mugs ($0.21–$0.24/pc) and 60-piece closeout cartons, or send artwork for custom OEM logo mugs.",
+  },
+  "how-to-import-ceramic-tableware-from-china": {
+    title: "Request today's ready-stock list and export packing specs",
+    text: "Compare ceramic plates, bowls, cups and mixed ton stocklots from our Chaozhou warehouse. Share your shortlisted codes, quantities and discharge port for a written FOB or CIF quote.",
+  },
 };
 
 export const sourcingCalloutSlugs = Object.keys(sourcingCopy);
-export const sourcingCalloutUpdated = "2026-12-04";
+export const sourcingCalloutUpdated = "2026-12-27";
 
 export function SourcingCallout({ slug, placement }: { slug: string; placement: "early" | "end" }) {
   const copy = sourcingCopy[slug];
@@ -50,11 +58,13 @@ export function SourcingCallout({ slug, placement }: { slug: string; placement: 
     <nav aria-label={`Sourcing resources ${placement === "early" ? "within article" : "after article"}`}>
       <Link href="/stock/ceramic-plates/">Wholesale Ceramic Plates →</Link>
       <Link href="/stock/ceramic-mug-cup/">Bulk Ceramic Mugs →</Link>
+      <Link href="/stock/ceramic-bowl/">Wholesale Ceramic Bowls →</Link>
+      <Link href="/stock/ceramic-cup-saucers/">Tea Cups &amp; Saucers →</Link>
       <Link href="/factory/test-reports/">View reports &amp; sample scope →</Link>
     </nav>
     <div className="sourcing-actions">
       <a className="btn primary" href={`https://wa.me/8617825907898?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer" data-inquiry-category="blog-sourcing">Ask on WhatsApp</a>
-      <Link className="btn text" href={`/contact/?product=${encodeURIComponent(copy.title)}&source=${encodeURIComponent(source)}`}>Send a buying brief →</Link>
+      <Link className="btn text" href={`/contact/?product=${encodeURIComponent(copy.title)}&source=${encodeURIComponent(source)}`} rel="nofollow">Send a buying brief →</Link>
     </div>
   </aside>;
 }

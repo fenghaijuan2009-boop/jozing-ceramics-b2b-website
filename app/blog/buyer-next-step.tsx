@@ -19,5 +19,5 @@ export const buyerNextStepSlugs = Object.keys(buyingSteps);
 export function BuyerNextStep({ slug }: { slug: string }) {
   const step = buyingSteps[slug];
   if (!step) return null;
-  return <section className="buyer-next-step"><p className="eyebrow">BUYER APPLICATION · UPDATED SEPTEMBER 24, 2026</p><h2>{step.title}</h2><p>{step.text}</p><ul>{step.links.map(([href, label]) => <li key={href}><a href={href}>{label} →</a></li>)}</ul><a className="btn primary" href={`/contact/?product=${encodeURIComponent(step.title)}`}>Discuss your buying requirements</a></section>;
+  return <section className="buyer-next-step"><p className="eyebrow">BUYER APPLICATION · UPDATED SEPTEMBER 24, 2026</p><h2>{step.title}</h2><p>{step.text}</p><ul>{step.links.map(([href, label]) => <li key={href}><a href={href}>{label} →</a></li>)}</ul><a className="btn primary" href={`/contact/?product=${encodeURIComponent(step.title)}`} rel="nofollow">Discuss your buying requirements</a></section>;
 }

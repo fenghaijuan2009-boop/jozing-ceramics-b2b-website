@@ -22,13 +22,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = blogPosts.find((p) => p.slug === slug);
   if (!post) return {};
   const searchCopy: Record<string, { title: string; description: string }> = {
-    "how-many-plates-does-a-restaurant-need": { title: "Restaurant Plate Calculator & Size Chart | JOZING", description: "Estimate how many plates your restaurant needs by seating, wash cycle and spares. Compare dessert and dinner plate sizes in inches and centimetres." },
-    "restaurant-dinnerware-breakage": { title: "Restaurant Plate Breakage Cost Calculator | JOZING", description: "Calculate annual replacement costs for chipped plates. Trace damage from receiving to dish racks and compare replacement options for restaurant dinnerware." },
-    "is-ceramic-dinnerware-from-china-safe": { title: "Is Dinnerware from China Safe? Buyer Testing Checklist | JOZING", description: "Buying ceramic dinnerware from China? Review glaze and decoration risks, lab reports and the questions to ask your supplier before placing a wholesale order." },
+    "how-many-plates-does-a-restaurant-need": { title: "How Many Plates Does a Restaurant Need? Formula & Size Chart", description: "Use our free restaurant plate calculator and size chart (6–13 in) to estimate dinner, salad and dessert plate counts by seatings, wash cycle and 10% spares." },
+    "restaurant-dinnerware-breakage": { title: "Restaurant Plate Breakage: Cost Calculator & Fix | JOZING", description: "Estimate annual restaurant plate breakage costs with our free calculator, track chips per 1,000 covers across dish racks and storage, and plan spare orders." },
+    "is-ceramic-dinnerware-from-china-safe": { title: "Is Ceramic Dinnerware from China Safe? Lead & FDA Checklist", description: "Worried about lead in Chinese ceramic dinnerware? Learn how glazes, FDA/LFGB/Prop 65 migration lab tests and sample-specific SGS reports verify food safety." },
+    "ceramic-mug-wholesale-guide": { title: "Ceramic Mug Wholesale: Prices, MOQ & Factory Guide | JOZING", description: "Compare wholesale ceramic mug pricing by piece ($0.21–$0.24 for 12 oz stock), carton and ton, plus custom logo MOQs, packing checks and Chaozhou factory tips." },
+    "how-to-import-ceramic-tableware-from-china": { title: "How to Import Ceramic Tableware from China (2026 B2B Guide)", description: "Step-by-step guide to importing ceramic tableware from China: compare ready-stock vs OEM, carton vs ton pricing, MOQ, container packing, QC and FOB/CIF terms." },
     "ceramic-vs-porcelain-vs-bone-china": { title: "Stoneware vs Porcelain vs Bone China: B2B Material Guide | JOZING", description: "Compare stoneware vs porcelain, bone china and porcelain vs ceramic mugs by firing temperature, durability, weight and wholesale cost for hospitality and retail buyers." },
     "what-is-crockery-b2b-wholesale-guide": { title: "What Is Crockery? Wholesale & Restaurant Crockery Guide | JOZING", description: "Understand crockery vs dinnerware vs tableware, commercial materials, and how UK, US and international buyers source wholesale and catering crockery from China." },
     "what-is-reactive-glaze-dinnerware-wholesale": { title: "What Is Reactive Glaze Dinnerware? Wholesale & OEM Guide | JOZING", description: "Learn how kiln-change reactive glaze dinnerware and mugs are made, how to set shade tolerances and verify food safety when sourcing wholesale or OEM ceramics." },
-    "vitrified-porcelain-vs-stoneware-hospitality-tableware": { title: "What Is Vitrified Porcelain? Hospitality Tableware Guide | JOZING", description: "Compare vitrified white porcelain tableware vs stoneware for hotels and restaurants, deep plate sizing, commercial durability and SGS/ZTS food-contact testing." },
+    "vitrified-porcelain-vs-stoneware-hospitality-tableware": { title: "What Is Vitrified Porcelain? vs Stoneware for Restaurants", description: "Compare vitrified white porcelain (<0.5% water absorption) vs stoneware for hotels and restaurants: rim chip resistance, deep plate sizes and SGS lab checks." },
   };
   const search = searchCopy[slug];
   return {
@@ -56,7 +58,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const paragraphOffsets = post.sections.map((_, index) => post.sections.slice(0, index).reduce((sum, section) => sum + section.paragraphs.length, 0));
 
   const calculator = slug === "how-many-plates-does-a-restaurant-need" ? "plates" : slug === "restaurant-dinnerware-breakage" ? "breakage" : null;
-  const updated = calculator || slug === "is-ceramic-dinnerware-from-china-safe" ? "2026-12-26" : hasSourcingCallout ? sourcingCalloutUpdated : null;
+  const updated = calculator || ["is-ceramic-dinnerware-from-china-safe", "ceramic-mug-wholesale-guide", "how-to-import-ceramic-tableware-from-china", "vitrified-porcelain-vs-stoneware-hospitality-tableware"].includes(slug) ? "2026-12-27" : hasSourcingCallout ? sourcingCalloutUpdated : null;
 
   const articleSchema = {
     "@context": "https://schema.org",

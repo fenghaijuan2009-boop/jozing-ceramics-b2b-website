@@ -48,7 +48,7 @@ export default function ProductCatalogPage() {
         <p className={styles.notice}>Prices, stock availability, packing and delivery dates are subject to confirmation with your quotation.</p>
         <div className={styles.links}>
           <Link href="/stock/catalog/">Compare Ready Stock online →</Link>
-          <Link href="/contact/?product=JOZING%20Product%20Catalog">Request a quotation →</Link>
+          <Link href="/contact/?product=JOZING%20Product%20Catalog" rel="nofollow">Request a quotation →</Link>
         </div>
       </div>
       <a className={styles.cover} href={pdf} target="_blank" rel="noopener noreferrer" data-catalog-download aria-label="Open the JOZING product catalog PDF">

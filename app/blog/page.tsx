@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero, SiteFooter, SiteHeader } from "../site-shell";
 import { blogPosts } from "../../lib/blog-posts";
 
@@ -56,8 +57,8 @@ export default function BlogPage() {
           <p className="eyebrow">READY TO SOURCE?</p>
           <h2>Get the current stock list or discuss a custom project.</h2>
           <div>
-            <a className="btn primary" href="/stock">Browse stock catalog</a>
-            <a className="btn text" href="/contact">Contact our team →</a>
+            <Link className="btn primary" href="/stock/">Browse stock catalog</Link>
+            <Link className="btn text" href="/contact/">Contact our team →</Link>
           </div>
         </div>
       </section>

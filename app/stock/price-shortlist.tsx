@@ -5,7 +5,7 @@ import { productSlug } from "../product-utils";
 import cardImages from "../card-images.json";
 import styles from "./price-shortlist.module.css";
 
-const categories = new Set(["ceramic-mug-cup", "ceramic-plates", "ceramic-bowl", "ceramic-cup-saucers", "hot-sale-by-ton-carton"]);
+const categories = new Set(["ceramic-mug-cup", "ceramic-plates", "ceramic-bowl", "ceramic-cup-saucers", "hot-sale-by-ton-carton", "stock-best-sale"]);
 export const hasShortlist = (category: string) => categories.has(category);
 
 const labels: Record<string, string> = {
@@ -54,7 +54,7 @@ export function PriceShortlist({ title, intro, category, products, count }: Prop
             <span>{unitLabel.startsWith("From") && "From "}<b>{tier.price}</b> / {unit}</span>
             <span>{tier.quantity}</span>
           </p>}
-          <a className={styles.quote} href={"/contact/?" + query.toString()} aria-label={"Request a quote for " + label}>
+          <a className={styles.quote} href={"/contact/?" + query.toString()} rel="nofollow" aria-label={"Request a quote for " + label}>
             Request a quote <span aria-hidden="true">↗</span>
           </a>
         </article>;

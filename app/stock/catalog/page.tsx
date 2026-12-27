@@ -39,7 +39,7 @@ export default function CatalogPage() {
     <p className="catalog-notice">{catalogNotice}</p>
     <CatalogBrowser rows={catalogRows} />
     <PackingCalculator />
-    <section className="catalog-next"><div><p className="eyebrow">FROM SHORTLIST TO QUOTATION</p><h2>Send us your product codes.</h2><p>Include quantities, destination port and preferred assortment. We will confirm availability, the applicable price tier and the packing list for your order.</p><Link className="btn primary" href="/contact/?product=Ready%20Stock%20Procurement%20Catalog">Request availability & quotation →</Link></div><div><h3>Useful buying guides</h3><Link href="/guides/buy-ceramic-tableware-by-ton-from-china/">Compare ton-based offers →</Link><Link href="/guides/ceramic-container-loading-guide/">Plan cartons and mixed loading →</Link><Link href="/guides/ceramic-stock-lots-vs-regular-production/">Choose stock or OEM/ODM →</Link></div></section>
+    <section className="catalog-next"><div><p className="eyebrow">FROM SHORTLIST TO QUOTATION</p><h2>Send us your product codes.</h2><p>Include quantities, destination port and preferred assortment. We will confirm availability, the applicable price tier and the packing list for your order.</p><Link className="btn primary" href="/contact/?product=Ready%20Stock%20Procurement%20Catalog" rel="nofollow">Request availability & quotation →</Link></div><div><h3>Useful buying guides</h3><Link href="/guides/buy-ceramic-tableware-by-ton-from-china/">Compare ton-based offers →</Link><Link href="/guides/ceramic-container-loading-guide/">Plan cartons and mixed loading →</Link><Link href="/guides/ceramic-stock-lots-vs-regular-production/">Choose stock or OEM/ODM →</Link></div></section>
   </div><SiteFooter /></main>;
 }
 

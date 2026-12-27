@@ -1528,9 +1528,9 @@ const featuredProducts = featuredCodes.flatMap(code => {
   return product ? [product] : [];
 });
 const realPhotos = [
-  { src: "/factory/jozing-warehouse", title: "Cartons in the JOZING warehouse", width: 4032, height: 3024 },
-  { src: "/factory/jozing-facility-exterior", title: "Facility exterior in Chaozhou", width: 1280, height: 1280 },
-  { src: "/factory/jozing-container-dispatch", title: "Container on a transport truck", width: 1701, height: 1703 },
+  { src480: "/factory/jozing-warehouse-480.webp", src768: "/factory/jozing-warehouse-768.webp", title: "Cartons in the JOZING warehouse", width: 4032, height: 3024 },
+  { src480: "/factory/jozing-facility-exterior-480.webp", src768: "/factory/jozing-facility-exterior-768.webp", title: "Facility exterior in Chaozhou", width: 1280, height: 1280 },
+  { src480: "/factory/jozing-container-dispatch-480.webp", src768: "/factory/jozing-container-dispatch-768.webp", title: "Container on a transport truck", width: 1701, height: 1703 },
 ];
 
 const homeFaqs = [
@@ -1587,7 +1587,7 @@ export default function Home() {
     </div></section>
     <section className="real-facility shell" id="factory" aria-labelledby="real-facility-title"><div className="compact-section-head"><div><p className="eyebrow">ON SITE IN CHAOZHOU</p><h2 id="real-facility-title">A closer look at JOZING.</h2></div><Link href="/supplier-profile/">Check our company details →</Link></div>
       <p className="section-intro">Original photographs supplied by JOZING show the warehouse, facility exterior and container transport. Request current lot photos and packing details for the products you select.</p>
-      <div className="real-photo-grid">{realPhotos.map(photo => <figure key={photo.src}><img src={`${photo.src}-768.webp`} srcSet={`${photo.src}-480.webp 480w, ${photo.src}-768.webp 768w`} sizes="(max-width: 620px) calc(100vw - 28px), (max-width: 1230px) 30vw, 380px" alt={photo.title} width={photo.width} height={photo.height} loading="lazy" decoding="async" /><figcaption>{photo.title}</figcaption></figure>)}</div>
+      <div className="real-photo-grid">{realPhotos.map(photo => <figure key={photo.src768}><img src={photo.src768} srcSet={`${photo.src480} 480w, ${photo.src768} 768w`} sizes="(max-width: 620px) calc(100vw - 28px), (max-width: 1230px) 30vw, 380px" alt={photo.title} width={photo.width} height={photo.height} loading="lazy" decoding="async" /><figcaption>{photo.title}</figcaption></figure>)}</div>
     </section>
     <section className="sourcing-checks shell" aria-labelledby="buyer-checks-title"><div><p className="eyebrow">BEFORE YOU CONFIRM AN ORDER</p><h2 id="buyer-checks-title">Details that help you buy with confidence.</h2><p>Confirm the actual assortment, condition criteria, packing list and delivery schedule. For a repeatable collection, discuss an approved OEM / ODM specification.</p><Link href="/oem-odm/">Explore custom collections →</Link></div>
       <div><h3>Review the test scope</h3><p>The SGS and ZTS reports cover identified samples and test conditions. Check their applicability to your selected product and destination.</p><ul>{testReports.map(report => <li key={report.id}><a href={report.file}>{report.id} (original PDF)</a></li>)}</ul><Link href="/factory/test-reports/">Read test methods, results &amp; scope →</Link><h3>Plan your shipment</h3><p>Request an FOB or CIF quote with your port, quantity and packing requirements.</p><Link href="/order-information/">Payment, shipping and breakage claims →</Link><Link href="/guides/ceramic-container-loading-guide/">Cartons, quantities and container loading →</Link></div>

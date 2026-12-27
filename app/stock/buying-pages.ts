@@ -1,8 +1,8 @@
 export type BuyingPage = { title: string; description: string; intro: string; questions: { question: string; answer: string }[]; guide: string; guideLabel: string; selections?: { title: string; description: string; codes: string[] } };
 export const buyingPages: Record<string, BuyingPage> = {
   "ceramic-plates": {
-    title: "Wholesale Ceramic Plates by Piece & Set | JOZING",
-    description: "Compare bulk white plates and dinner plates wholesale by size, quantity and selling unit. Check round, square and two-piece sets for restaurants or resale.",
+    title: "Ceramic Plates Wholesale | Bulk White & Ton Lots | JOZING",
+    description: "Compare wholesale ceramic plates and bulk white dinner plates: 9.3-in round plates from $0.38/pc (200+ pcs), 2-pc sets at $0.90 and white lots by the ton.",
     intro: "Compare ceramic plates wholesale, bulk white plates and two-piece sets by diameter and selling unit before choosing quantities for restaurants, catering or discount resale.",
     selections: { title: "Choose a plate shape and selling unit", description: "Compare a round white dinner plate, a two-piece plate set and white square plates. Listed prices and minimums apply to the selected product, not every plate in this category.", codes: ["JZ-A11000036994605", "2026082901", "JZ-A1601791464547"] },
     questions: [
@@ -16,8 +16,8 @@ export const buyingPages: Record<string, BuyingPage> = {
     ], guide: "ceramic-container-loading-guide", guideLabel: "Plan export packing for ceramic plates"
   },
   "ceramic-bowl": {
-    title: "Wholesale Ceramic Bowls by Size & MOQ | JOZING",
-    description: "Compare wholesale ceramic bowl prices and minimum orders by piece or set. Check shallow serving bowls, handled cereal bowls and soup bowls with saucers.",
+    title: "Wholesale Ceramic Bowls: Prices, Sizes & MOQ | JOZING",
+    description: "Compare wholesale ceramic bowls from $0.33–$0.82/pc (200–520 pc MOQ): 7.5-in white serving bowls, handled soup bowls and saucer sets with bulk packing specs.",
     intro: "Choose a shallow bowl for serving, a handled bowl for cereal or a soup bowl with a matching saucer. Check whether each price covers one piece or a set.",
     selections: { title: "Compare bowl sizes and set contents", description: "To compare packing, request the nesting height and pieces per carton for each design.", codes: ["JZ-A1601732826384", "JZ-A1601706217060", "JZ-A1601682686265"] },
     questions: [
@@ -28,8 +28,8 @@ export const buyingPages: Record<string, BuyingPage> = {
     ], guide: "ceramic-container-loading-guide", guideLabel: "Compare export packing and loading"
   },
   "ceramic-cup-saucers": {
-    title: "Wholesale Tea Cups and Saucers | Bulk Sets & Ton Lots | JOZING",
-    description: "Compare 220 ml and 250 ml ceramic tea cups and saucers from 200 sets with 90 ml porcelain espresso cups sold by the ton. Check minimums and packing for each lot.",
+    title: "Wholesale Tea Cups & Saucers | Bulk Sets & Tons | JOZING",
+    description: "Compare wholesale tea cups and saucers: 220–250 ml sets at $0.45/set (200+ sets; $0.35 at 5,000+) and 90–200 ml porcelain espresso cups sold by the ton.",
     intro: "For matching tea or coffee service, compare the 220 ml and 250 ml options from 200 sets. For mixed espresso stock sold by the ton, ask how many complete pairs the lot contains.",
     selections: {
       title: "Compare cup capacities, set prices and ton lots",
@@ -46,8 +46,8 @@ export const buyingPages: Record<string, BuyingPage> = {
   },
   "ceramic-mug-cup": {
     selections: { title: "Compare wholesale mugs: prices, MOQ and carton specifications", description: "Compare white coffee mugs, colorful textured mugs and novelty assortments. Prices and minimum orders apply to each individual listing; confirm the actual designs and packing before ordering.", codes: ["STOCK · 10", "STOCK · 09", "JZ-A1601655571782"] },
-    title: "Wholesale Ceramic Mug Prices, MOQ & Packing | JOZING",
-    description: "Compare bulk ceramic mugs and wholesale coffee mugs from China. Check quantity tiers for 300–350 ml textured mugs, 12 oz mugs and carton loading details.",
+    title: "Ceramic Mugs Wholesale Prices ($0.21–$0.42/pc) | JOZING",
+    description: "Compare wholesale ceramic mug prices from $0.23/pc (200+ pcs) to $0.21/pc (10,000+ pcs) and 60-pc cartons from $12.70 at 1,000+ ctns. Check MOQ and packing.",
     intro: "Compare wholesale mugs and bulk coffee mugs by tier: textured mugs start at 200 pieces, white 12 oz mugs and novelty designs start at 1,000, and 60-piece closeout cartons are available for volume buyers.",
     questions: [
       { question: "What is the MOQ for bulk mugs?", answer: "The listed textured mugs start at 200 pieces. The white mug collection and novelty mug assortment start at 1,000 pieces each. This is not a category-wide minimum. Confirm the MOQ per design, available mix and packing before placing a wholesale ceramic mug order." },
@@ -84,5 +84,23 @@ export const buyingPages: Record<string, BuyingPage> = {
       { question: "What should buyers inspect?", answer: "Agree acceptable limits for chips, cracks, glaze defects, plate wobble, decoration and size variation. Confirm packing protection and arrange inspection against the actual lot, rather than relying only on sample photos." },
       { question: "How do I request matching tableware?", answer: "Send the product reference, required pieces per set, order quantity and destination. Include any matching, logo or packaging requirements so we can check whether stock or custom production fits your request." }
     ], guide: "ceramic-stock-lots-vs-regular-production", guideLabel: "Compare ready stock with OEM/ODM"
+  },
+  "stock-best-sale": {
+    title: "Best-Selling Wholesale Ceramic Stock Lots & MOQ | JOZING",
+    description: "Start with JOZING's fastest-moving ready-stock ceramics: 9.3-in white plates ($0.38/pc, 200+ MOQ), 300–350 ml mugs ($0.23/pc) and hand-painted ton lots.",
+    intro: "Review JOZING's most-requested ready-stock entry formats across plates, mugs, serving bowls and hand-painted mixed ton lots so you can build a mixed trial shipment faster.",
+    selections: {
+      title: "Compare cross-category ready-stock starters by selling unit",
+      description: "Combine per-piece white plates and textured mugs (MOQ 200 pieces each) with hand-painted mixed ceramic dinnerware sold by the ton (MOQ 1 ton). Confirm current availability and carton weights before consolidating.",
+      codes: ["JZ-A11000036994605", "STOCK · 10", "JZ-A1601682648513"],
+    },
+    questions: [
+      { question: "Can I combine per-piece plates and mugs with a 1-ton mixed lot in one shipment?", answer: "Yes, mixed-SKU loading is often possible when each selected item meets its own minimum order quantity. Send the product codes, target quantities and destination port so we can confirm carton count, total CBM and gross weight." },
+      { question: "Which ready-stock ceramic items have the lowest starting MOQ?", answer: "Selected per-piece listings on this page—including 9.3-inch white dinner plates, 7.5-inch white shallow serving bowls and 300–350 ml textured mugs—start at 200 pieces per listing, while mixed hand-painted stocklots start at 1 metric ton." },
+      { question: "How quickly do ready-stock best sellers change?", answer: "Ready-stock lots move continuously and patterns may not be repeatable once sold out. Always request dated photos, current remaining stock and a written packing list before arranging deposit payment." },
+      { question: "What should first-time importers include in a trial-order inquiry?", answer: "List your shortlisted product codes, quantities per item, target discharge port, preferred delivery term (FOB or CIF) and whether you need destination compliance paperwork or pre-shipment inspection." }
+    ],
+    guide: "ceramic-container-loading-guide",
+    guideLabel: "Plan a mixed-SKU ceramic container load",
   }
 };

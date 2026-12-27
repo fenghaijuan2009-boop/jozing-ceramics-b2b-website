@@ -6,6 +6,25 @@ const nextConfig: NextConfig = {
   // Send the small shared styles with the document so first-time buyers on
   // slow mobile connections do not wait for three render-blocking requests.
   experimental: { inlineCss: true },
+  async redirects() {
+    return [
+      {
+        source: "/factory/jozing-warehouse",
+        destination: "/supplier-profile/",
+        permanent: true,
+      },
+      {
+        source: "/factory/jozing-facility-exterior",
+        destination: "/supplier-profile/",
+        permanent: true,
+      },
+      {
+        source: "/factory/jozing-container-dispatch",
+        destination: "/supplier-profile/",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

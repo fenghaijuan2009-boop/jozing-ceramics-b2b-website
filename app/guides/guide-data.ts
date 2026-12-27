@@ -92,7 +92,13 @@ const baseGuides: Guide[] = [
     { heading: "Mixed loading needs a carton-level plan", paragraphs: ["For a mixed container, calculate cartons, pieces, gross weight and CBM for every SKU. This lets the buyer adjust the mix before warehouse preparation begins."] },
     { heading: "Reduce breakage risk", paragraphs: ["Keep heavier cartons lower, avoid unsupported gaps and use suitable dividers, foam or paper protection. Confirm whether pallets are required because they change both capacity and handling."] }
   ]},
-  { slug: "ceramic-tableware-quality-inspection-checklist", title: "Ceramic Tableware Quality Inspection Checklist", description: "A buyer-focused checklist covering glaze, decoration, dimensions, wobble, chips, packing and compliance documents.", updated: "2026-08-25", readTime: "9 min", sections: [
+  { slug: "ceramic-tableware-quality-inspection-checklist", title: "Ceramic Tableware Quality Inspection Checklist", description: "Free B2B ceramic tableware QC inspection checklist: defects, glaze pinholes, wobble, size tolerances, export carton packing and SGS/FDA compliance checks.", updated: "2026-12-27", readTime: "9 min", relatedLinks: [
+    { href: "/factory/test-reports/", label: "Review sample-specific SGS and ZTS food-contact reports" },
+    { href: "/stock/ceramic-plates/", label: "Compare wholesale ceramic plates and bulk white lots" },
+    { href: "/stock/ceramic-bowl/", label: "Compare wholesale ceramic bowls by size and MOQ" },
+    { href: "/products/wholesale-8-5-inch-scalloped-ceramic-plates-sunburst-texture-in-6-colors/", label: "Inspect 8.5-inch scalloped ceramic plates specifications" },
+    { href: "/products/wholesale-gold-rim-christmas-porcelain-plate-sets-with-pinecone-wreath/", label: "Inspect gold-rim porcelain plate set care and packing notes" },
+  ], sections: [
     { heading: "Visual and functional checks", paragraphs: ["Inspection criteria should distinguish normal handmade or kiln variation from unacceptable defects. Define the standard before inspection rather than after goods are packed."], bullets: ["Cracks, chips and sharp edges", "Glaze pinholes, crawling and contamination", "Decoration position and color tolerance", "Flatness, wobble and handle attachment"] },
     { heading: "Specification checks", paragraphs: ["Measure representative samples for diameter, height, capacity and weight. For sets, verify fit, stacking and assortment ratios."] },
     { heading: "Packing and documentation", paragraphs: ["Check inner protection, carton strength, shipping marks and quantity. Required food-contact or market compliance documents should be agreed for the destination before order confirmation."] }
@@ -168,8 +174,8 @@ const buyingGuideUpdates: Record<string, Pick<Guide, "sections" | "relatedLinks"
         "label": "Browse current ceramic mug listings"
       },
       {
-        "href": "/stock/ceramic-mug-cup/",
-        "label": "Browse wholesale ceramic mug lots"
+        "href": "/stock/ceramic-plates/",
+        "label": "Browse wholesale ceramic plate lots"
       },
       {
         "href": "/stock/hot-sale-by-ton-carton/",

@@ -15,6 +15,6 @@ export function MugLoadingPlan() {
         </tbody>
       </table>
     </div>
-    <div className="buying-links"><Link className="btn primary" href="/contact/?product=Bulk%20ceramic%20mugs%20-%20container%20packing%20plan&source=%2Fstock%2Fceramic-mug-cup%2F">Request a mug loading plan</Link><Link href="/guides/ceramic-container-loading-guide/">Read the container packing guide →</Link></div>
+    <div className="buying-links"><Link className="btn primary" href="/contact/?product=Bulk%20ceramic%20mugs%20-%20container%20packing%20plan&source=%2Fstock%2Fceramic-mug-cup%2F" rel="nofollow">Request a mug loading plan</Link><Link href="/guides/ceramic-container-loading-guide/">Read the container packing guide →</Link></div>
   </section>;
 }

@@ -101,7 +101,7 @@ export default function OemOdmPage() {
             </table>
           </div>
           <div className="buying-links">
-            <Link className="btn primary" href="/contact/?product=Custom%20ceramic%20dinnerware&purchaseType=OEM%20%2F%20ODM&source=%2Foem-odm%2F">Submit an OEM/ODM brief</Link>
+            <Link className="btn primary" href="/contact/?product=Custom%20ceramic%20dinnerware&purchaseType=OEM%20%2F%20ODM&source=%2Foem-odm%2F" rel="nofollow">Submit an OEM/ODM brief</Link>
             <Link href="/guides/oem-ceramic-dinnerware-moq-sampling-lead-time/">Read the OEM MOQ &amp; sampling guide →</Link>
             <Link href="/blog/what-is-reactive-glaze-dinnerware-wholesale/">Explore reactive glaze customization →</Link>
           </div>
@@ -159,7 +159,7 @@ export default function OemOdmPage() {
           <p className="eyebrow">START A CUSTOM PROJECT</p>
           <h2>Send your reference — we&apos;ll check feasibility.</h2>
           <div>
-            <a className="btn primary" href="/contact/?product=Custom%20ceramic%20tableware&purchaseType=OEM%20%2F%20ODM&source=%2Foem-odm%2F">Discuss your project</a>
+            <a className="btn primary" href="/contact/?product=Custom%20ceramic%20tableware&purchaseType=OEM%20%2F%20ODM&source=%2Foem-odm%2F" rel="nofollow">Discuss your project</a>
             <Link className="btn text" href="/stock/">Browse ready stock instead →</Link>
           </div>
         </div>
