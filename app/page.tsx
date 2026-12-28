@@ -22,6 +22,8 @@ import { oemProductCodes } from "./product-classification";
 import { InquiryForm } from "./inquiry-form";
 import { SiteHeader, SiteFooter } from "./site-shell";
 import "./home-optimization.css";
+import { HomeShowcase } from "./home-showcase";
+import { productSlug } from "./product-utils";
 import { ProductCard } from "./product-card";
 
 const homeTitle = "Wholesale Ceramic Tableware Supplier | Ready Stock & OEM | JOZING";
@@ -1517,6 +1519,20 @@ export { oemProductCodes } from "./product-classification";
 export const stockLots = allProducts.filter(product => !oemProductCodes.includes(product.code));
 export const oemProducts = allProducts.filter(product => oemProductCodes.includes(product.code));
 
+const showcaseSlides = [
+  { code: "JZ-A11000035990498", name: "Casserole set", image: "white-casseroles", alt: "three white embossed casseroles with glass lids" },
+  {
+    name: "Square plates", image: "square-plates", alt: "white square porcelain plates with hammered rims",
+    href: "/contact/?product=White%20square%20plates%20with%20hammered%20rims%20%281601782212844%29&source=%2F",
+  },
+  { code: "2026071501", name: "Blue leaf plate", image: "blue-leaf", alt: "white serving plate with a blue leaf pattern and a wavy rim" },
+].map(({ code, href, ...slide }) => {
+  if (href) return { ...slide, href };
+  const item = stockLots.find(product => product.code === code);
+  if (!item) throw new Error("Unknown home showcase product " + code);
+  return { ...slide, href: "/products/" + productSlug(item.name) + "/" };
+});
+
 const featuredCodes = [
   "JZ-A11000036308030", "JZ-A1601655571782", "JZ-A1601732826384",
   "JZ-A1601757506179", "JZ-A1601682648513", "JZ-A1601695480425",
@@ -1564,20 +1580,8 @@ export default function Home() {
   };
   return <main className="optimized-home"><SiteHeader />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-    <section className="sourcing-hero shell" id="top" aria-labelledby="home-title">
-      <div><p className="eyebrow">JOZING · CHAOZHOU, CHINA</p>
-        <h1 id="home-title">Wholesale ceramic tableware.<br /><em>Ready stock &amp; custom orders.</em></h1>
-        <p className="sourcing-lead">JOZING supplies importers and wholesalers with ceramic plates, bowls, mugs and dinnerware sets. Compare stock by piece, carton or ton, or request a custom OEM/ODM collection.</p>
-        <div className="sourcing-actions"><Link className="btn primary" href="/stock/">Browse ready stock</Link><Link className="btn text" href="/oem-odm/">OEM / ODM custom →</Link><Link className="btn text" href="/contact/">Request a quotation →</Link></div>
-        <ul className="sourcing-benefits"><li>6,000 m² Chaozhou facility</li><li>Product-specific USD prices &amp; MOQs</li><li>Mixed-container &amp; OEM / ODM supply</li></ul>
-      </div>
-      <figure>
-        <Link href="/stock/hot-sale-by-ton-carton/">
-          <img src="/products/cards-v2/2cd47379b4876f-720.webp" srcSet="/products/cards-v2/2cd47379b4876f-360.webp 360w, /products/cards-v2/2cd47379b4876f-720.webp 720w" sizes="(max-width: 620px) calc(100vw - 28px), (max-width: 1000px) 46vw, 550px" alt="Assorted colourful ceramic mugs, plates and serving dishes packed in open cartons" width="720" height="720" fetchPriority="high" />
-        </Link>
-        <figcaption>Mixed ceramic stock · <Link href="/stock/hot-sale-by-ton-carton/">Compare ton and carton prices →</Link></figcaption>
-      </figure>
-    </section>
+    <HomeShowcase slides={showcaseSlides} />
+    <div className="shell home-purchasing"><ul className="sourcing-benefits"><li>6,000 m² Chaozhou facility</li><li>Product-specific USD prices &amp; MOQs</li><li>Mixed-container &amp; OEM / ODM supply</li></ul><Link href="/stock/hot-sale-by-ton-carton/">Compare ton and carton prices →</Link></div>
     <section className="shell sourcing-nav" aria-label="Choose your purchasing route"><ProcurementNav /><div className="document-links"><Link href="/factory/test-reports/">SGS &amp; ZTS test reports →</Link><Link href="/supplier-profile/">Supplier facts →</Link><Link href="/oem-odm/custom-ceramic-mugs/">Custom ceramic mugs →</Link><Link href="/factory/culture/">Our culture &amp; values →</Link></div></section>
     <section className="stock-section home-stock-section" id="stock" aria-labelledby="featured-title"><div className="shell">
       <div className="compact-section-head"><div><p className="eyebrow">A STARTING POINT FOR YOUR SHORTLIST</p><h2 id="featured-title">Selected ready-stock ceramics.</h2></div><Link href="/stock/">View all {stockLots.length} stock products →</Link></div>
