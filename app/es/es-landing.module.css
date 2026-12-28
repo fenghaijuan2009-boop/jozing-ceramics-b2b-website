@@ -739,6 +739,21 @@
   font-size: 11px;
 }
 
+.page[lang="ja"] h1,
+.page[lang="ja"] h2,
+.page[lang="ko"] h1,
+.page[lang="ko"] h2 {
+  font-family: var(--font-sans), "Hiragino Sans", "Yu Gothic", "Meiryo", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  line-height: 1.25;
+}
+
+.page[lang="ko"] h1,
+.page[lang="ko"] h2,
+.page[lang="ko"] p {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 920px) {
   .hero,
   .quoteGrid,
@@ -752,12 +767,19 @@
   }
 }
 
+@media (max-width: 720px) {
+  .header {
+    position: static;
+  }
+}
+
 @media (max-width: 620px) {
   .nav {
-    padding: 14px 16px;
+    padding: 12px 16px;
+    gap: 10px 14px;
   }
   .hero {
-    padding: 28px 16px 36px;
+    padding: 24px 16px 32px;
     gap: 24px;
   }
   .section {
@@ -775,6 +797,11 @@
     display: none;
   }
   .waFloat {
-    padding: 10px;
+    right: 14px;
+    bottom: 14px;
+    padding: 8px;
+    min-height: 48px;
+    min-width: 48px;
+    justify-content: center;
   }
 }
