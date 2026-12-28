@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { SiteAnalytics } from "./site-analytics";
+import { QuoteListDrawer } from "./quote-list";
 
 const sans = DM_Sans({ display: "optional", preload: false, variable: "--font-sans", subsets: ["latin"] });
 const serif = Cormorant_Garamond({ display: "optional", preload: false, variable: "--font-serif", subsets: ["latin"], weight: ["500", "600"] });
@@ -57,7 +58,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       "custom ceramic mug manufacturing",
       "ceramic export packing",
     ],
-    knowsLanguage: ["en", "zh", "es", "fr", "pt", "ar", "vi", "id", "th", "de", "ru"],
+    knowsLanguage: ["en", "zh", "es", "fr", "pt", "ar", "vi", "id", "th", "de", "ru", "ja", "ko"],
     areaServed: "Worldwide",
     sameAs: companySameAs,
     hasOfferCatalog: {
@@ -73,7 +74,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       ],
     },
     address: { "@type": "PostalAddress", streetAddress: company.streetAddress, addressLocality: company.addressLocality, addressRegion: company.addressRegion, addressCountry: company.addressCountry },
-    contactPoint: { "@type": "ContactPoint", telephone: company.telephone, email: company.email, contactType: "sales", areaServed: "Worldwide", availableLanguage: ["English", "Chinese", "Spanish", "French", "Arabic", "Portuguese", "Vietnamese", "Indonesian", "Thai", "German", "Russian"] },
+    contactPoint: { "@type": "ContactPoint", telephone: company.telephone, email: company.email, contactType: "sales", areaServed: "Worldwide", availableLanguage: ["English", "Chinese", "Spanish", "French", "Arabic", "Portuguese", "Vietnamese", "Indonesian", "Thai", "German", "Russian", "Japanese", "Korean"] },
   };
   const website = {
     "@context": "https://schema.org",
@@ -86,5 +87,5 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     publisher: { "@id": "https://www.jozing.com/#organization" },
     inLanguage: "en",
   };
-  return <html lang="en"><head><link rel="alternate" type="text/plain" href="/llms.txt" title="JOZING Ceramics LLMs Summary" /><link rel="alternate" type="text/plain" href="/llms-full.txt" title="JOZING Ceramics Full Procurement Reference" /><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(organization)}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(website)}}/></head><body className={`${sans.variable} ${serif.variable}`}>{children}<InquiryTracking />{analyticsId && /^G-[A-Z0-9]+$/.test(analyticsId) ? <SiteAnalytics measurementId={analyticsId} /> : null}</body></html>;
+  return <html lang="en"><head><link rel="alternate" type="text/plain" href="/llms.txt" title="JOZING Ceramics LLMs Summary" /><link rel="alternate" type="text/plain" href="/llms-full.txt" title="JOZING Ceramics Full Procurement Reference" /><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(organization)}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(website)}}/></head><body className={`${sans.variable} ${serif.variable}`}>{children}<QuoteListDrawer /><InquiryTracking />{analyticsId && /^G-[A-Z0-9]+$/.test(analyticsId) ? <SiteAnalytics measurementId={analyticsId} /> : null}</body></html>;
 }

@@ -3,10 +3,13 @@ import type { ReactNode } from "react";
 import type { StockLot } from "./page";
 import { productSlug } from "./product-utils";
 import cardImages from "./card-images.json";
+import { QuoteAddButton } from "./quote-list";
 
-type CardItem = Pick<StockLot, "code" | "name" | "type" | "image" | "priceLabel" | "priceLayout" | "pack" | "tiers">;
+type CardItem = Pick<StockLot, "code" | "name" | "type" | "image" | "priceLabel" | "priceLayout" | "pack" | "tiers"> & { stock?: string };
 export function ProductCard({ item, category, children, imageSizes = "(max-width: 620px) 90vw, (max-width: 980px) 45vw, 300px" }: { item: CardItem; category?: string; children?: ReactNode; imageSizes?: string }) {
   const image = (cardImages as Record<string, { "360": string; "720": string }>)[item.image];
+  const slug = productSlug(item.name);
+  const firstTier = item.tiers?.[0];
   return (<article className="home-stock-tile home-stock-priced">
               <div className="home-stock-priced-image">
               <Link className="home-stock-link" href={"/products/" + productSlug(item.name) + "/"} prefetch={false} aria-label={item.name}>
@@ -23,6 +26,15 @@ export function ProductCard({ item, category, children, imageSizes = "(max-width
                   {item.tiers?.map((tier) => <div key={tier.quantity}><strong>{tier.price}</strong>{" "}<small>{tier.quantity}</small></div>)}
                   {!item.tiers?.length && <p>Request a quote</p>}
                 </div>
+                <QuoteAddButton
+                  item={{
+                    code: item.code,
+                    name: item.name,
+                    slug,
+                    price: firstTier ? `${firstTier.price} (${firstTier.quantity})` : undefined,
+                    moq: item.stock ?? firstTier?.quantity,
+                  }}
+                />
                 {children}
               </div>
             </article>);

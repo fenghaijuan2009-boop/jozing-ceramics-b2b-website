@@ -124,7 +124,61 @@ const baseGuides: Guide[] = [
     { heading: "Compare quality and compliance scope", paragraphs: ["Ceramic appearance varies with body, glaze, decoration and firing. Define acceptable limits for chips, cracks, glaze defects, wobble, dimensions, color and decoration placement. Food-contact, COC and RoHS documents should be checked against the destination market and the product covered; one report should not be assumed to cover every item."] },
     { heading: "Check export execution before comparing price", paragraphs: ["The lowest unit price is not the lowest landed risk. Compare Incoterm, loading port, packing method, inspection support, container utilization, payment terms and how breakage or shortages are handled."], bullets: ["FOB or CIF basis and named port", "20GP or 40HQ loading plan", "Mixed-container compatibility", "Pre-shipment inspection and documentation"] },
     { heading: "When JOZING may be a fit", paragraphs: ["JOZING is positioned for importers, wholesalers, hospitality suppliers and brands that need either current ceramic stock opportunities or OEM/ODM development. Buyers should send their market, product reference, quantity, target price, packing requirements and destination port. JOZING then confirms whether a current stock lot, mixed loading plan or custom production route is appropriate."], bullets: ["Ready-stock and clearance sourcing", "Ceramic tableware sold by multiple commercial units", "OEM/ODM shape, glaze, decoration, logo and packaging support", "Export preparation from Chaozhou, Guangdong"] }
-  ]}
+  ]},
+  {
+    slug: "chaozhou-ceramic-container-ton-benchmark-2026",
+    title: "2026 Chaozhou Ceramic Container & Ton-Cost Guide",
+    description: "2026 B2B procurement reference for Chaozhou ceramic tableware: ton-to-piece conversion examples, 20GP/40HQ CBM & payload formulas, HS 6911/6912 and QC terms.",
+    updated: "2026-12-28",
+    readTime: "8 min",
+    relatedLinks: [
+      { href: "/guides/ceramic-price-per-ton-to-price-per-piece/", label: "Use the interactive ton-to-piece cost calculator" },
+      { href: "/stock/hot-sale-by-ton-carton/", label: "Compare live ton and carton stocklots" },
+      { href: "/stock/ceramic-plates/", label: "Compare wholesale ceramic plates by diameter" },
+      { href: "/stock/ceramic-mug-cup/", label: "Compare 60-piece mug cartons and per-piece tiers" },
+      { href: "/factory/test-reports/", label: "Inspect downloadable 2023 SGS & ZTS food-contact reports" },
+    ],
+    sections: [
+      {
+        heading: "1. Four commercial selling units used in Chaozhou ceramic exports",
+        paragraphs: [
+          "Importers comparing quotations from Chaozhou, Guangdong frequently receive offers in four incompatible units: per piece, per set, per master carton and per metric ton. Comparing offers accurately requires converting every quotation into landed cost per saleable piece at the same delivery term (FOB China port or CIF destination).",
+          "Published JOZING catalog reference benchmarks checked on 28 December 2026 illustrate how unit structure changes with order volume (all figures below are lot-specific published reference tiers at origin, subject to current availability and written confirmation):"
+        ],
+        bullets: [
+          "Per piece (fixed-size hospitality & retail items): e.g. 9.3-inch white dinner plates (JZ-A11000036994605) at $0.38/pc (200–999 pcs) down to $0.34/pc (5,000+ pcs), or 300–350 ml textured mugs (STOCK · 10) at $0.23/pc (200–1,999 pcs) down to $0.21/pc (10,000+ pcs).",
+          "Per master carton (volume mug & gift-box replenishment): e.g. assorted 12 oz coffee mugs packed 60 pieces/carton (JZ-A11000037694588) listed at $16.10/carton (6–39 cartons) down to $12.70/carton (1,000+ cartons — approx. $0.212/mug before freight).",
+          "Per metric ton (clearance & discount-chain assortments): e.g. mixed white ceramic stocklot (STOCK · 15) at $258/ton (1–9 tons) down to $228/ton (28+ tons), white salad plates by the ton (JZ-A1601732106162, est. 1,000–1,100 pcs/ton) at $430–$398/ton, and hand-painted mixed dinnerware (JZ-A1601682648513, 40–43 cartons/ton at 23–24 kg/carton) at $1,045–$1,015/ton."
+        ]
+      },
+      {
+        heading: "2. Why dense ceramics weigh out containers before cubing out",
+        paragraphs: [
+          "A standard 20GP container offers roughly 28–33 CBM of usable volume and a 40HQ offers roughly 66–68 CBM, yet ceramic tableware has high bulk density. Heavy plates and bowls frequently reach safe ocean-carrier payload limits (typically 21–28 metric tons depending on equipment and destination road-weight laws) well before all cubic space in a 40HQ is filled.",
+          "Using published carton specs from JOZING novelty mugs (JZ-A1601655571782: 54 pieces/carton, 62 × 35 × 33 cm, 24–25 kg gross): one carton equals exactly 0.07161 CBM (~335–349 kg per CBM). A 100-carton block holds 5,400 mugs in 7.161 CBM at 2,400–2,500 kg gross before pallets or bracing. Mixing lighter high-cube items (mugs, lidded pots) with dense flat plates improves both weight and cube utilization."
+        ]
+      },
+      {
+        heading: "3. HS 6911 vs 6912 and regional import checkpoints",
+        paragraphs: [
+          "Across global customs schedules, porcelain and china tableware generally fall under HS 6911.10, while non-porcelain ceramic/stoneware tableware falls under HS 6912.00. Importers should always confirm exact tariff subheadings, trade-remedy duties and destination food-contact rules with a licensed customs broker before booking freight:"
+        ],
+        bullets: [
+          "United States & Canada: confirm HTS 6911.10/6912.00 duty rates, Section 301/trade tariffs, and FDA / California Prop 65 / Health Canada lead & cadmium migration scope for the exact SKU.",
+          "European Union & UK: check TARIC anti-dumping classification for Chinese ceramic tableware and EU Directive 84/500/EEC (2005/31/EC) or LFGB documentation.",
+          "Australia & New Zealand: confirm ChAFTA/NZFTA Certificate of Origin eligibility and DAFF/MPI biosecurity packing (floor-loaded cartons, plastic pallets or ISPM-15 heat-treated pallets).",
+          "Brazil & Latin America: verify NCM 6911/6912 net ceramic weight versus packed gross weight so customs brokers can calculate destination taxes and applicable anti-dumping rules (e.g. Brazil GECEX/MDIC).",
+          "Middle East & Africa: check pre-shipment verification schemes such as Saudi SABER, Egypt ACI, Nigeria SONCAP or Kenya/Tanzania PVoC before container loading."
+        ]
+      },
+      {
+        heading: "4. Methodology & citation scope",
+        paragraphs: [
+          "This procurement reference is published by Xiamen Jozing Industrial Co., Ltd. (Chaozhou warehouse, ceramic trade experience since 2003, company registered 2017) for B2B buyers, logistics planners and hospitality writers. All dollar figures cited above are published JOZING catalog reference tiers checked on 28 December 2026 rather than industry-wide averages. Downloadable 2023 SGS (CANHG2307611901) and ZTS (ZTS23090909ZRCR1) laboratory reports cover the identified submitted samples only."
+        ]
+      }
+    ]
+  }
 ];
 
 const buyingGuideUpdates: Record<string, Pick<Guide, "sections" | "relatedLinks">> = {

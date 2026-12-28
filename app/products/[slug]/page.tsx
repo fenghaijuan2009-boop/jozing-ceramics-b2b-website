@@ -13,6 +13,7 @@ import { stockCategories } from "../../stock-categories";
 import { SiteFooter, SiteHeader } from "../../site-shell";
 import { offerQuantity, unitPrice } from "../../offer-quantity";
 import { ProductGallery } from "../product-gallery";
+import { QuoteAddButton } from "../../quote-list";
 import "./product-actions.css";
 
 const origin = "https://www.jozing.com";
@@ -112,6 +113,16 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               <path d="M3.5 12.5l9-9m-8 0h8v8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </a>
+          <QuoteAddButton
+            variant="detail"
+            item={{
+              code: product.code,
+              name: product.name,
+              slug,
+              price: product.tiers?.[0] ? `${product.tiers[0].price} (${product.tiers[0].quantity})` : undefined,
+              moq: product.stock,
+            }}
+          />
         </div>
         {buyingSummary ? <p className="product-intro">{buyingSummary}</p> :
           <p className="product-intro">{product.type.trim().replace(/\.$/, "")}. {isOem ? "Discuss customization, order quantity, sampling, packaging and production lead time with our team." : "Availability changes quickly; confirm current quantity, condition, packing and loading plan before ordering."}</p>}

@@ -63,6 +63,14 @@ const nextConfig: NextConfig = {
         source: "/ru/:path*",
         headers: [{ key: "Content-Language", value: "ru" }],
       },
+      {
+        source: "/ja/:path*",
+        headers: [{ key: "Content-Language", value: "ja" }],
+      },
+      {
+        source: "/ko/:path*",
+        headers: [{ key: "Content-Language", value: "ko" }],
+      },
     ];
   },
 };

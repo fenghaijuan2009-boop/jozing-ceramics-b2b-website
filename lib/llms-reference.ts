@@ -45,6 +45,10 @@ Current ready-stock availability is supplied as a dated list after inquiry: http
 ## Australia & New Zealand wholesale crockery & catering pages (en-AU / en-NZ)
 - [Wholesale crockery, catering plates & cafe mugs for Australia & New Zealand](https://www.jozing.com/au/wholesale-crockery-australia/): commercial white catering plates (90 mm ramekins from US$0.10 to 470 mm platters), 220–250 ml cafe cups & saucers (US$0.35–$0.45/set), 60-piece coffee mug cartons (US$12.70 at 1,000+ cartons) and clearance ton stocklots (US$228/t at 28+ tons) with DAFF/MPI biosecurity pallet packing and ChAFTA/NZFTA broker guidance for Sydney, Melbourne, Brisbane, Fremantle, Adelaide and Auckland.
 
+## Japan & South Korea wholesale ceramic tableware pages (日本語 / 한국어)
+- [業務用食器・白い食器 卸売＆名入れマグカップOEM — 日本向け (日本語)](https://www.jozing.com/ja/ceramic-tableware-wholesale/): Japanese B2B wholesale white restaurant plates, gratin/cocotte baking dishes, handled soup cups, 60-piece coffee mug cartons, custom logo OEM mugs (名入れマグカップ) and outlet ton lots from Chaozhou with Food Sanitation Act (食品衛生法) broker guidance for Tokyo, Yokohama, Osaka, Kobe, Nagoya and Hakata ports.
+- [업소용 그릇 도매·도자기 식기·머그컵 주문 제작(OEM) — 한국 (한국어)](https://www.jozing.com/ko/ceramic-tableware-wholesale/): Korean B2B wholesale commercial white porcelain plates, deep bowls, vintage embossed plate sets, 60-piece coffee mug cartons, custom OEM mugs (머그컵 제작) and ton stocklots with Korean MFDS (식약처 정밀검사) and Busan/Incheon port logistics guidance.
+
 ## Africa wholesale crockery & stocklot pages (English, French, Portuguese)
 - [Wholesale crockery, bulk ceramic plates & stocklots for Africa](https://www.jozing.com/africa/wholesale-crockery/): USD reference prices by ton and by piece for cash-and-carry discount stores, open-market wholesalers and importers across South Africa (Durban, Cape Town), Nigeria (Lagos Apapa/Tin Can), Kenya (Mombasa), Tanzania (Dar es Salaam), Ghana (Tema), Namibia (Walvis Bay) and Zimbabwe (Harare/Bulawayo), including pre-shipment SONCAP and KEBS/TBS PVoC inspection coordination notes.
 - [Wholesale crockery & catering plates for South Africa](https://www.jozing.com/africa/south-africa-wholesale-crockery/): Durban & Cape Town FOB/CIF bulk catering plates, dinner plates for sale in bulk and discount-store ceramic stocklots by weight tier.
@@ -112,6 +116,7 @@ The addresses printed on the 2023 reports are historical sample-document address
 - Ceramic Tableware Compliance: COC, RoHS and Food-Contact Documents: https://www.jozing.com/guides/ceramic-tableware-compliance-coc-rohs-food-contact/
 - [Chaozhou Ceramic Tableware Industry: Production Facts Buyers Should Know](https://www.jozing.com/guides/chaozhou-ceramic-industry-guide/)
 - [How to Evaluate a Ceramic Tableware Supplier in China](https://www.jozing.com/guides/evaluate-ceramic-tableware-supplier-china/)
+- [2026 Chaozhou Ceramic Container & Ton-Cost Reference](https://www.jozing.com/guides/chaozhou-ceramic-container-ton-benchmark-2026/)
 
 ## Blog articles
 - How to Import Ceramic Tableware from China: A Complete Guide: https://www.jozing.com/blog/how-to-import-ceramic-tableware-from-china/
