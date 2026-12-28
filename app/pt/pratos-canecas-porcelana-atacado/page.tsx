@@ -7,9 +7,9 @@ import styles from "../../es/es-landing.module.css";
 import { InquiryForm } from "../../inquiry-form";
 
 const pagePath = "/pt/pratos-canecas-porcelana-atacado/";
-const pageTitle = "Pratos de Porcelana e Canecas Atacado — Brasil | JOZING";
+const pageTitle = "Pratos de Porcelana, Canecas e Xícaras Atacado | JOZING";
 const pageDescription =
-  "Pratos brancos de porcelana para hotelaria e restaurantes, canecas em caixa fechada (60 un.) e xícaras com pires no atacado da China. Preços USD e MOQ real.";
+  "Pratos de porcelana branco atacado para restaurantes, canecas de porcelana por atacado (caixa 60 un.) e xícaras atacado direto da China para o Brasil.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Ol%C3%A1%20JOZING%2C%20escrevo%20do%20Brasil%20(p%C3%A1gina%20pt%2Fpratos-canecas-porcelana-atacado).%20Canal%20(Restaurante%20%2F%20Hotelaria%20%2F%20Atacadista)%3A%20___%20%2F%20Produto%3A%20___%20%2F%20Quantidade%3A%20___";
@@ -316,13 +316,14 @@ export default function BrazilPlatesMugsWholesalePage() {
       <section className={styles.hero}>
         <div>
           <p className={styles.eyebrow}>LINHA BRANCA HOTELARIA &amp; CANECAS CAIXA FECHADA → BRASIL</p>
-          <h1>Pratos de porcelana para hotelaria, canecas em caixa fechada e xícaras no atacado</h1>
+          <h1>Pratos de porcelana para restaurante, canecas de porcelana por atacado e xícaras atacado</h1>
           <p className={styles.badges}>Pratos brancos desde US$ 0,34 (5.000+ un.) · Canecas US$ 0,21 (10.000+ un.) · Caixa 60 un. a US$ 12,70 (1.000+ cx)</p>
           <p>
-            Esta página reúne as linhas da JOZING com maior procura por <strong>distribuidores de food service</strong>,{" "}
-            <strong>redes de restaurantes e buffets</strong>, <strong>locadoras de festas</strong> e{" "}
-            <strong>atacadistas de canecas e xícaras no Brasil</strong>. Todos os códigos abaixo podem ser combinados em
-            um único embarque marítimo.
+            Esta página reúne as linhas da JOZING mais buscadas por importadores de <strong>pratos de porcelana</strong>,{" "}
+            <strong>louças para restaurante atacado</strong>, <strong>redes de hotelaria e buffets</strong> e{" "}
+            <strong>atacado de canecas de porcelana</strong> (incluindo <strong>caneca branca atacado</strong> e{" "}
+            <strong>xícaras atacado</strong>) no Brasil. Todos os códigos abaixo podem ser consolidados em um único
+            contêiner misto.
           </p>
           <p>
             Se você procura lotes mistos de saldo vendidos por tonelada (a partir de US$ 228/t em 28+ t), consulte nosso{" "}
@@ -358,7 +359,7 @@ export default function BrazilPlatesMugsWholesalePage() {
       </section>
 
       <section className={styles.section}>
-        <h2>1. Pratos brancos de porcelana, bowls e travessas (Hotelaria &amp; Restaurantes)</h2>
+        <h2>1. Pratos de porcelana branco atacado para restaurante, hotelaria e buffets</h2>
         <p className={styles.disclaimer}>
           Valores de referência em USD na origem por faixa de quantidade. Solicite fotos recentes, peso líquido/bruto por
           caixa e cotação FOB/CIF para o seu porto brasileiro.
@@ -369,7 +370,7 @@ export default function BrazilPlatesMugsWholesalePage() {
           rows={horecaPlateRows}
         />
 
-        <h2>2. Canecas de cerâmica em caixa fechada (60 un./caixa) e atacado por peça</h2>
+        <h2>2. Canecas de porcelana por atacado (caixa fechada 60 un.) e caneca branca atacado</h2>
         <p>
           Opções para distribuidoras de utilidades domésticas (Brás, Pari, 25 de Março), supermercados, cafeterias e ações
           promocionais. Para personalização com logotipo queimado em forno, veja nossa página{" "}
@@ -381,7 +382,7 @@ export default function BrazilPlatesMugsWholesalePage() {
           rows={mugRows}
         />
 
-        <h2>3. Xícaras de café/chá com pires e aparelhos de jantar no atacado</h2>
+        <h2>3. Xícaras atacado (xícara com pires 90–250 ml) e aparelho de jantar branco/porcelana</h2>
         <BrTable
           label="Xícaras com pires e aparelhos de jantar no atacado"
           headers={["Conjunto (Código)", "Formato", "Preço publicado (USD)", "Pedido mínimo", "Aplicação"]}

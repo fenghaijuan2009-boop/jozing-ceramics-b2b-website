@@ -9,7 +9,7 @@ import { InquiryForm } from "../../inquiry-form";
 const pagePath = "/pt/louca-ceramica-atacado-brasil/";
 const pageTitle = "Louça de Cerâmica no Atacado da China — Brasil | JOZING";
 const pageDescription =
-  "Importe louças e pratos de porcelana no atacado da China para o Brasil: lotes a US$ 228/t (28+ t), pratos brancos, canecas em caixa fechada e apoio NCM/peso.";
+  "Louças atacado, aparelho de jantar branco/porcelana e pratos da China para o Brasil: lotes a US$ 228/t (28+ t), ramequins, canecas caixa fechada e apoio NCM.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Ol%C3%A1%20JOZING%2C%20escrevo%20do%20Brasil%20(p%C3%A1gina%20pt%2Flouca-ceramica-atacado-brasil).%20Estado%20ou%20porto%20(Santos%20%2F%20Itaja%C3%AD%20%2F%20Paranagu%C3%A1%20%2F%20Suape)%3A%20___%20%2F%20C%C3%B3digo%20ou%20categoria%3A%20___%20%2F%20Volume%3A%20___";
@@ -76,6 +76,11 @@ const tonRows: BrRow[] = [
 ];
 
 const plateRows: BrRow[] = [
+  {
+    slug: "white-fluted-ceramic-ramekins-in-two-sizes",
+    label: "Ramequins brancos canelados de porcelana (9 cm e 10 cm)",
+    cells: ["9 cm · 10 cm", "US$ 0,10–0,12 / peça", "≥200 peças", "Sobremesas, molhos e hotelaria"],
+  },
   {
     slug: "white-ceramic-divided-and-plain-lunch-plates",
     label: "Pratos brancos lisos e com divisórias (16,5 e 20 cm)",
@@ -323,10 +328,11 @@ export default function BrazilPortugueseWholesaleHubPage() {
             utilidades domésticas e distribuidores de hotelaria e food service no Brasil.
           </p>
           <p>
-            Compare tabelas abertas em dólar (USD) para <strong>lotes de ponta de estoque / saldo por tonelada</strong>,{" "}
-            <strong>pratos brancos de porcelana</strong>, <strong>bowls</strong>,{" "}
-            <strong>canecas em caixa fechada</strong>, <strong>xícaras com pires</strong> e{" "}
-            <strong>aparelhos de jantar</strong>. Para compras focadas em restaurantes e canecas, veja também nossa{" "}
+            Compare tabelas abertas em dólar (USD) para <strong>louças atacado</strong> em lotes de saldo por tonelada,{" "}
+            <strong>jogo de pratos porcelana</strong>, <strong>aparelho de jantar branco</strong> e{" "}
+            <strong>aparelho de jantar porcelana</strong>, <strong>ramequins</strong>, <strong>travessas</strong>,{" "}
+            <strong>canecas por atacado</strong> em caixa fechada e <strong>xícaras atacado</strong>. Para compras focadas
+            em restaurantes e canecas, veja também nossa{" "}
             <Link href="/pt/pratos-canecas-porcelana-atacado/">página de pratos de porcelana e canecas no atacado →</Link>
           </p>
           <div className={styles.heroActions}>
@@ -375,7 +381,7 @@ export default function BrazilPortugueseWholesaleHubPage() {
           rows={tonRows}
         />
 
-        <h2>2. Pratos de porcelana branca, bowls e travessas no atacado</h2>
+        <h2>2. Jogo de pratos de porcelana, ramequins, bowls e travessas (atacado louças)</h2>
         <p>
           Ideais para importadores de utilidades domésticas, buffets, restaurantes e redes de hotelaria.{" "}
           <Link href="/pt/pratos-canecas-porcelana-atacado/">Ver guia completo de tamanhos HoReCa e canecas →</Link>
@@ -386,7 +392,7 @@ export default function BrazilPortugueseWholesaleHubPage() {
           rows={plateRows}
         />
 
-        <h2>3. Canecas em caixa fechada, xícaras com pires e aparelhos de jantar</h2>
+        <h2>3. Canecas por atacado (caixa fechada), xícaras atacado e aparelho de jantar porcelana</h2>
         <BrTable
           label="Preços de canecas em caixa fechada, xícaras e aparelhos de jantar"
           headers={["Produto (Código)", "Formato / Capacidade", "Preço publicado (USD)", "Pedido mínimo", "Aplicação"]}

@@ -12,6 +12,10 @@ const sourcePaths = [
   "/oem-odm/bakeware/",
   "/oem-odm/custom-ceramic-mugs/",
   "/contact/",
+  "/blog/how-many-plates-does-a-restaurant-need/",
+  "/blog/restaurant-dinnerware-breakage/",
+  "/blog/is-ceramic-dinnerware-from-china-safe/",
+  "/guides/ceramic-price-per-ton-to-price-per-piece/",
   "/es/vajilla-por-tonelada/",
   "/es/vajilla-por-mayor/",
   "/es/tazas-por-mayor/",
@@ -26,6 +30,7 @@ const sourcePaths = [
   "/pt/louca-por-grosso-angola/",
   "/pt/louca-ceramica-atacado-brasil/",
   "/pt/pratos-canecas-porcelana-atacado/",
+  "/au/wholesale-crockery-australia/",
   "/sea/wholesale-ceramic-tableware/",
   "/vi/bat-dia-nha-hang-gia-si/",
   "/id/grosir-piring-keramik-hotel/",
@@ -52,13 +57,14 @@ export function safeSourcePath(value: string | null): string | null {
   } catch { return null; }
 }
 export function procurementGroup(path: string): string {
-  if (path === "/es/vajilla-por-tonelada/" || path.startsWith("/africa/") || path.startsWith("/sea/") || path.startsWith("/mena/") || path.startsWith("/eu/") || path.startsWith("/de/") || path.startsWith("/na/") || path.startsWith("/ru/") || path.startsWith("/vi/") || path.startsWith("/id/") || path.startsWith("/th/") || path.startsWith("/pt/") || path === "/ar/import-ceramic-china-wholesale/" || path === "/fr/destockage-vaisselle-grossiste/" || path === "/es/vajillas-mayoreo-mexico/" || path === "/es/importar-vajilla-de-china-a-bolivia/" || path === "/es/venezuela/") return "stock";
+  if (path === "/es/vajilla-por-tonelada/" || path.startsWith("/africa/") || path.startsWith("/sea/") || path.startsWith("/mena/") || path.startsWith("/eu/") || path.startsWith("/de/") || path.startsWith("/na/") || path.startsWith("/ru/") || path.startsWith("/vi/") || path.startsWith("/id/") || path.startsWith("/th/") || path.startsWith("/pt/") || path.startsWith("/au/") || path === "/ar/import-ceramic-china-wholesale/" || path === "/fr/destockage-vaisselle-grossiste/" || path === "/es/vajillas-mayoreo-mexico/" || path === "/es/importar-vajilla-de-china-a-bolivia/" || path === "/es/venezuela/") return "stock";
   if (path === "/stock/ceramic-plates/" || path === "/es/vajilla-por-mayor/") return "plates";
   if (path === "/stock/dinner-set-tableware/" || path === "/fr/vaisselle-professionnelle/" || path === "/ar/restaurant-tableware/" || path === "/es/vajilla-de-porcelana-por-mayor/") return "dinnerware";
   if (path === "/stock/ceramic-mug-cup/" || path === "/es/tazas-por-mayor/") return "mugs";
   if (path.startsWith("/oem-odm/")) return "oem";
   if (path.startsWith("/products/")) return "product";
   if (path.startsWith("/stock/")) return "stock";
+  if (path.startsWith("/blog/") || path.startsWith("/guides/")) return "content";
   return path === "/" ? "home" : "other";
 }
 export function inquiryReference(): string {

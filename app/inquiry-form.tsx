@@ -17,6 +17,8 @@ export function InquiryForm({ initialProduct = "", compact = false, locale = "en
     const params = new URLSearchParams(location.search);
     const product = element.elements.namedItem("product") as HTMLInputElement;
     if (!product.value) product.value = (params.get("product") ?? "").slice(0, 240);
+    const quantity = element.elements.namedItem("quantity") as HTMLInputElement;
+    if (quantity && !quantity.value) quantity.value = (params.get("quantity") ?? "").slice(0, 100);
     const type = params.get("purchaseType");
     if (purchaseTypes.some(item => item === type)) (element.elements.namedItem("purchaseType") as HTMLSelectElement).value = type!;
   }, []);

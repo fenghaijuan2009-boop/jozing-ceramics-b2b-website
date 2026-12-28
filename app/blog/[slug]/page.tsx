@@ -1,4 +1,5 @@
 import { BuyerEstimate } from "../../buyer-estimate";
+import { SafetyQuoteBox } from "../safety-quote-box";
 import { Fragment } from "react";
 import { SourcingCallout, sourcingCalloutSlugs, sourcingCalloutUpdated } from "../sourcing-callout";
 import { BuyerNextStep, buyerNextStepSlugs } from "../buyer-next-step";
@@ -58,7 +59,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const paragraphOffsets = post.sections.map((_, index) => post.sections.slice(0, index).reduce((sum, section) => sum + section.paragraphs.length, 0));
 
   const calculator = slug === "how-many-plates-does-a-restaurant-need" ? "plates" : slug === "restaurant-dinnerware-breakage" ? "breakage" : null;
-  const updated = calculator || ["is-ceramic-dinnerware-from-china-safe", "ceramic-mug-wholesale-guide", "how-to-import-ceramic-tableware-from-china", "vitrified-porcelain-vs-stoneware-hospitality-tableware"].includes(slug) ? "2026-12-27" : hasSourcingCallout ? sourcingCalloutUpdated : null;
+  const updated = calculator || ["is-ceramic-dinnerware-from-china-safe", "ceramic-mug-wholesale-guide", "how-to-import-ceramic-tableware-from-china", "vitrified-porcelain-vs-stoneware-hospitality-tableware"].includes(slug) ? "2026-12-28" : hasSourcingCallout ? sourcingCalloutUpdated : null;
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -95,6 +96,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <h1 style={{ fontSize: "clamp(1.7rem, 4vw, 2.4rem)", lineHeight: 1.25, margin: "0 0 1rem" }}>{post.title}</h1>
         <p style={{ fontSize: "1.05rem", color: "#4b5563", lineHeight: 1.7, margin: "0 0 2rem" }}>{post.description}</p>
         {calculator && <BuyerEstimate key={calculator} kind={calculator} />}
+        {slug === "is-ceramic-dinnerware-from-china-safe" && <SafetyQuoteBox />}
         {slug === "is-ceramic-dinnerware-from-china-safe" && <p><Link href="/guides/ceramic-tableware-compliance-coc-rohs-food-contact/">Check which food-contact documents apply to your order →</Link></p>}
         {post.sections.map((section, sectionIndex) => (
           <section key={section.h2} style={sectionStyle}>
