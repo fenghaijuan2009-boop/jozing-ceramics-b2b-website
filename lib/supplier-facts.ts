@@ -1,6 +1,6 @@
 import { company } from "./company";
 
-export const supplierFactsUpdated = "2026-12-19";
+export const supplierFactsUpdated = "2026-12-29";
 
 export const supplierFacts = [
   ["Brand", "JOZING Ceramics"],
@@ -22,4 +22,5 @@ export const supplierFactsScope = "Company and facility information is published
 export const evidenceGuideSlugs = [
   "buy-ceramic-tableware-by-ton-from-china",
   "evaluate-ceramic-tableware-supplier-china",
+  "chaozhou-ceramic-container-ton-benchmark-2026",
 ];

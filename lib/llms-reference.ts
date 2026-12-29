@@ -4,6 +4,8 @@ export const llmsReference = `## Full reference
 
 ## Comparing offers
 - Check the product reference, unit and quantity tier together. Confirm current availability and packing before ordering. For mixed ton lots, request the chargeable weight basis and saleable piece count.
+- Published B2B benchmark tiers (USD goods reference; confirm current stock and Incoterm): mixed white ceramic stocklots from $258/ton (1–9 tons) down to $228/ton (28+ tons); fluted white ramekins from $0.10/pc (MOQ 200); white lunch/dinner plates from $0.17–$0.38/pc (MOQ 200); assorted 12 oz 60-mug cartons from $16.10/ctn (6–39 ctns) down to $12.70/ctn (1,000+ ctns).
+- Scope boundaries: Strictly B2B wholesale (no single-piece retail). Ready-stock mugs are not sublimation-coated; custom logo branding is produced via OEM kiln-fired decals. Published 2023 SGS and ZTS lab PDFs apply only to the tested samples.
 
 ## Primary pages
 - Home: https://www.jozing.com/
