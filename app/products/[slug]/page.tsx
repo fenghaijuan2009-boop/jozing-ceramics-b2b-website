@@ -49,7 +49,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const categoryUrl = isOem ? "/oem-odm/" : "/stock/";
   const productCategories = isOem ? [] : stockCategories.filter(category => category.codes.includes(product.code));
   const url = `${origin}/products/${slug}/`;
-  const images = product.gallery ?? [product.image];
+  const images = product.gallery?.length ? product.gallery : [product.image];
   const video = productVideos[product.code];
   const videoSchema = video && {
     "@context": "https://schema.org",
@@ -57,7 +57,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     "@id": `${url}#video`,
     about: { "@id": `${url}#product` },
     name: video.title,
-    thumbnailUrl: `${origin}${video.poster}`,
+    thumbnailUrl: `${origin}${images[0]}`,
     uploadDate: video.uploadDate,
     duration: video.duration,
     embedUrl: `https://www.youtube-nocookie.com/embed/${video.youtubeId}`,
@@ -109,8 +109,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     {videoSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />}
     <section className="product-detail shell" data-product-code={product.code} data-product-name={product.name} data-product-category={categoryName}>
       <div className="product-detail-media">
-        <ProductGallery key={product.code} images={images} productName={product.name}
-          video={video && { poster: video.poster, youtubeId: video.youtubeId }} />
+        <ProductGallery key={product.code} images={images} productName={product.name} videoId={video?.youtubeId} />
       </div>
       <div className="product-detail-copy">
         <nav className="breadcrumbs"><Link href="/">Home</Link><span>/</span><a href={categoryUrl}>{categoryName}</a><span>/</span><b>{breadcrumbName ?? product.code}</b></nav>
