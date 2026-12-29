@@ -1,3 +1,4 @@
+import { dec29StockPaths } from "./imported-stock-products-dec29";
 import { nov2StockProducts } from "./imported-stock-products-nov2";
 import { hotelNov2StockProducts } from "./imported-stock-products-hotel-nov2";
 import { sourcingCalloutSlugs, sourcingCalloutUpdated } from "./blog/sourcing-callout";
@@ -90,6 +91,7 @@ export default function sitemap():MetadataRoute.Sitemap{
     "/vi/bat-dia-nha-hang-gia-si/"
   ]);
   const revisedDec29 = new Set([
+    ...dec29StockPaths,
     "/africa/east-africa-kenya-tanzania-crockery/",
     "/africa/nigeria-wholesale-ceramic-plates/",
     "/africa/south-africa-wholesale-crockery/",
@@ -100,7 +102,6 @@ export default function sitemap():MetadataRoute.Sitemap{
     "/fr/grossiste-vaisselle-maroc-maghreb/",
     "/fr/vaisselle-professionnelle/",
     "/pt/louca-por-grosso-angola/",
-    "/stock/ceramic-plates/",
     "/stock/dinner-set-tableware/",
     "/stock/hot-sale-by-ton-carton/",
   ]);

@@ -1,7 +1,12 @@
+import { dec29StockPaths } from "./imported-stock-products-dec29";
+
 // Editorial revisions only. Do not infer inventory checks or quote validity from this date.
-export const listingRevision = "2026-12-26";
+export function listingRevisionFor(path: string) {
+  return dec29StockPaths.has(path) ? "2026-12-29" : "2026-12-26";
+}
 
 export function ListingUpdate({ url, name, product = false }: { url: string; name: string; product?: boolean }) {
+  const listingRevision = listingRevisionFor(new URL(url, "https://www.jozing.com").pathname);
   const schema = {
     "@context": "https://schema.org",
     "@type": product ? "ItemPage" : "CollectionPage",

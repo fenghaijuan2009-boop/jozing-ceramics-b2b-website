@@ -1,4 +1,5 @@
 export const productSeoTitles: Record<string, string> = {
+  "JZ-A11000037361126": "10.8-Inch Red Porcelain Dinner Plates Wholesale | JOZING",
   "JZ-A11000038535422": "Pink Lotus Porcelain Soup Spoons Wholesale | 288 per Carton",
   "JZ-A1601730386649": "Wholesale Round-Belly Porcelain Coffee Mugs | 400–450 mL",
   "JZ-A11000035885813": "Wholesale 10.6-Inch Porcelain Dinner Plates | Five Designs",
@@ -100,6 +101,7 @@ export const productSeoTitlesBySlug: Record<string, string> = {
 };
 
 export const buyingSummaries: Record<string, string> = {
+  "JZ-A11000037361126": "Order glossy red porcelain dinner plates for weddings, hotel banquets and holiday events. The 27.5 cm plate costs US$0.60 each, with a 200-piece minimum.",
   "STOCK · 15": "Mixed white ceramic plates, bowls and dishes start at one metric ton. The mix varies by lot. Request dated photos and a count by shape before ordering.",
   "JZ-A1601682686265": "Cute ceramic soup and cereal bowls with fruit and cartoon patterns. Each bowl is 15 cm across and 20 cm including the handle. Listed at $0.82/pc (520–4,999 pcs) down to $0.76/pc at 10,000+ pieces.",
   "JZ-A11000037474766": "Oven-safe lidded mini ceramic cocottes in black, red, blue and white (13.5–19 cm across handles depending on variant). Listed from $0.33–$0.37 per piece at 200+ pieces.",
@@ -196,6 +198,7 @@ export const buyingSummaries: Record<string, string> = {
 
 export const productSeoDescriptions: Record<string, string> = {
   ...buyingSummaries,
+  "JZ-A11000037361126": "Source 10.8-inch glossy red porcelain dinner plates for weddings, banquets and Christmas dining. US$0.60 per plate, MOQ 200. Request a wholesale quote from JOZING.",
   "JZ-A1601682686265": "Wholesale cute ceramic soup & cereal bowls with handles in fruit & cartoon patterns (15 cm bowl, 20 cm with handle). $0.82/pc at 520+ pcs; $0.76 at 10,000+.",
   "JZ-A11000037474766": "Wholesale oven-safe mini ceramic cocottes with matching lids in 4 colors (13.5–19 cm across handles). From $0.33–$0.37/pc by variant, MOQ 200 pieces.",
   "JZ-A1601732826384": "Wholesale 7.5-inch white porcelain shallow serving bowls with banded rim (0.53 kg). $0.39/pc at 200–499 pcs; $0.36/pc at 1,000+ pcs. Request packing specs.",

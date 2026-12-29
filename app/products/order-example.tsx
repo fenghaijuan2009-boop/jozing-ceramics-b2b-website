@@ -4,6 +4,10 @@ import type { StockLot } from "../page";
 import styles from "./order-example.module.css";
 
 const guidance: Record<string, { detail: string; href: string; label: string }> = {
+  "JZ-A11000037361126": {
+    detail: "If you plan to use this plate as a charger, send the base diameter of your smaller plate so we can check the fit.",
+    href: "/stock/ceramic-plates/", label: "Compare wholesale plates",
+  },
   "STOCK · 15": {
     detail: "Ask for pieces per carton, carton dimensions, net and gross weights, and cartons per ton for this lot. Confirm which weight the quote uses.",
     href: "/guides/ceramic-price-per-ton-to-price-per-piece/#estimate", label: "Estimate cost per saleable piece",

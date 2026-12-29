@@ -1,10 +1,10 @@
-import { listingRevision } from "../../listing-update";
+import { listingRevisionFor } from "../../listing-update";
 import thumbnails from "../../product-thumbnails.json";
 import { stockLots } from "../../page";
 import { stockCategories } from "../../stock-categories";
 import { productSlug } from "../../product-utils";
 
-export const catalogPrepared = listingRevision;
+export const catalogPrepared = listingRevisionFor("/stock/catalog/");
 export const catalogNotice = "Online prices are in USD for the quantities shown. Confirm the available mix, packing, weight basis and final price in a dated quotation.";
 export const catalogRows = stockLots.map(product => {
   const specifications = product.specifications ?? [];
