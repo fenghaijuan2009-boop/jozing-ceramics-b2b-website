@@ -13,6 +13,7 @@ import { stockCategories } from "../../stock-categories";
 import { SiteFooter, SiteHeader } from "../../site-shell";
 import { offerQuantity, unitPrice } from "../../offer-quantity";
 import { ProductGallery } from "../product-gallery";
+import { productVideos } from "../product-videos";
 import { QuoteAddButton } from "../../quote-list";
 import "./product-actions.css";
 
@@ -49,6 +50,19 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const productCategories = isOem ? [] : stockCategories.filter(category => category.codes.includes(product.code));
   const url = `${origin}/products/${slug}/`;
   const images = product.gallery ?? [product.image];
+  const video = productVideos[product.code];
+  const videoSchema = video && {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": `${url}#video`,
+    about: { "@id": `${url}#product` },
+    name: video.title,
+    thumbnailUrl: `${origin}${video.poster}`,
+    uploadDate: video.uploadDate,
+    duration: video.duration,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${video.youtubeId}`,
+    url: `https://www.youtube.com/watch?v=${video.youtubeId}`,
+  };
   const breadcrumbName = product.code === "JZ-A1601694009977" ? "White Hotel Dinnerware by the Ton" : undefined;
   const inquiryUrl = `/contact/?product=${encodeURIComponent(`${product.code} - ${product.name}`)}&productUrl=${encodeURIComponent(url)}${isOem ? "&purchaseType=OEM%20%2F%20ODM" : ""}`;
   const whatsappUrl = `https://wa.me/8617825907898?text=${encodeURIComponent(`Hello JOZING, please quote ${product.code} - ${product.name}.\nProduct: ${url}\nPlease confirm availability, MOQ and packing.`)}`;
@@ -92,8 +106,12 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   return <main><SiteHeader />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+    {videoSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />}
     <section className="product-detail shell" data-product-code={product.code} data-product-name={product.name} data-product-category={categoryName}>
-      <div className="product-detail-media"><ProductGallery images={images} productName={product.name} /></div>
+      <div className="product-detail-media">
+        <ProductGallery key={product.code} images={images} productName={product.name}
+          video={video && { poster: video.poster, youtubeId: video.youtubeId }} />
+      </div>
       <div className="product-detail-copy">
         <nav className="breadcrumbs"><Link href="/">Home</Link><span>/</span><a href={categoryUrl}>{categoryName}</a><span>/</span><b>{breadcrumbName ?? product.code}</b></nav>
           <p className="eyebrow">{isOem ? "OEM / ODM" : "READY STOCK"} · {product.code}</p><h1>{product.name}</h1>
