@@ -24,6 +24,7 @@ export const metadata: Metadata = {
     canonical: arabicPath,
     languages: {
       ar: arabicPath,
+      "ar-EG": "/ar/egypt-porcelain-plates-wholesale/",
       en: englishPath,
       fr: frenchPath,
       "x-default": englishPath,
@@ -246,14 +247,12 @@ export default function ArabicTableware() {
               أطباق ومستلزمات مطاعم
             </Link>
             <Link href="/ar/import-ceramic-china-wholesale/">استيراد بالطن من الصين</Link>
+            <Link href="/ar/egypt-porcelain-plates-wholesale/">مصر وشمال أفريقيا</Link>
             <Link href="/mena/wholesale-crockery-dubai/" lang="en" dir="ltr">
               Dubai &amp; GCC (EN)
             </Link>
-            <Link href={englishPath} lang="en" dir="ltr">
-              Dinnerware (EN)
-            </Link>
-            <Link href={frenchPath} lang="fr" dir="ltr">
-              Français (Maghreb)
+            <Link href="/fr/grossiste-vaisselle-maroc-maghreb/" lang="fr" dir="ltr">
+              Maroc &amp; Maghreb (FR)
             </Link>
           </nav>
           <a href="#quote" className={styles.navCta}>

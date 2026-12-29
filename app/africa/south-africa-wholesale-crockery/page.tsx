@@ -21,6 +21,13 @@ export const metadata: Metadata = {
     canonical: pagePath,
     languages: {
       "en-ZA": pagePath,
+      "en-NA": pagePath,
+      "en-ZW": pagePath,
+      "en-BW": pagePath,
+      "en-NG": "/africa/nigeria-wholesale-ceramic-plates/",
+      "en-GH": "/africa/nigeria-wholesale-ceramic-plates/",
+      "en-KE": "/africa/east-africa-kenya-tanzania-crockery/",
+      "en-TZ": "/africa/east-africa-kenya-tanzania-crockery/",
     },
   },
   openGraph: {
@@ -231,14 +238,12 @@ export default function SouthAfricaWholesaleCrockeryPage() {
           <nav className={styles.navLinks} aria-label="Africa hubs">
             <Link href="/africa/wholesale-crockery/">Africa Hub</Link>
             <Link href={pagePath} aria-current="page">
-              South Africa
+              South Africa &amp; SADC
             </Link>
-            <Link href="/africa/nigeria-wholesale-ceramic-plates/">Nigeria</Link>
-            <Link href="/fr/vaisselle-professionnelle/" lang="fr">
-              Français
-            </Link>
+            <Link href="/africa/nigeria-wholesale-ceramic-plates/">Nigeria &amp; Ghana</Link>
+            <Link href="/africa/east-africa-kenya-tanzania-crockery/">East Africa (KE / TZ)</Link>
             <Link href="/pt/louca-por-grosso-angola/" lang="pt">
-              Angola (PT)
+              Angola &amp; MZ (PT)
             </Link>
           </nav>
           <a href="#quote" className={styles.navCta}>
@@ -254,14 +259,16 @@ export default function SouthAfricaWholesaleCrockeryPage() {
           <p className={styles.badges}>Stocklots from $228/ton at 28+ tons · Catering Plates from $0.17 · Durban &amp; Cape Town</p>
           <p>
             Skip middleman markups when sourcing <strong>catering plates wholesale</strong>,{" "}
-            <strong>dinner plates for sale in bulk</strong>, <strong>bulk coffee mugs</strong> and{" "}
-            <strong>wholesale crockery</strong> for South African cash-and-carry discount chains, kitchenware
-            wholesalers and hospitality equipment distributors.
+            <strong>catering crockery for sale</strong>, <strong>dinner plates for sale in bulk</strong>,{" "}
+            <strong>crockery sets</strong> and <strong>bulk coffee mugs</strong> for cash-and-carry discount chains,{" "}
+            <strong>crockery wholesalers in Durban, Johannesburg and Cape Town</strong>, and hospitality equipment
+            suppliers.
           </p>
           <p>
             JOZING Ceramics ({company.legalName}) supplies published-price ready stock directly from our 6,000 m²
-            Chaozhou warehouse, serving buyers across Johannesburg, Durban, Cape Town, Gqeberha, Windhoek (Namibia)
-            and Harare (Zimbabwe).
+            Chaozhou warehouse, serving buyers across South Africa, <strong>Namibia (Walvis Bay / Windhoek)</strong>,{" "}
+            <strong>Zimbabwe (Harare / Bulawayo via Durban or Beira)</strong>, <strong>Botswana (Gaborone)</strong>{" "}
+            and SADC wholesalers.
           </p>
           <div className={styles.heroActions}>
             <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer" className={styles.waButton}>
@@ -379,13 +386,27 @@ export default function SouthAfricaWholesaleCrockeryPage() {
           </div>
           <nav className={styles.footerLinks}>
             <Link href="/africa/wholesale-crockery/">Africa Wholesale Hub</Link>
-            <Link href="/africa/nigeria-wholesale-ceramic-plates/">Nigeria Wholesale Plates</Link>
+            <Link href="/africa/east-africa-kenya-tanzania-crockery/">East Africa (KE / TZ / ET)</Link>
+            <Link href="/africa/nigeria-wholesale-ceramic-plates/">Nigeria &amp; Ghana Plates</Link>
+            <Link href="/pt/louca-por-grosso-angola/" lang="pt">
+              Angola &amp; Moçambique (PT)
+            </Link>
             <Link href="/stock/ceramic-plates/">All Bulk Plates</Link>
-            <Link href="/stock/hot-sale-by-ton-carton/">Stocklots by Ton</Link>
             <Link href="/inquiry-privacy/">Privacy</Link>
           </nav>
         </div>
       </footer>
+
+      <a
+        href={pageWhatsApp}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={styles.waFloat}
+        aria-label="Contact JOZING on WhatsApp"
+      >
+        <b>WA</b>
+        <span>WhatsApp Quote</span>
+      </a>
     </main>
   );
 }

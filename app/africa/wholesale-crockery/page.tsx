@@ -19,6 +19,22 @@ export const metadata: Metadata = {
   description: pageDescription,
   alternates: {
     canonical: pagePath,
+    languages: {
+      "en-ZA": "/africa/south-africa-wholesale-crockery/",
+      "en-NA": "/africa/south-africa-wholesale-crockery/",
+      "en-ZW": "/africa/south-africa-wholesale-crockery/",
+      "en-NG": "/africa/nigeria-wholesale-ceramic-plates/",
+      "en-GH": "/africa/nigeria-wholesale-ceramic-plates/",
+      "en-KE": "/africa/east-africa-kenya-tanzania-crockery/",
+      "en-TZ": "/africa/east-africa-kenya-tanzania-crockery/",
+      "en-UG": "/africa/east-africa-kenya-tanzania-crockery/",
+      "en-ET": "/africa/east-africa-kenya-tanzania-crockery/",
+      "fr-SN": "/fr/vaisselle-professionnelle/",
+      "fr-MA": "/fr/grossiste-vaisselle-maroc-maghreb/",
+      "ar-EG": "/ar/egypt-porcelain-plates-wholesale/",
+      "pt-AO": "/pt/louca-por-grosso-angola/",
+      "pt-MZ": "/pt/louca-por-grosso-angola/",
+    },
   },
   openGraph: {
     title: pageTitle,
@@ -167,8 +183,8 @@ const faqs = [
     a: "Yes. For catering equipment wholesalers, hotel suppliers and wedding/event rental businesses, we offer white ribbed hotel porcelain plates, 9.3-inch and 10.6-inch dinner plates, two-piece embossed wedding plate sets ($0.70–$0.90/set) and ton-priced white hotel dinnerware stocklots ($435–$460/ton).",
   },
   {
-    q: "Do you also serve French-speaking West/Central Africa and Portuguese-speaking Angola?",
-    a: "Yes. Visit our dedicated French wholesale page (/fr/vaisselle-professionnelle/) for Senegal (Dakar), Côte d'Ivoire (Abidjan), Benin (Cotonou) and DR Congo (Matadi / Lubumbashi), and our Portuguese page (/pt/louca-por-grosso-angola/) for importers in Luanda and Lobito, Angola.",
+    q: "Do you also serve North Africa (Egypt, Morocco, Algeria, Tunisia), Francophone Africa and Lusophone Africa?",
+    a: "Yes. We maintain dedicated regional pages across all five African sub-regions: East Africa (/africa/east-africa-kenya-tanzania-crockery/), South Africa & SADC (/africa/south-africa-wholesale-crockery/), Nigeria & Ghana (/africa/nigeria-wholesale-ceramic-plates/), Sub-Saharan Francophone Africa (/fr/vaisselle-professionnelle/), Morocco & Maghreb French (/fr/grossiste-vaisselle-maroc-maghreb/), Egypt & North Africa Arabic (/ar/egypt-porcelain-plates-wholesale/), and Angola & Mozambique Portuguese (/pt/louca-por-grosso-angola/).",
   },
 ];
 
@@ -294,15 +310,22 @@ export default function AfricaWholesaleCrockeryPage() {
           </Link>
           <nav className={styles.navLinks} aria-label="African market hubs">
             <Link href={pagePath} aria-current="page">
-              Africa Hub
+              All-Africa Hub
             </Link>
             <Link href="/africa/south-africa-wholesale-crockery/">South Africa</Link>
             <Link href="/africa/nigeria-wholesale-ceramic-plates/">Nigeria &amp; Ghana</Link>
+            <Link href="/africa/east-africa-kenya-tanzania-crockery/">East Africa (KE/TZ/ET)</Link>
             <Link href="/fr/vaisselle-professionnelle/" lang="fr">
-              Français (Afrique)
+              Afrique (FR)
+            </Link>
+            <Link href="/fr/grossiste-vaisselle-maroc-maghreb/" lang="fr">
+              Maghreb (FR)
+            </Link>
+            <Link href="/ar/egypt-porcelain-plates-wholesale/" lang="ar" dir="rtl">
+              مصر وشمال أفريقيا
             </Link>
             <Link href="/pt/louca-por-grosso-angola/" lang="pt">
-              Português (Angola)
+              Angola &amp; MZ (PT)
             </Link>
           </nav>
           <a href="#quote" className={styles.navCta}>
@@ -324,8 +347,10 @@ export default function AfricaWholesaleCrockeryPage() {
           </p>
           <p>
             Built specifically for cash-and-carry discount chains, open-market wholesalers, hotel/catering equipment
-            distributors and container importers across <strong>South Africa, Nigeria, Kenya, Tanzania, Ghana, Namibia
-            and Zimbabwe</strong>.
+            distributors and container importers across <strong>all five African sub-regions</strong>: Southern Africa
+            (South Africa, Namibia, Zimbabwe, Botswana, Mozambique, Angola), West &amp; Central Africa (Nigeria, Ghana,
+            Senegal, Côte d&apos;Ivoire, Benin, Cameroon, DR Congo), East Africa (Kenya, Tanzania, Uganda, Rwanda,
+            Ethiopia, Zambia) and North Africa (Egypt, Morocco, Algeria, Tunisia, Libya).
           </p>
           <div className={styles.heroActions}>
             <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer" className={styles.waButton}>
@@ -339,14 +364,8 @@ export default function AfricaWholesaleCrockeryPage() {
             </a>
           </div>
           <p className={styles.heroCaption}>
-            Strictly B2B wholesale (no single-piece retail). Francophone buyer?{" "}
-            <Link href="/fr/vaisselle-professionnelle/" lang="fr">
-              Voir la page Vaisselle en gros (Dakar, Abidjan, Cotonou, RDC) →
-            </Link>{" "}
-            · Angola?{" "}
-            <Link href="/pt/louca-por-grosso-angola/" lang="pt">
-              Louça e loiça por grosso em Angola →
-            </Link>
+            Strictly B2B wholesale (no single-piece retail). Choose your local-language Africa hub below for exact port,
+            tariff and pre-shipment inspection notes.
           </p>
         </div>
         <div className={styles.heroMedia}>
@@ -360,6 +379,60 @@ export default function AfricaWholesaleCrockeryPage() {
           <p className={styles.heroCaption}>
             Code {heroProduct.code}: white assorted ceramic plates, bowls and dishes sold by the ton at $258/ton for 1–9 tons or $228/ton for 28+ tons.
           </p>
+        </div>
+      </section>
+
+      <section className={styles.section} aria-labelledby="africa-regions">
+        <h2 id="africa-regions">Choose Your African Sub-Region &amp; Local-Language B2B Hub</h2>
+        <div className={styles.stepGrid}>
+          <div className={styles.stepCard}>
+            <span>NORTH</span>
+            <h3>Egypt &amp; Maghreb (AR / FR)</h3>
+            <p>
+              <Link href="/ar/egypt-porcelain-plates-wholesale/" lang="ar" dir="rtl">
+                مصر وشمال أفريقيا: اطباق بورسلين فرداني واطقم صيني (NAFEZA / ACID) →
+              </Link>{" "}
+              ·{" "}
+              <Link href="/fr/grossiste-vaisselle-maroc-maghreb/" lang="fr">
+                Maroc, Algérie &amp; Tunisie : Grossiste vaisselle Casablanca / Tanger Med →
+              </Link>
+            </p>
+          </div>
+          <div className={styles.stepCard}>
+            <span>EAST</span>
+            <h3>Kenya, Tanzania, Ethiopia &amp; EAC</h3>
+            <p>
+              <Link href="/africa/east-africa-kenya-tanzania-crockery/">
+                East Africa Wholesale Crockery (Mombasa, Dar es Salaam, Djibouti — KEBS &amp; TBS PVoC) →
+              </Link>
+            </p>
+          </div>
+          <div className={styles.stepCard}>
+            <span>WEST &amp; CENTRAL</span>
+            <h3>Nigeria, Ghana &amp; Francophone Africa</h3>
+            <p>
+              <Link href="/africa/nigeria-wholesale-ceramic-plates/">
+                Nigeria &amp; Ghana Plates &amp; Dinner Sets (Lagos Apapa/Tin Can, Tema, SONCAP) →
+              </Link>{" "}
+              ·{" "}
+              <Link href="/fr/vaisselle-professionnelle/" lang="fr">
+                Afrique Francophone : Dakar, Abidjan, Cotonou, Douala &amp; RDC (FR) →
+              </Link>
+            </p>
+          </div>
+          <div className={styles.stepCard}>
+            <span>SOUTHERN</span>
+            <h3>South Africa, SADC, Angola &amp; Mozambique</h3>
+            <p>
+              <Link href="/africa/south-africa-wholesale-crockery/">
+                South Africa, Namibia &amp; Zimbabwe Crockery (Durban, Cape Town, Walvis Bay) →
+              </Link>{" "}
+              ·{" "}
+              <Link href="/pt/louca-por-grosso-angola/" lang="pt">
+                Angola &amp; Moçambique : Louça e loiça por grosso (Luanda, Lobito, Maputo, Beira) →
+              </Link>
+            </p>
+          </div>
         </div>
       </section>
 
@@ -470,9 +543,34 @@ export default function AfricaWholesaleCrockeryPage() {
                   <td>Windhoek &amp; northern retail/discount distributors; LCL or 20GP mixed-SKU loading available.</td>
                 </tr>
                 <tr>
-                  <td><strong>Zimbabwe</strong></td>
+                  <td><strong>Zimbabwe &amp; Botswana</strong></td>
                   <td>Transit via Beira (Mozambique) or Durban (South Africa)</td>
-                  <td>Harare &amp; Bulawayo wholesale and hospitality buyers; reinforced 5-ply export cartons recommended for overland rail/road transit.</td>
+                  <td>Harare, Bulawayo &amp; Gaborone wholesale and hospitality buyers; reinforced 5-ply export cartons recommended for overland rail/road transit.</td>
+                </tr>
+                <tr>
+                  <td><strong>Egypt &amp; Libya (North Africa)</strong></td>
+                  <td>Alexandria, Ain Sokhna, Port Said · Misrata / Benghazi</td>
+                  <td>Cairo (Abu El Nomros / El Ataba) &amp; Alexandria porcelain importers; confirm <strong>NAFEZA ACID</strong> registration and GOEIC rules early. <Link href="/ar/egypt-porcelain-plates-wholesale/" lang="ar" dir="rtl">صفحة مصر بالعربية →</Link></td>
+                </tr>
+                <tr>
+                  <td><strong>Morocco, Algeria &amp; Tunisia</strong></td>
+                  <td>Casablanca, Tanger Med, Algiers, Oran, Radès (Tunis)</td>
+                  <td>Derb Omar, Marrakech hospitality, El Eulma &amp; Sfax wholesalers; confirm CoC/customs documents upfront. <Link href="/fr/grossiste-vaisselle-maroc-maghreb/" lang="fr">Page Maghreb (FR) →</Link></td>
+                </tr>
+                <tr>
+                  <td><strong>Senegal, Côte d&apos;Ivoire, Cameroon, Benin &amp; DRC</strong></td>
+                  <td>Dakar, Abidjan, Douala, Cotonou, Matadi</td>
+                  <td>Sandaga, Adjamé, Dantokpa, Douala &amp; Kinshasa bulk distributors; confirm VOC/pre-shipment inspection needs. <Link href="/fr/vaisselle-professionnelle/" lang="fr">Page Afrique (FR) →</Link></td>
+                </tr>
+                <tr>
+                  <td><strong>Angola &amp; Mozambique</strong></td>
+                  <td>Luanda, Lobito, Maputo &amp; Beira</td>
+                  <td>Lusophone wholesale warehouses &amp; retail chains; full packing list in English/Portuguese. <Link href="/pt/louca-por-grosso-angola/" lang="pt">Página Angola &amp; Moçambique (PT) →</Link></td>
+                </tr>
+                <tr>
+                  <td><strong>Ethiopia &amp; Landlocked East Africa</strong></td>
+                  <td>Port of Djibouti (Addis Ababa) · Mombasa (Uganda/Rwanda)</td>
+                  <td>Merkato, Kikuubo &amp; Kigali importers; see our <Link href="/africa/east-africa-kenya-tanzania-crockery/">East Africa corridor guide →</Link></td>
                 </tr>
               </tbody>
             </table>
@@ -549,17 +647,22 @@ export default function AfricaWholesaleCrockeryPage() {
             </p>
           </div>
           <nav className={styles.footerLinks} aria-label="Footer links">
-            <Link href="/stock/">All Ready Stock</Link>
-            <Link href="/stock/ceramic-plates/">Bulk Ceramic Plates</Link>
-            <Link href="/stock/ceramic-mug-cup/">Wholesale Mugs</Link>
-            <Link href="/stock/hot-sale-by-ton-carton/">Stocklots by Ton</Link>
+            <Link href="/africa/south-africa-wholesale-crockery/">South Africa &amp; SADC</Link>
+            <Link href="/africa/nigeria-wholesale-ceramic-plates/">Nigeria &amp; Ghana</Link>
+            <Link href="/africa/east-africa-kenya-tanzania-crockery/">East Africa (KE / TZ / ET)</Link>
             <Link href="/fr/vaisselle-professionnelle/" lang="fr">
-              Français (Afrique)
+              Afrique Francophone (FR)
+            </Link>
+            <Link href="/fr/grossiste-vaisselle-maroc-maghreb/" lang="fr">
+              Maroc &amp; Maghreb (FR)
+            </Link>
+            <Link href="/ar/egypt-porcelain-plates-wholesale/" lang="ar" dir="rtl">
+              مصر وشمال أفريقيا (AR)
             </Link>
             <Link href="/pt/louca-por-grosso-angola/" lang="pt">
-              Português (Angola)
+              Angola &amp; Moçambique (PT)
             </Link>
-            <Link href="/guides/ceramic-container-loading-guide/">Container Loading Guide</Link>
+            <Link href="/stock/">All Ready Stock</Link>
             <Link href="/inquiry-privacy/">Privacy</Link>
           </nav>
         </div>

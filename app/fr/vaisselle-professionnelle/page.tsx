@@ -8,9 +8,9 @@ import { InquiryForm } from "../../inquiry-form";
 
 const path = "/fr/vaisselle-professionnelle/";
 const englishPath = "/stock/dinner-set-tableware/";
-const pageTitle = "Vaisselle en Gros de Chine | Assiettes & Lots | JOZING";
+const pageTitle = "Vaisselle en Gros Afrique | Assiettes & Lots | JOZING";
 const pageDescription =
-  "Fournisseur chinois de vaisselle en gros : assiettes en porcelaine dès 0,17 $, mugs et lots à la tonne. Expédition vers Dakar, Abidjan, Cotonou et Matadi.";
+  "Fournisseur chinois de vaisselle en gros : assiettes porcelaine dès 0,17 $, mugs et lots à la tonne vers Dakar, Abidjan, Cotonou, Douala, Lomé et RDC.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Bonjour%20JOZING%2C%20je%20souhaite%20un%20devis%20de%20vaisselle%20en%20gros%20(page%20fr%2Fvaisselle-professionnelle).%20Pays%20%3A%20___%20%2F%20Port%20ou%20ville%20%3A%20___%20%2F%20R%C3%A9f%C3%A9rence%20%3A%20___%20%2F%20Quantit%C3%A9%20%3A%20___";
@@ -23,6 +23,16 @@ export const metadata: Metadata = {
     languages: {
       en: englishPath,
       fr: path,
+      "fr-SN": path,
+      "fr-CI": path,
+      "fr-BJ": path,
+      "fr-CD": path,
+      "fr-CM": path,
+      "fr-TG": path,
+      "fr-MA": "/fr/grossiste-vaisselle-maroc-maghreb/",
+      "fr-DZ": "/fr/grossiste-vaisselle-maroc-maghreb/",
+      "fr-TN": "/fr/grossiste-vaisselle-maroc-maghreb/",
+      "fr-FR": "/fr/destockage-vaisselle-grossiste/",
       ar: "/ar/restaurant-tableware/",
       "x-default": englishPath,
     },
@@ -149,8 +159,8 @@ const faqs = [
     a: "Le minimum dépend de la référence : la plupart des assiettes, bols et tasses à la pièce commencent à 200 pièces (ou 6 cartons de 60 mugs pour le lot en carton), tandis que les lots de déstockage vendus au poids commencent à 1 tonne. Aucune vente au détail à l’unité.",
   },
   {
-    q: "Expédiez-vous vers le Sénégal, la Côte d’Ivoire, le Bénin et la RD Congo ?",
-    a: "Oui. Nous préparons des offres FOB port chinois ou CIF vers le Port de Dakar (Sénégal), le Port d’Abidjan (Côte d’Ivoire), le Port de Cotonou (Bénin), Matadi pour Kinshasa ou Dar es Salaam / Durban pour Lubumbashi (RD Congo), ainsi que Casablanca et Tanger Med.",
+    q: "Expédiez-vous vers le Sénégal, la Côte d’Ivoire, le Bénin, le Cameroun, le Togo et la RD Congo ?",
+    a: "Oui. Nous préparons des offres FOB port chinois ou CIF vers le Port de Dakar (Sénégal), le Port d’Abidjan (Côte d’Ivoire), le Port de Cotonou (Bénin), le Port de Douala (Cameroun), le Port de Lomé (Togo) et Matadi pour Kinshasa ou Dar es Salaam / Durban pour Lubumbashi (RD Congo). Pour le Maroc, l’Algérie et la Tunisie, consultez notre page dédiée /fr/grossiste-vaisselle-maroc-maghreb/.",
   },
   {
     q: "Pourquoi acheter des lots de vaisselle à la tonne pour un magasin discount ou un marché de gros ?",
@@ -292,16 +302,17 @@ export default function ProfessionalTableware() {
           </Link>
           <nav className={styles.navLinks} aria-label="Navigation internationale">
             <Link href={path} aria-current="page">
-              Français (Vaisselle en gros)
+              Afrique Ouest &amp; Centrale
             </Link>
+            <Link href="/fr/grossiste-vaisselle-maroc-maghreb/">Maroc &amp; Maghreb</Link>
             <Link href="/africa/wholesale-crockery/" lang="en">
-              English (Africa Crockery)
+              Africa Hub (EN)
             </Link>
             <Link href="/pt/louca-por-grosso-angola/" lang="pt">
-              Português (Angola)
+              Angola &amp; MZ (PT)
             </Link>
-            <Link href="/ar/restaurant-tableware/" lang="ar" dir="rtl">
-              العربية
+            <Link href="/ar/egypt-porcelain-plates-wholesale/" lang="ar" dir="rtl">
+              مصر وشمال أفريقيا
             </Link>
           </nav>
           <a href="#devis" className={styles.navCta}>
@@ -312,7 +323,7 @@ export default function ProfessionalTableware() {
 
       <section className={styles.hero}>
         <div>
-          <p className={styles.eyebrow}>FOURNISSEUR CHINOIS DIRECT · SÉNÉGAL · CÔTE D&apos;IVOIRE · BÉNIN · RD CONGO · MAROC</p>
+          <p className={styles.eyebrow}>FOURNISSEUR CHINOIS DIRECT · SÉNÉGAL · CÔTE D&apos;IVOIRE · CAMEROUN · BÉNIN · TOGO · RD CONGO</p>
           <h1>Vaisselle en gros depuis la Chine : assiettes, tasses et lots à la tonne pour grossistes</h1>
           <p className={styles.badges}>Lots à 228 $ US/tonne dès 28 tonnes · Assiettes dès 0,17 $ US · Mugs par carton ou conteneur</p>
           <p>
@@ -439,9 +450,19 @@ export default function ProfessionalTableware() {
                   <td>Ville finale et corridor choisi avec votre transitaire ; emballage renforcé recommandé pour le transit terrestre.</td>
                 </tr>
                 <tr>
-                  <td><strong>Maroc &amp; International</strong></td>
-                  <td>Casablanca, Tanger Med, Le Havre, Montréal</td>
-                  <td>Références exactes pour un service uniforme ou tonnage pour un lot mixte.</td>
+                  <td><strong>Cameroun &amp; Afrique Centrale</strong></td>
+                  <td>Port Autonome de Douala (transit Tchad / RCA) · Libreville</td>
+                  <td>Grossistes de Douala et Yaoundé ; préciser les exigences d&apos;inspection avant embarquement (PECAE / SGS) avant chargement.</td>
+                </tr>
+                <tr>
+                  <td><strong>Togo &amp; Corridor Sahel</strong></td>
+                  <td>Port Autonome de Lomé (transit Burkina Faso / Mali / Niger)</td>
+                  <td>Cartons export renforcés recommandés pour les acheminements routiers longue distance vers Ouagadougou, Bamako ou Niamey.</td>
+                </tr>
+                <tr>
+                  <td><strong>Maroc, Algérie &amp; Tunisie</strong></td>
+                  <td>Casablanca, Tanger Med, Alger, Oran, Radès</td>
+                  <td>Consultez notre page dédiée <Link href="/fr/grossiste-vaisselle-maroc-maghreb/">Grossiste vaisselle Maroc &amp; Maghreb →</Link></td>
                 </tr>
               </tbody>
             </table>
@@ -513,20 +534,19 @@ export default function ProfessionalTableware() {
             </p>
           </div>
           <nav className={styles.footerLinks} aria-label="Liens de pied de page">
-            <Link href={englishPath} lang="en">
-              Wholesale dinnerware (English)
-            </Link>
+            <Link href="/fr/grossiste-vaisselle-maroc-maghreb/">Maroc &amp; Maghreb (FR)</Link>
+            <Link href="/fr/destockage-vaisselle-grossiste/">Déstockage France &amp; UE</Link>
             <Link href="/africa/wholesale-crockery/" lang="en">
               Africa Wholesale Crockery (EN)
             </Link>
+            <Link href="/africa/east-africa-kenya-tanzania-crockery/" lang="en">
+              East Africa (KE / TZ)
+            </Link>
             <Link href="/pt/louca-por-grosso-angola/" lang="pt">
-              Louça por grosso Angola (PT)
+              Angola &amp; Moçambique (PT)
             </Link>
-            <Link href="/es/vajilla-por-mayor/" lang="es">
-              Vajilla por mayor (ES)
-            </Link>
-            <Link href="/ar/restaurant-tableware/" lang="ar" dir="rtl">
-              أواني مائدة للمطاعم بالجملة
+            <Link href="/ar/egypt-porcelain-plates-wholesale/" lang="ar" dir="rtl">
+              مصر وشمال أفريقيا
             </Link>
             <Link href="/inquiry-privacy/">Confidentialité</Link>
           </nav>

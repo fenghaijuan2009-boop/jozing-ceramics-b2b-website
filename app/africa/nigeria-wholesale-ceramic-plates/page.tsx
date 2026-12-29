@@ -7,9 +7,9 @@ import styles from "../../es/es-landing.module.css";
 import { InquiryForm } from "../../inquiry-form";
 
 const pagePath = "/africa/nigeria-wholesale-ceramic-plates/";
-const pageTitle = "Wholesale Ceramic Plates Nigeria | Bulk Import | JOZING";
+const pageTitle = "Wholesale Ceramic Plates Nigeria & Ghana | JOZING";
 const pageDescription =
-  "Import ceramic plates, wholesale crockery, bulk mugs & stocklots by the ton from China to Lagos (Apapa/Tin Can), Onitsha & Tema. Packing lists & SONCAP info.";
+  "Import ceramic plates, dinner sets, bulk coffee mugs & ton stocklots from China to Lagos (Apapa/Tin Can), Onitsha & Tema Ghana. HS 6911/6912 & SONCAP.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hello%20JOZING%2C%20I%20am%20importing%20ceramic%20plates%20and%20crockery%20to%20Nigeria%20(page%20africa%2Fnigeria-wholesale-ceramic-plates).%20City%20%2F%20Port%20(Lagos%20%2F%20Onitsha%20%2F%20Tema)%3A%20___%20%2F%20Product%20code%3A%20___%20%2F%20Quantity%3A%20___";
@@ -21,6 +21,10 @@ export const metadata: Metadata = {
     canonical: pagePath,
     languages: {
       "en-NG": pagePath,
+      "en-GH": pagePath,
+      "en-ZA": "/africa/south-africa-wholesale-crockery/",
+      "en-KE": "/africa/east-africa-kenya-tanzania-crockery/",
+      "en-TZ": "/africa/east-africa-kenya-tanzania-crockery/",
     },
   },
   openGraph: {
@@ -234,8 +238,9 @@ export default function NigeriaWholesaleCeramicPlatesPage() {
             <Link href={pagePath} aria-current="page">
               Nigeria &amp; Ghana
             </Link>
+            <Link href="/africa/east-africa-kenya-tanzania-crockery/">East Africa (KE / TZ)</Link>
             <Link href="/fr/vaisselle-professionnelle/" lang="fr">
-              Français (Cotonou / Abidjan)
+              Français (Afrique Ouest)
             </Link>
           </nav>
           <a href="#quote" className={styles.navCta}>
@@ -250,10 +255,12 @@ export default function NigeriaWholesaleCeramicPlatesPage() {
           <h1>Wholesale Ceramic Plates, Bulk Mugs &amp; Stocklots from China to Nigeria &amp; Ghana</h1>
           <p className={styles.badges}>Plates from $0.17/pc · Stocklots from $228/ton at 28+ tons · LCL Guangzhou Agents or 20GP/40HQ</p>
           <p>
-            Looking for <strong>wholesale ceramic plates</strong>, <strong>crockery</strong>, souvenir gift mugs or{" "}
-            <strong>how to import goods from China to Nigeria</strong> directly from the source? JOZING Ceramics (
-            {company.legalName}) supplies published-price ready stock from our 6,000 m² Chaozhou warehouse for
-            distributors in Lagos (Idumota, Trade Fair Complex, Alaba), Onitsha, Abuja, Kano and Accra (Makola / Tema).
+            Looking for <strong>wholesale ceramic plates</strong>, <strong>dinnerware sets</strong>,{" "}
+            <strong>dinner sets</strong>, <strong>crockery</strong>, <strong>coffee mugs</strong> or{" "}
+            <strong>how to import goods from China to Nigeria and Ghana</strong> directly from the source? JOZING
+            Ceramics ({company.legalName}) supplies published-price ready stock from our 6,000 m² Chaozhou warehouse
+            for distributors in Lagos (Idumota, Trade Fair Complex, Alaba), Onitsha, Abuja, Kano, Accra (Makola / Tema)
+            and Kumasi.
           </p>
           <div className={styles.heroActions}>
             <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer" className={styles.waButton}>
@@ -318,9 +325,12 @@ export default function NigeriaWholesaleCeramicPlatesPage() {
             </div>
 
             <div className={styles.infoBox}>
-              <h2>SONCAP, Inspection &amp; Food-Contact Test Reports</h2>
+              <h2>HS Codes (6911 / 6912), SONCAP &amp; Food-Contact Test Reports</h2>
               <p>
-                We provide commercial invoices, packing lists and two published 2023 sample reports:{" "}
+                For Nigeria Customs and Ghana Customs (ICUMS) duty checks, porcelain/china tableware is commonly
+                classified under <strong>HS 6911.10</strong> and stoneware/ceramic plates under{" "}
+                <strong>HS 6912.00</strong>—confirm exact tariff duties with your clearing agent in Lagos or Tema. We
+                provide commercial invoices, packing lists and two published 2023 sample reports:{" "}
                 <strong>SGS CANHG2307611901</strong> and <strong>ZTS23090909ZRCR1</strong> (sample-specific reports, not
                 blanket lot certificates). If your shipment requires <strong>SONCAP</strong> conformity documentation or
                 third-party pre-shipment inspection, notify us before order confirmation so inspection is scheduled
@@ -371,14 +381,26 @@ export default function NigeriaWholesaleCeramicPlatesPage() {
           <nav className={styles.footerLinks}>
             <Link href="/africa/wholesale-crockery/">Africa Wholesale Hub</Link>
             <Link href="/africa/south-africa-wholesale-crockery/">South Africa Crockery</Link>
+            <Link href="/africa/east-africa-kenya-tanzania-crockery/">East Africa (KE / TZ / ET)</Link>
             <Link href="/fr/vaisselle-professionnelle/" lang="fr">
-              Français (Bénin / Côte d&apos;Ivoire)
+              Français (Bénin / Côte d&apos;Ivoire / Cameroun)
             </Link>
             <Link href="/stock/ceramic-plates/">All Bulk Plates</Link>
             <Link href="/inquiry-privacy/">Privacy</Link>
           </nav>
         </div>
       </footer>
+
+      <a
+        href={pageWhatsApp}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={styles.waFloat}
+        aria-label="Contact JOZING on WhatsApp"
+      >
+        <b>WA</b>
+        <span>WhatsApp Quote</span>
+      </a>
     </main>
   );
 }

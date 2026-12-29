@@ -7,9 +7,9 @@ import styles from "../../es/es-landing.module.css";
 import { InquiryForm } from "../../inquiry-form";
 
 const pagePath = "/pt/louca-por-grosso-angola/";
-const pageTitle = "Louça e Loiça por Grosso da China para Angola | JOZING";
+const pageTitle = "Louça por Grosso da China: Angola & Moçambique | JOZING";
 const pageDescription =
-  "Importe louça e loiça de cerâmica por grosso da China para Angola (Luanda e Lobito): pratos desde US$ 0,17, chávenas, canecas e lotes por tonelada.";
+  "Importe louça e loiça de cerâmica por grosso da China para Angola (Luanda, Lobito) e Moçambique (Maputo, Beira): pratos desde US$ 0,17, chávenas e lotes.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Ol%C3%A1%20JOZING%2C%20escrevo%20de%20Angola%20(p%C3%A1gina%20pt%2Flouca-por-grosso-angola).%20Cidade%20ou%20porto%20(Luanda%20%2F%20Lobito)%3A%20___%20%2F%20Produto%20ou%20c%C3%B3digo%3A%20___%20%2F%20Quantidade%3A%20___";
@@ -22,6 +22,8 @@ export const metadata: Metadata = {
     languages: {
       pt: "/pt/louca-ceramica-atacado-brasil/",
       "pt-AO": pagePath,
+      "pt-MZ": pagePath,
+      "pt-CV": pagePath,
       "pt-BR": "/pt/louca-ceramica-atacado-brasil/",
     },
   },
@@ -142,8 +144,8 @@ const faqs = [
     a: "Depende do artigo: a maioria dos pratos, tigelas, chávenas e conjuntos à peça começa em 200 unidades por modelo, as canecas sortidas à caixa começam em 6 caixas de 60 unidades, e os lotes vendidos ao peso começam em 1 tonelada. Não fazemos venda a retalho à unidade.",
   },
   {
-    q: "Como funciona o envio marítimo para o Porto de Luanda ou Porto do Lobito?",
-    a: "Pode importar em contentor completo (20GP ou 40HQ, misturando várias referências de stock) ou em carga consolidada (LCL) através do seu transitário na China. Emitimos a fatura comercial e a lista de embalagem (packing list com caixas, peso bruto e volume CBM) para o seu despachante angolano calcular o frete e os direitos aduaneiros.",
+    q: "Como funciona o envio marítimo para Angola (Luanda/Lobito) e Moçambique (Maputo/Beira)?",
+    a: "Pode importar em contentor completo (20GP ou 40HQ, misturando várias referências de stock) ou em carga consolidada (LCL) através do seu transitário na China. Emitimos a fatura comercial e a lista de embalagem (packing list com caixas, peso bruto e volume CBM) para o seu despachante em Luanda, Lobito, Maputo, Beira ou Praia (Cabo Verde) calcular o frete e os direitos aduaneiros.",
   },
   {
     q: "Qual é a vantagem de comprar lotes de louça à tonelada para armazéns e lojas de desconto?",
@@ -285,22 +287,19 @@ export default function AngolaPortugueseWholesalePage() {
           </Link>
           <nav className={styles.navLinks} aria-label="Mercados internacionais">
             <Link href={pagePath} aria-current="page">
-              Português (Angola)
+              Angola &amp; Moçambique (PT)
             </Link>
             <Link href="/pt/louca-ceramica-atacado-brasil/" lang="pt-BR">
               Brasil (Atacado PT-BR)
             </Link>
-            <Link href="/pt/louca-ceramica-atacado-brasil/" lang="pt-BR">
-              Brasil (Louça atacado PT-BR)
-            </Link>
             <Link href="/africa/wholesale-crockery/" lang="en">
-              English (Africa Crockery)
+              Africa Hub (EN)
+            </Link>
+            <Link href="/africa/south-africa-wholesale-crockery/" lang="en">
+              South Africa &amp; SADC
             </Link>
             <Link href="/fr/vaisselle-professionnelle/" lang="fr">
               Français (Afrique)
-            </Link>
-            <Link href="/es/vajilla-por-mayor/" lang="es">
-              Español
             </Link>
           </nav>
           <a href="#cotar" className={styles.navCta}>
@@ -311,14 +310,14 @@ export default function AngolaPortugueseWholesalePage() {
 
       <section className={styles.hero}>
         <div>
-          <p className={styles.eyebrow}>FORNECEDOR B2B NA CHINA → LUANDA · LOBITO · BENGUELA · HUAMBO</p>
-          <h1>Louça e loiça de cerâmica por grosso da China para importadores em Angola</h1>
+          <p className={styles.eyebrow}>FORNECEDOR B2B NA CHINA → ANGOLA (LUANDA · LOBITO) · MOÇAMBIQUE (MAPUTO · BEIRA) · CABO VERDE</p>
+          <h1>Louça e loiça de cerâmica por grosso da China para importadores em Angola e Moçambique</h1>
           <p className={styles.badges}>Lotes a US$ 228/tonelada a partir de 28 t · Pratos desde US$ 0,17 · Chávenas e canecas em stock</p>
           <p>
             A JOZING Ceramics ({company.legalName}, experiência em cerâmica desde 2003) fornece{" "}
             <strong>louça e loiça por grosso</strong> diretamente do seu armazém de 6.000 m² em Chaozhou (Guangdong,
-            China) para grandes grossistas, armazéns de revenda, lojas de desconto, supermercados e setor hoteleiro em
-            Angola.
+            China) para grandes grossistas, casas das louças, armazéns de revenda, lojas de desconto, supermercados e
+            setor hoteleiro em <strong>Angola, Moçambique e Cabo Verde</strong>.
           </p>
           <p>
             Compare preços publicados em dólares (USD) para <strong>pratos de porcelana</strong>, <strong>tigelas</strong>,{" "}
@@ -390,7 +389,7 @@ export default function AngolaPortugueseWholesalePage() {
         <section className={styles.section}>
           <div className={styles.infoGrid}>
             <div className={styles.infoBox}>
-              <h2>Como importar louça da China para Angola (Luanda e Lobito)</h2>
+              <h2>Como importar louça da China para Angola e Moçambique (Luanda, Lobito, Maputo e Beira)</h2>
               <ol>
                 <li>
                   <strong>Escolha as referências em stock:</strong> envie-nos os códigos dos pratos, chávenas, canecas ou
@@ -403,11 +402,12 @@ export default function AngolaPortugueseWholesalePage() {
                 <li>
                   <strong>Carga consolidada (LCL) ou contentor (FCL):</strong> entregamos ao armazém do seu transitário
                   na China (Guangzhou / Shenzhen) para grupagem LCL ou carregamos contentor 20GP / 40HQ direto para o{" "}
-                  <strong>Porto de Luanda</strong> ou <strong>Porto do Lobito</strong>.
+                  <strong>Porto de Luanda</strong>, <strong>Porto do Lobito</strong>, <strong>Porto de Maputo</strong>{" "}
+                  ou <strong>Porto da Beira</strong> (Moçambique).
                 </li>
                 <li>
                   <strong>Documentação de exportação:</strong> emitimos fatura comercial e lista de embalagem detalhada
-                  para o seu despachante oficial em Angola.
+                  (SH 6911.10 / 6912.00) para o seu despachante oficial em Angola ou Moçambique.
                 </li>
               </ol>
             </div>

@@ -21,6 +21,7 @@ export const metadata: Metadata = {
     canonical: pagePath,
     languages: {
       ar: pagePath,
+      "ar-EG": "/ar/egypt-porcelain-plates-wholesale/",
     },
   },
   openGraph: {
@@ -206,11 +207,9 @@ export default function ArabicImportChinaWholesalePage() {
             <Link href={pagePath} aria-current="page">
               استيراد بالطن من الصين
             </Link>
+            <Link href="/ar/egypt-porcelain-plates-wholesale/">مصر وشمال أفريقيا</Link>
             <Link href="/mena/wholesale-crockery-dubai/" lang="en" dir="ltr">
               Dubai &amp; GCC (EN)
-            </Link>
-            <Link href="/stock/hot-sale-by-ton-carton/" lang="en" dir="ltr">
-              Ton Lots (EN)
             </Link>
           </nav>
           <a href="#quote" className={styles.navCta}>
