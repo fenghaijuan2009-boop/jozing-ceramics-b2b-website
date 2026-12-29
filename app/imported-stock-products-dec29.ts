@@ -1,5 +1,5 @@
 import type { StockLot } from "./page";
-import { productSlug } from "./product-utils";
+import { productSlug, whiteMixName } from "./product-utils";
 
 // JOZING model 2026122302, Alibaba 11000037361126. Both the selected
 // variation and the dimension photo state 10.8 in (27.5 cm).
@@ -10,7 +10,7 @@ const mixPath = "/products/white-mix-11000037703372";
 export const dec29StockProducts: StockLot[] = [
   {
     code: "JZ-A11000037703372-MIX",
-    name: "Wholesale White Ceramic Dinnerware by the Ton",
+    name: whiteMixName,
     type: "Mixed white ceramic plates, bowls, serving dishes and mugs",
     pack: "Mixed cartons, sold by the ton",
     stock: "1 ton",
@@ -22,14 +22,14 @@ export const dec29StockProducts: StockLot[] = [
     ],
     material: "Ceramic",
     colors: "White",
-    cartonQty: "60–70 pieces / carton",
+    cartonQty: "30–40 pieces / carton",
     image: mixPath + "/main-02.webp",
     gallery: [2, 1, 3, 4, 5, 6].map(n => mixPath + "/main-0" + n + ".webp"),
     specificationsOnly: true,
     specifications: [
       { label: "Minimum order", value: "1 ton" },
       { label: "Material", value: "White ceramic" },
-      { label: "Packing", value: "60–70 pieces per carton, depending on the mix" },
+      { label: "Packing", value: "30–40 pieces per carton, depending on the mix" },
       { label: "Carton", value: "50 × 30 × 30 cm · 23–24 kg" },
       { label: "Origin", value: "Guangdong, China" },
       { label: "Shipping", value: "Freight quoted separately to your port" },

@@ -1,4 +1,8 @@
+export const whiteMixName = "White Porcelain Hotel Restaurant Crockery Bulk by Ton Large Size Mixed Ceramic Plates Bowls Cups Wholesale Stock";
+
 export function productSlug(name: string) {
+  // Retain the separate white mix listing URL after the title change.
+  if (name === whiteMixName) return "wholesale-white-ceramic-dinnerware-by-the-ton";
   // Keep inbound links to the two ton lots when changing their display names.
   if (name === "Mixed White Ceramic Plates, Bowls and Dishes by the Ton") return "factory-direct-white-ceramic-plates-bowls-dishes-mix-packaging";
   if (name === "14–20 Inch White Porcelain Serving Platters by the Ton") return "factory-direct-large-14-20-inch-porcelain-white-serving-platters-stocked-sell-by-ton";

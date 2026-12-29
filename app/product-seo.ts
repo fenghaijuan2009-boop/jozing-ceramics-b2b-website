@@ -1,5 +1,7 @@
+import { whiteMixName } from "./product-utils";
+
 export const productSeoTitles: Record<string, string> = {
-  "JZ-A11000037703372-MIX": "Wholesale White Ceramic Dinnerware by the Ton | JOZING",
+  "JZ-A11000037703372-MIX": whiteMixName,
   "JZ-A11000037361126": "10.8-Inch Red Porcelain Dinner Plates Wholesale | JOZING",
   "JZ-A11000038535422": "Pink Lotus Porcelain Soup Spoons Wholesale | 288 per Carton",
   "JZ-A1601730386649": "Wholesale Round-Belly Porcelain Coffee Mugs | 400–450 mL",
