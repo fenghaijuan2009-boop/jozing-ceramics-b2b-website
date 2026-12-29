@@ -1,4 +1,5 @@
 export const productSeoTitles: Record<string, string> = {
+  "JZ-A11000037703372-MIX": "Wholesale White Ceramic Dinnerware by the Ton | JOZING",
   "JZ-A11000037361126": "10.8-Inch Red Porcelain Dinner Plates Wholesale | JOZING",
   "JZ-A11000038535422": "Pink Lotus Porcelain Soup Spoons Wholesale | 288 per Carton",
   "JZ-A1601730386649": "Wholesale Round-Belly Porcelain Coffee Mugs | 400–450 mL",
@@ -101,6 +102,7 @@ export const productSeoTitlesBySlug: Record<string, string> = {
 };
 
 export const buyingSummaries: Record<string, string> = {
+  "JZ-A11000037703372-MIX": "Mixed clearance lots of large white plates, bowls, mugs and serving dishes. Order from 1 ton. Ask for current carton photos and a packing list to confirm the mix.",
   "JZ-A11000037361126": "Order glossy red porcelain dinner plates for weddings, hotel banquets and holiday events. The 27.5 cm plate costs US$0.60 each, with a 200-piece minimum.",
   "STOCK · 15": "Mixed white ceramic plates, bowls and dishes start at one metric ton. The mix varies by lot. Request dated photos and a count by shape before ordering.",
   "JZ-A1601682686265": "Cute ceramic soup and cereal bowls with fruit and cartoon patterns. Each bowl is 15 cm across and 20 cm including the handle. Listed at $0.82/pc (520–4,999 pcs) down to $0.76/pc at 10,000+ pieces.",
@@ -197,6 +199,7 @@ export const buyingSummaries: Record<string, string> = {
 };
 
 export const productSeoDescriptions: Record<string, string> = {
+  "JZ-A11000037703372-MIX": "Buy mixed white ceramic plates, bowls, mugs and serving dishes by the ton. MOQ 1 ton. US$300.80 per ton for 28+ tons. Watch the carton video.",
   ...buyingSummaries,
   "JZ-A11000037361126": "Source 10.8-inch glossy red porcelain dinner plates for weddings, banquets and Christmas dining. US$0.60 per plate, MOQ 200. Request a wholesale quote from JOZING.",
   "JZ-A1601682686265": "Wholesale cute ceramic soup & cereal bowls with handles in fruit & cartoon patterns (15 cm bowl, 20 cm with handle). $0.82/pc at 520+ pcs; $0.76 at 10,000+.",

@@ -4,7 +4,37 @@ import { productSlug } from "./product-utils";
 // JOZING model 2026122302, Alibaba 11000037361126. Both the selected
 // variation and the dimension photo state 10.8 in (27.5 cm).
 const directory = "/products/import-11000037361126";
+// This separate catalogue offer has its own gallery, quotation key and permalink.
+// The earlier listing from the same source retains its original prices and media.
+const mixPath = "/products/white-mix-11000037703372";
 export const dec29StockProducts: StockLot[] = [
+  {
+    code: "JZ-A11000037703372-MIX",
+    name: "Wholesale White Ceramic Dinnerware by the Ton",
+    type: "Mixed white ceramic plates, bowls, serving dishes and mugs",
+    pack: "Mixed cartons, sold by the ton",
+    stock: "1 ton",
+    priceLabel: "Price / ton",
+    tiers: [
+      { price: "$330.80", quantity: "1–4 tons" },
+      { price: "$315.80", quantity: "5–27 tons" },
+      { price: "$300.80", quantity: "≥28 tons" },
+    ],
+    material: "Ceramic",
+    colors: "White",
+    cartonQty: "60–70 pieces / carton",
+    image: mixPath + "/main-02.webp",
+    gallery: [2, 1, 3, 4, 5, 6].map(n => mixPath + "/main-0" + n + ".webp"),
+    specificationsOnly: true,
+    specifications: [
+      { label: "Minimum order", value: "1 ton" },
+      { label: "Material", value: "White ceramic" },
+      { label: "Packing", value: "60–70 pieces per carton, depending on the mix" },
+      { label: "Carton", value: "50 × 30 × 30 cm · 23–24 kg" },
+      { label: "Origin", value: "Guangdong, China" },
+      { label: "Shipping", value: "Freight quoted separately to your port" },
+    ],
+  },
   {
     code: "JZ-A11000037361126",
     name: "Wholesale 10.8-Inch Glossy Red Porcelain Dinner Plates",
@@ -43,6 +73,8 @@ export const dec29StockProducts: StockLot[] = [
 export const dec29StockPaths = new Set([
   "/stock/",
   "/stock/ceramic-plates/",
+  "/stock/hot-sale-by-ton-carton/",
+  "/stock/dinner-set-tableware/",
   "/stock/catalog/",
   ...dec29StockProducts.map(item => "/products/" + productSlug(item.name) + "/"),
 ]);

@@ -15,6 +15,13 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.product-film-local video {
+  display: block;
+  grid-row: 2;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
 .product-film iframe {
   display: block;
   width: 100%;

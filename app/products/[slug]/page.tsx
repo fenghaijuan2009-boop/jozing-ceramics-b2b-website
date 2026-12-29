@@ -60,8 +60,10 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     thumbnailUrl: `${origin}${images[0]}`,
     uploadDate: video.uploadDate,
     duration: video.duration,
-    embedUrl: `https://www.youtube-nocookie.com/embed/${video.youtubeId}`,
-    url: `https://www.youtube.com/watch?v=${video.youtubeId}`,
+    ...(video.src ? { contentUrl: `${origin}${video.src}`, url, description: buyingSummaries[product.code] ?? product.type } : {
+      embedUrl: `https://www.youtube-nocookie.com/embed/${video.youtubeId}`,
+      url: `https://www.youtube.com/watch?v=${video.youtubeId}`,
+    }),
   };
   const breadcrumbName = product.code === "JZ-A1601694009977" ? "White Hotel Dinnerware by the Ton" : undefined;
   const inquiryUrl = `/contact/?product=${encodeURIComponent(`${product.code} - ${product.name}`)}&productUrl=${encodeURIComponent(url)}${isOem ? "&purchaseType=OEM%20%2F%20ODM" : ""}`;
@@ -90,8 +92,10 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const buyingSummary = buyingSummaries[product.code];
   const productSchema = { "@context": "https://schema.org", "@type": "Product", "@id": `${url}#product`, name: product.name, sku: product.code.startsWith("STOCK · ") ? undefined : product.code, url, image: images.map((image) => `${origin}${image}`), description: buyingSummary ?? `${product.type}. ${product.pack}. Starting MOQ: ${product.stock}.`, additionalProperty: [{ "@type": "PropertyValue", name: "Product reference", value: product.code }, { "@type": "PropertyValue", name: "Starting MOQ", value: product.stock }, { "@type": "PropertyValue", name: "Pricing basis", value: product.priceLabel ?? product.pack }], category: "Ceramic Tableware", material: product.material, color: product.colors, size: product.size ?? product.capacity, brand: { "@type": "Brand", name: "JOZING" }, offers: offers.length ? offers : undefined };
   const breadcrumbSchema = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${origin}/` }, { "@type": "ListItem", position: 2, name: categoryName, item: `${origin}${categoryUrl}` }, { "@type": "ListItem", position: 3, name: breadcrumbName ?? product.name, item: url }] };
+  // Separate offers from one source are not alternative products.
+  const family = (code: string) => code.replace(/-MIX$/, "");
   const relatedProducts = allProducts
-    .filter(item => item.code !== product.code && oemProductCodes.includes(item.code) === isOem)
+    .filter(item => family(item.code) !== family(product.code) && oemProductCodes.includes(item.code) === isOem)
     .map(item => ({
       product: item,
       relevance: productCategories.reduce((score, category) => {
@@ -109,7 +113,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     {videoSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />}
     <section className="product-detail shell" data-product-code={product.code} data-product-name={product.name} data-product-category={categoryName}>
       <div className="product-detail-media">
-        <ProductGallery key={product.code} images={images} productName={product.name} videoId={video?.youtubeId} />
+        <ProductGallery key={product.code} images={images} productName={product.name} videoId={video?.youtubeId} videoSrc={video?.src} />
       </div>
       <div className="product-detail-copy">
         <nav className="breadcrumbs"><Link href="/">Home</Link><span>/</span><a href={categoryUrl}>{categoryName}</a><span>/</span><b>{breadcrumbName ?? product.code}</b></nav>

@@ -9,6 +9,7 @@ type ProductGalleryProps = {
   images: string[];
   productName: string;
   videoId?: string;
+  videoSrc?: string;
 };
 
 function PlayIcon() {
@@ -17,14 +18,20 @@ function PlayIcon() {
   </svg>;
 }
 
-export function ProductGallery({ images, productName, videoId }: ProductGalleryProps) {
+export function ProductGallery({ images, productName, videoId, videoSrc }: ProductGalleryProps) {
   const [active, setActive] = useState<number | "video">(0);
   const playing = active === "video";
-  const watchUrl = videoId && `https://www.youtube.com/watch?v=${videoId}`;
+  const watchUrl = videoSrc ?? (videoId && `https://www.youtube.com/watch?v=${videoId}`);
 
   return <div className="product-gallery">
     <div className="product-gallery-main">
-      {playing ? (
+      {playing && videoSrc ? (
+        <div className="product-film product-film-local">
+          <video src={videoSrc} aria-label={`Product video: ${productName}`} controls playsInline autoPlay preload="none" poster={images[0]}>
+            <a href={videoSrc}>Open product video</a>
+          </video>
+        </div>
+      ) : playing ? (
         <div className="product-film">
           <a href={watchUrl} target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
           <iframe
@@ -36,19 +43,19 @@ export function ProductGallery({ images, productName, videoId }: ProductGalleryP
           />
         </div>
       ) : (
-        <Image src={images[active]} alt={`${productName} product view`} width={960} height={960} loading="eager" fetchPriority="high" />
+        <Image src={images[active]} alt={videoSrc ? `${productName}, view ${active + 1} of ${images.length}` : `${productName} product view`} width={960} height={960} loading="eager" fetchPriority="high" />
       )}
-      {videoId && (playing || active === 0) && <button type="button"
+      {watchUrl && (playing || active === 0) && <button type="button"
         className={playing ? "product-film-toggle" : "product-film-play"}
         aria-label={playing ? "Back to photos" : `Play video of ${productName}`}
         onClick={() => setActive(playing ? 0 : "video")}>
         {playing ? "← Back to photos" : <PlayIcon />}
       </button>}
-      {videoId && <noscript><a href={watchUrl}>Watch on YouTube</a></noscript>}
+      {watchUrl && <noscript><a href={watchUrl}>{videoSrc ? "Watch product video" : "Watch on YouTube"}</a></noscript>}
     </div>
     {images.length > 1 ? <div className="product-gallery-thumbs" role="group" aria-label="Product gallery">
       {images.map((image, index) => {
-        const cover = index === 0 && Boolean(videoId);
+        const cover = index === 0 && Boolean(watchUrl);
         const selected = active === index || (cover && playing);
         return <button key={image} type="button"
           className={`${cover ? "product-film-thumb" : ""}${selected ? " active" : ""}`}
