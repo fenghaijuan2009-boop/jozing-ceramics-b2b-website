@@ -1,13 +1,13 @@
 import { company, companyHistory, companyFacility, companySameAs } from "../lib/company";
 import { InquiryTracking } from "./inquiry-tracking";
 import type { Metadata } from "next";
-import { Cormorant_Garamond, DM_Sans } from "next/font/google";
+import { DM_Sans } from "next/font/google";
 import "./globals.css";
+import "./fonts/cormorant-garamond/fonts.css";
 import { SiteAnalytics } from "./site-analytics";
 import { QuoteListDrawer } from "./quote-list";
 
 const sans = DM_Sans({ display: "optional", preload: false, variable: "--font-sans", subsets: ["latin"] });
-const serif = Cormorant_Garamond({ display: "optional", preload: false, variable: "--font-serif", subsets: ["latin"], weight: ["500", "600"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.jozing.com"),
@@ -87,5 +87,5 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     publisher: { "@id": "https://www.jozing.com/#organization" },
     inLanguage: "en",
   };
-  return <html lang="en"><head><link rel="alternate" type="text/plain" href="/llms.txt" title="JOZING Ceramics LLMs Summary" /><link rel="alternate" type="text/plain" href="/llms-full.txt" title="JOZING Ceramics Full Procurement Reference" /><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(organization)}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(website)}}/></head><body className={`${sans.variable} ${serif.variable}`}>{children}<QuoteListDrawer /><InquiryTracking />{analyticsId && /^G-[A-Z0-9]+$/.test(analyticsId) ? <SiteAnalytics measurementId={analyticsId} /> : null}</body></html>;
+  return <html lang="en"><head><link rel="alternate" type="text/plain" href="/llms.txt" title="JOZING Ceramics LLMs Summary" /><link rel="alternate" type="text/plain" href="/llms-full.txt" title="JOZING Ceramics Full Procurement Reference" /><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(organization)}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(website)}}/></head><body className={`${sans.variable} jozing-serif`}>{children}<QuoteListDrawer /><InquiryTracking />{analyticsId && /^G-[A-Z0-9]+$/.test(analyticsId) ? <SiteAnalytics measurementId={analyticsId} /> : null}</body></html>;
 }
