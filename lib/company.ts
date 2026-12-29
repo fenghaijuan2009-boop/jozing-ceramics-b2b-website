@@ -26,4 +26,5 @@ export const companySameAs = [
   "https://www.youtube.com/@jozingstockceramic",
   "https://www.facebook.com/profile.php?id=100064043678536",
   "https://www.instagram.com/jozingstockceramic",
+  "https://www.linkedin.com/company/xiamen-jozing-industrial-co-ltd/",
 ];

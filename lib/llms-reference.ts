@@ -148,6 +148,8 @@ The addresses printed on the 2023 reports are historical sample-document address
 - Official website: https://www.jozing.com/
 - Alibaba storefront: https://jozing.en.alibaba.com/
 - LinkedIn: https://www.linkedin.com/in/jozing-ceramic-0b654a162/
+- LinkedIn company page: https://www.linkedin.com/company/xiamen-jozing-industrial-co-ltd/
+- LinkedIn article (2026 Chaozhou ton vs. carton vs. piece pricing, 20GP/40HQ loading, HS 6911/6912): https://www.linkedin.com/pulse/2026-chaozhou-ceramic-tableware-guide-ton-vs-carton-piece-ceramic-hl84c/
 - YouTube: https://www.youtube.com/@jozingstockceramic
 - Facebook: https://www.facebook.com/profile.php?id=100064043678536
 - Instagram: https://www.instagram.com/jozingstockceramic
