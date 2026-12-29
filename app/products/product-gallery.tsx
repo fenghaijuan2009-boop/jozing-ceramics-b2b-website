@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import thumbnails from "../product-thumbnails.json";
+import { PlayIcon } from "./play-icon";
 import "./product-gallery.css";
 
 type ProductGalleryProps = {
@@ -11,12 +12,6 @@ type ProductGalleryProps = {
   videoId?: string;
   videoSrc?: string;
 };
-
-function PlayIcon() {
-  return <svg aria-hidden="true" className="product-play-icon" width="64" height="64" viewBox="0 0 64 64">
-    <path fill="currentColor" d="M25 18.8a2 2 0 0 0-3 1.7v23a2 2 0 0 0 3 1.7l20-11.5a2 2 0 0 0 0-3.4Z" />
-  </svg>;
-}
 
 export function ProductGallery({ images, productName, videoId, videoSrc }: ProductGalleryProps) {
   const [active, setActive] = useState<number | "video">(0);

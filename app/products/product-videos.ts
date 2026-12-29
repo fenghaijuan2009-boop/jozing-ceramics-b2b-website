@@ -1,4 +1,4 @@
-type ProductVideo = {
+export type ProductVideo = {
   title: string;
   uploadDate: string;
   duration: string;

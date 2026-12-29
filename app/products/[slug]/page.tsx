@@ -1,3 +1,4 @@
+import { ProductVideoButton } from "../product-video-button";
 import type { Metadata } from "next";
 import { ListingUpdate } from "../../listing-update";
 import { OrderExample } from "../order-example";
@@ -178,7 +179,10 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     <section className="related-products shell" aria-labelledby="related-products-title">
       <div className="related-products-head"><div><p className="eyebrow">KEEP EXPLORING</p><h2 id="related-products-title">More {categoryName.toLowerCase()} products</h2></div><Link href={categoryUrl}>View all {categoryName} →</Link></div>
       <div className="related-products-grid">{relatedProducts.map((item) => <article key={item.code}>
-        <Link className="related-products-image" href={`/products/${productSlug(item.name)}/`}><Image src={item.image} alt={item.name} width={600} height={600} sizes="(max-width: 620px) 100vw, (max-width: 900px) 50vw, 33vw" /></Link>
+        <div className="related-product-media">
+          <Link className="related-products-image" href={`/products/${productSlug(item.name)}/`}><Image src={item.image} alt={item.name} width={600} height={600} sizes="(max-width: 620px) 100vw, (max-width: 900px) 50vw, 33vw" /></Link>
+          <ProductVideoButton code={item.code} name={item.name} href={`/products/${productSlug(item.name)}/`} />
+        </div>
         <div><small>{item.code}</small><h3><Link href={`/products/${productSlug(item.name)}/`}>{item.name}</Link></h3></div>
       </article>)}</div>
     </section>

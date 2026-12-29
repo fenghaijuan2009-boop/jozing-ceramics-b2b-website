@@ -1,3 +1,4 @@
+import { ProductVideoButton } from "../products/product-video-button";
 import { ListingUpdate } from "../listing-update";
 import Image from "next/image";
 import type { StockLot } from "../page";
@@ -46,10 +47,13 @@ export function PriceShortlist({ title, intro, category, products, count }: Prop
           purchaseType: "Ready stock", source: "/stock/" + category + "/",
         });
         return <article key={product.code} className={styles.card}>
-          <a className={styles.product} href={href}>
-            <Image unoptimized loading="eager" src={image?.["360"] ?? product.image} alt="" width={90} height={90} fetchPriority={index === 0 ? "high" : "auto"} />
-            <span><small>{product.code}</small><strong>{label}</strong></span>
-          </a>
+          <div className={styles.product}>
+            <div className={styles.photo}>
+              <a href={href} aria-label={label}><Image unoptimized loading="eager" src={image?.["360"] ?? product.image} alt="" width={90} height={90} fetchPriority={index === 0 ? "high" : "auto"} /></a>
+              <ProductVideoButton code={product.code} name={product.name} href={href} />
+            </div>
+            <a href={href}><small>{product.code}</small><strong>{label}</strong></a>
+          </div>
           {tier && <p className={styles.price}>
             <span>{unitLabel.startsWith("From") && "From "}<b>{tier.price}</b> / {unit}</span>
             <span>{tier.quantity}</span>

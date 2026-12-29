@@ -1532,10 +1532,11 @@ const showcaseSlides = [
   if (href) return { ...slide, href };
   const item = stockLots.find(product => product.code === code);
   if (!item) throw new Error("Unknown home showcase product " + code);
-  return { ...slide, href: "/products/" + productSlug(item.name) + "/" };
+  return { ...slide, code: item.code, href: "/products/" + productSlug(item.name) + "/" };
 });
 
 const featuredCodes = [
+  "JZ-A11000037703372-MIX", "JZ-A11000037361126",
   "JZ-A11000036308030", "JZ-A1601655571782", "JZ-A1601732826384",
   "JZ-A1601757506179", "JZ-A1601682648513", "JZ-A1601695480425",
   "JZ-A1601764290018", "STOCK · 09", "STOCK · 10",

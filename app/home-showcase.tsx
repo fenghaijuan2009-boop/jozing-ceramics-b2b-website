@@ -2,9 +2,10 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { ProductVideoButton } from "./products/product-video-button";
 import styles from "./home-showcase.module.css";
 
-type Slide = { name: string; image: string; href: string; alt: string };
+type Slide = { code?: string; name: string; image: string; href: string; alt: string };
 
 function Arrow({ direction = "right" }: { direction?: "left" | "right" | "up" }) {
   const angle = direction === "left" ? 180 : direction === "up" ? -45 : 0;
@@ -46,7 +47,8 @@ export function HomeShowcase({ slides }: { slides: Slide[] }) {
   const [visible, setVisible] = useState(false);
   const section = useRef<HTMLElement>(null);
   const touch = useRef<{ x: number; y: number } | null>(null);
-  const playing = visible && !paused;
+  const [videoOpen, setVideoOpen] = useState(false);
+  const playing = visible && !paused && !videoOpen;
   const current = slides[index];
 
   useEffect(() => {
@@ -79,12 +81,12 @@ export function HomeShowcase({ slides }: { slides: Slide[] }) {
     touch.current = null;
     if (!start) return;
     const dx = end.clientX - start.x;
-    if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(end.clientY - start.y) * 1.4) move(dx < 0 ? 1 : -1);
+    if (!videoOpen && Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(end.clientY - start.y) * 1.4) move(dx < 0 ? 1 : -1);
   }
 
   return <section ref={section} className={styles.hero} id="top" data-in-view={visible} aria-labelledby="home-title" aria-roledescription="carousel"
     onKeyDown={event => {
-      if (event.altKey || event.ctrlKey || event.metaKey) return;
+      if (videoOpen || event.altKey || event.ctrlKey || event.metaKey) return;
       if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
         event.preventDefault();
         move(event.key === "ArrowRight" ? 1 : -1);
@@ -115,6 +117,8 @@ export function HomeShowcase({ slides }: { slides: Slide[] }) {
         <Link href={current.href} aria-label={`${current.href.startsWith("/contact/") ? "Request a quote for" : "See product photos and details for"} ${current.alt}`} prefetch={false}>
           {slides.map((slide, i) => <Film key={slide.image} slide={slide} first={i === 0} active={index === i} playing={playing} />)}
         </Link>
+        {current.code && <ProductVideoButton key={current.code} code={current.code}
+          name={current.name} href={current.href} onPlayingChange={setVideoOpen} />}
       </div>
       <div className={styles.controls}>
         <div className={styles.picker} role="group" aria-label="Choose a product">
