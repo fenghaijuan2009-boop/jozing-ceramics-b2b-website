@@ -30,6 +30,30 @@ try {
   let result = await receiveInquiry(request());
   assert.equal(result.status, 201); assert.deepEqual(await result.json(), { saved: true, reference: base.reference });
   assert.equal(result.headers.get('Cache-Control'), 'no-store');
+  const visit = { provider: 'chatgpt', signal: 'ai_tag', landing: 'stock' };
+  const genuine = { ...base, product: 'White ceramic plates', country: 'Kenya', quantity: '1 ton',
+    measurementConsent: true, visit: { ...visit, query: 'untrusted' } };
+  assert.deepEqual(validateInquiry(genuine).visit, visit);
+  assert.equal(validateInquiry({ ...genuine, measurementConsent: false }).visit, undefined);
+  assert.equal(validateInquiry({ ...genuine, message: 'Test only' }).visit, undefined);
+  assert.equal(validateInquiry({ ...genuine, visit: { ...visit, provider: 'raw@example.com' } }).visit, undefined);
+  let previousFingerprint;
+  const mockSave = globalThis.fetch;
+  globalThis.fetch = async (_url, {body}) => {
+    const record = JSON.parse(JSON.parse(body)[9]);
+    if (previousFingerprint) {
+      assert.equal(record.fingerprint, previousFingerprint);
+      assert.equal(record.visit, undefined);
+      return Response.json({ result: 'duplicate' });
+    }
+    assert.deepEqual(record.visit, visit);
+    assert(!JSON.stringify(record).includes('untrusted'));
+    previousFingerprint = record.fingerprint;
+    return Response.json({ result: 'saved' });
+  };
+  assert.equal((await receiveInquiry(request(genuine))).status, 201);
+  assert.equal((await receiveInquiry(request({ ...genuine, measurementConsent: false }))).status, 200);
+  globalThis.fetch = mockSave;
   const before = calls;
   for (const invalid of [{ email: '' }, { email: 'invalid' }, { consent: false }, { website: 'spam' }, { country: '' }, { quantity: '' }, { purchaseType: 'injected' }, { reference: '../../private' }, { product: 'x'.repeat(241) }]) {
     assert.equal((await receiveInquiry(request({ ...base, ...invalid }))).status, 400);

@@ -1,3 +1,4 @@
+import { CountryExamples, east, marketFaqs } from "../country-examples";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -7,9 +8,9 @@ import styles from "../../es/es-landing.module.css";
 import { InquiryForm } from "../../inquiry-form";
 
 const pagePath = "/africa/east-africa-kenya-tanzania-crockery/";
-const pageTitle = "Wholesale Crockery Kenya, Tanzania & East Africa | JOZING";
+const pageTitle = "Wholesale Crockery from China to Kenya & Tanzania | JOZING";
 const pageDescription =
-  "Direct China wholesale crockery, ceramic plates & ton stocklots for Kenya (Mombasa), Tanzania (Dar es Salaam), Uganda, Rwanda & Ethiopia. KEBS/TBS PVoC.";
+  "Compare ceramic stocklots by the ton from China to Mombasa and Dar es Salaam. Check goods costs, packing details and FOB or CIF quote options.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hello%20JOZING%2C%20I%20am%20importing%20wholesale%20crockery%20to%20East%20Africa%20(page%20africa%2Feast-africa-kenya-tanzania-crockery).%20Country%20%2F%20Port%20(Mombasa%20%2F%20Dar%20es%20Salaam%20%2F%20Djibouti)%3A%20___%20%2F%20Product%20code%3A%20___%20%2F%20Quantity%3A%20___";
@@ -53,7 +54,7 @@ const tonRows: Row[] = [
   {
     slug: "factory-direct-white-ceramic-plates-bowls-dishes-mix-packaging",
     label: "White Assorted Ceramic Plates, Bowls & Dishes",
-    cells: ["Mixed white tableware", "$258 · $242 · $228 / ton", "1–9 · 10–27 · ≥28 tons", "Lowest unit cost for Kamukunji & Kariakoo"],
+    cells: ["Mixed white tableware", "$258 · $242 · $228 / ton", "1–9 · 10–27 · ≥28 tons", "Mixed resale lots for Kamukunji & Kariakoo"],
   },
   {
     slug: "large-white-ceramic-dinnerware-mixed-stock-by-the-ton",
@@ -134,6 +135,7 @@ const mugRows: Row[] = [
 ];
 
 const faqs = [
+  ...marketFaqs(east),
   {
     q: "How do importers ship wholesale ceramic plates and crockery from China to Kenya and Tanzania?",
     a: "Choose ready-stock SKUs (from 200 pieces per design, 6 cartons of 60 mugs, or 1+ metric ton for mixed stocklots), review our dated stock photos and itemized packing list (carton counts, gross weight and CBM), and either deliver cartons to your East African LCL consolidator in Guangzhou/Yiwu or load a 20GP/40HQ container direct to the Port of Mombasa (Kenya) or Port of Dar es Salaam (Tanzania).",
@@ -287,15 +289,9 @@ export default function EastAfricaWholesaleCrockeryPage() {
       <section className={styles.hero}>
         <div>
           <p className={styles.eyebrow}>CHINA TO EAST AFRICA · KENYA · TANZANIA · UGANDA · RWANDA · ETHIOPIA · ZAMBIA</p>
-          <h1>Wholesale Crockery, Bulk Ceramic Plates &amp; Hotel Porcelain for Kenya, Tanzania &amp; East Africa</h1>
+          <h1>Wholesale Crockery from China to Kenya &amp; Tanzania</h1>
           <p className={styles.badges}>Stocklots from $228/ton at 28+ tons · Plates from $0.17/pc · 60-Mug Cartons from $12.70 at 1,000+ ctns</p>
-          <p>
-            JOZING Ceramics ({company.legalName}, ceramic experience since 2003) supplies ready-stock{" "}
-            <strong>wholesale crockery</strong>, <strong>bulk ceramic dinner plates</strong>,{" "}
-            <strong>white hotel porcelain</strong>, tea sets and ton-priced clearance stocklots directly from our 6,000
-            m² Chaozhou warehouse for East African wholesalers, supermarket chains, catering suppliers and safari/hotel
-            distributors.
-          </p>
+          <p>From our Chaozhou warehouse, JOZING supplies ceramic plates, bowls and hotel porcelain by the piece or metric ton. Compare a one-ton mix for Mombasa with a two-ton lot for Dar es Salaam, then request current packing details and freight.</p>
           <p>
             Serving container and LCL buyers across <strong>Nairobi (Kamukunji &amp; Eastleigh), Mombasa, Dar es Salaam
             (Kariakoo), Arusha, Kampala, Kigali, Addis Ababa (Merkato) and Lusaka</strong>.
@@ -312,9 +308,7 @@ export default function EastAfricaWholesaleCrockeryPage() {
             </a>
           </div>
           <p className={styles.heroCaption}>
-            Swahili buyer terms covered: <em>sahani za kauri jumla</em> (wholesale ceramic plates),{" "}
-            <em>vyombo vya hoteli jumla</em> (hotel crockery wholesale), <em>vikombe vya kahawa jumla</em> (bulk coffee
-            mugs). Strictly B2B wholesale.
+            <span lang="sw">Kwa bei ya jumla, taja bidhaa, kiasi na bandari ya Mombasa au Dar es Salaam.</span>
           </p>
         </div>
         <div className={styles.heroMedia}>
@@ -332,11 +326,13 @@ export default function EastAfricaWholesaleCrockeryPage() {
         </div>
       </section>
 
+      <CountryExamples markets={east} />
+
       <section className={styles.section}>
         <h2>1. Ceramic Stocklots by the Ton (For Mombasa, Dar es Salaam &amp; Djibouti Containers)</h2>
         <p>
           Built for volume wholesalers supplying Nairobi Kamukunji, Dar es Salaam Kariakoo, Kampala, Kigali and Addis
-          Ababa Merkato who want the lowest factory goods cost per plate or bowl in a 20GP or 40HQ container.
+          Ababa Merkato. Compare the cost per usable plate or bowl before choosing a container size.
         </p>
         <p className={styles.disclaimer}>
           Published USD warehouse reference prices; Incoterm (FOB China, delivery to your Guangzhou/Yiwu LCL agent, or

@@ -86,3 +86,35 @@ export function buildInquiry(data: Record<string, string>, reference: string, so
     data.message && "Additional requirements: " + data.message,
   ].filter(Boolean).join("\n");
 }
+
+export const sourceGroups = ["plates", "dinnerware", "mugs", "oem", "product", "stock", "home", "content", "other"] as const;
+const aiProviders = ["chatgpt", "gemini", "perplexity", "claude", "copilot", "deepseek", "grok"] as const;
+const providersBySignal = {
+  ai_tag: aiProviders,
+  ai_referrer: aiProviders,
+  campaign: ["linkedin", "youtube", "facebook", "alibaba", "made_in_china", "google"],
+  ad_link: ["google"],
+  referrer: ["google", "bing", "yahoo", "brave", "duckduckgo", "facebook", "linkedin", "youtube", "instagram", "other_referral"],
+  none: ["unattributed"],
+} as const;
+export type VisitSource = {
+  signal: keyof typeof providersBySignal;
+  provider: (typeof providersBySignal)[keyof typeof providersBySignal][number];
+  landing: string;
+};
+export function validateVisitSource(raw: unknown): VisitSource | undefined {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return;
+  const { signal, provider, landing } = raw as VisitSource;
+  if (typeof signal !== "string" || !Object.hasOwn(providersBySignal, signal)) return;
+  if (!(providersBySignal[signal] as readonly string[]).includes(provider) || !sourceGroups.some(group => group === landing)) return;
+  return { provider, signal, landing };
+}
+export function isTestBrief(data: Record<string, string>) {
+  return Object.values(data).some(value => /\btest[\s_-]*only\b/i.test(value));
+}
+export function inquirySource(params: URLSearchParams, path: string, referrer: string) {
+  const current = safeSourcePath(path);
+  return safeSourcePath(params.get("source")) ??
+    (current === "/contact/" ? safeSourcePath(params.get("productUrl")) ?? safeSourcePath(referrer) : null) ??
+    current ?? safeSourcePath(referrer) ?? "/contact/";
+}

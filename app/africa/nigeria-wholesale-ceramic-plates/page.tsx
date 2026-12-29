@@ -1,3 +1,4 @@
+import { CountryExamples, west, marketFaqs } from "../country-examples";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -7,9 +8,9 @@ import styles from "../../es/es-landing.module.css";
 import { InquiryForm } from "../../inquiry-form";
 
 const pagePath = "/africa/nigeria-wholesale-ceramic-plates/";
-const pageTitle = "Wholesale Ceramic Plates Nigeria & Ghana | JOZING";
+const pageTitle = "Wholesale Ceramic Plates to Nigeria & Ghana | JOZING";
 const pageDescription =
-  "Import ceramic plates, dinner sets, bulk coffee mugs & ton stocklots from China to Lagos (Apapa/Tin Can), Onitsha & Tema Ghana. HS 6911/6912 & SONCAP.";
+  "Compare ceramic plates by the ton for Lagos and coffee mugs by the carton for Tema. Check price tiers and request a packing list or port quote from China.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hello%20JOZING%2C%20I%20am%20importing%20ceramic%20plates%20and%20crockery%20to%20Nigeria%20(page%20africa%2Fnigeria-wholesale-ceramic-plates).%20City%20%2F%20Port%20(Lagos%20%2F%20Onitsha%20%2F%20Tema)%3A%20___%20%2F%20Product%20code%3A%20___%20%2F%20Quantity%3A%20___";
@@ -82,7 +83,7 @@ const bulkTonMugRows: Row[] = [
   {
     slug: "factory-direct-white-ceramic-plates-bowls-dishes-mix-packaging",
     label: "White Assorted Ceramic Plates, Bowls & Platters (By Ton)",
-    cells: ["$258 · $242 · $228 / ton", "1–9 · 10–27 · ≥28 tons", "Lowest per-piece cost for container buyers"],
+    cells: ["$258 · $242 · $228 / ton", "1–9 · 10–27 · ≥28 tons", "Mixed lots for container buyers"],
   },
   {
     slug: "wholesale-colorful-porcelain-mix-mugs-bowls-plates-by-the-ton",
@@ -107,6 +108,7 @@ const bulkTonMugRows: Row[] = [
 ];
 
 const faqs = [
+  ...marketFaqs(west),
   {
     q: "How to import ceramic plates and crockery from China to Nigeria?",
     a: "Choose your ready-stock SKUs or ton-priced stocklots, confirm available stock and the packing list (carton counts, gross weight and CBM), and decide between delivering cartons to your Nigerian LCL shipping agent in Guangzhou/Shenzhen or loading a 20GP / 40HQ container direct to Apapa or Tin Can Island Port, Lagos.",
@@ -252,16 +254,9 @@ export default function NigeriaWholesaleCeramicPlatesPage() {
       <section className={styles.hero}>
         <div>
           <p className={styles.eyebrow}>DIRECT CHINA CERAMIC SUPPLIER → LAGOS · ONITSHA · ABUJA · ACCRA</p>
-          <h1>Wholesale Ceramic Plates, Bulk Mugs &amp; Stocklots from China to Nigeria &amp; Ghana</h1>
+          <h1>Wholesale Ceramic Plates from China to Nigeria &amp; Ghana</h1>
           <p className={styles.badges}>Plates from $0.17/pc · Stocklots from $228/ton at 28+ tons · LCL Guangzhou Agents or 20GP/40HQ</p>
-          <p>
-            Looking for <strong>wholesale ceramic plates</strong>, <strong>dinnerware sets</strong>,{" "}
-            <strong>dinner sets</strong>, <strong>crockery</strong>, <strong>coffee mugs</strong> or{" "}
-            <strong>how to import goods from China to Nigeria and Ghana</strong> directly from the source? JOZING
-            Ceramics ({company.legalName}) supplies published-price ready stock from our 6,000 m² Chaozhou warehouse
-            for distributors in Lagos (Idumota, Trade Fair Complex, Alaba), Onitsha, Abuja, Kano, Accra (Makola / Tema)
-            and Kumasi.
-          </p>
+          <p>JOZING supplies ceramic plates, stocklots and carton-packed mugs from Chaozhou. For Lagos, compare the same cargo at Apapa and Tin Can Island. For Accra or Kumasi, request delivery to Tema and price inland transport separately.</p>
           <div className={styles.heroActions}>
             <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer" className={styles.waButton}>
               WhatsApp Export Team ↗
@@ -281,6 +276,8 @@ export default function NigeriaWholesaleCeramicPlatesPage() {
           </p>
         </div>
       </section>
+
+      <CountryExamples markets={west} />
 
       <section className={styles.section}>
         <h2>Wholesale Ceramic Plates &amp; Dinnerware Sets (Published USD)</h2>
@@ -368,7 +365,7 @@ export default function NigeriaWholesaleCeramicPlatesPage() {
               </a>
             </p>
           </div>
-          <InquiryForm locale="en" initialProduct="Nigeria wholesale ceramic plates & stocklots" compact />
+          <InquiryForm locale="en" initialProduct="Nigeria or Ghana wholesale ceramic plates & stocklots" compact />
         </div>
       </section>
 

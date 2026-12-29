@@ -1,3 +1,4 @@
+import { CountryExamples, south, marketFaqs } from "../country-examples";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -7,9 +8,9 @@ import styles from "../../es/es-landing.module.css";
 import { InquiryForm } from "../../inquiry-form";
 
 const pagePath = "/africa/south-africa-wholesale-crockery/";
-const pageTitle = "Wholesale Crockery South Africa | Bulk Plates | JOZING";
+const pageTitle = "Wholesale Crockery South Africa | Durban & Cape Town | JOZING";
 const pageDescription =
-  "Import wholesale crockery, catering plates wholesale & dinner plates for sale in bulk from China to Durban & Cape Town. Stocklots by the ton for SA buyers.";
+  "Compare fixed-size catering plates and mixed ceramic stocklots from China. Estimate the goods cost and request freight to Durban or Cape Town.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hello%20JOZING%2C%20I%20am%20importing%20wholesale%20crockery%20to%20South%20Africa%20(page%20africa%2Fsouth-africa-wholesale-crockery).%20Port%20(Durban%20%2F%20Cape%20Town)%3A%20___%20%2F%20Product%20code%3A%20___%20%2F%20Quantity%3A%20___";
@@ -110,6 +111,7 @@ const stocklotRows: Row[] = [
 ];
 
 const faqs = [
+  ...marketFaqs(south),
   {
     q: "How do South African wholesalers import bulk crockery and catering plates from China?",
     a: "Select ready-stock plates, mugs or ton-priced stocklots, confirm the itemized packing list (carton dimensions, gross weight and CBM), and choose FOB China (using your South African freight forwarder) or CIF Durban / Cape Town. Your local clearing agent handles SARS customs clearance using our commercial invoice, packing list and bill of lading.",
@@ -255,15 +257,9 @@ export default function SouthAfricaWholesaleCrockeryPage() {
       <section className={styles.hero}>
         <div>
           <p className={styles.eyebrow}>CHINA TO SOUTH AFRICA · CASH &amp; CARRY · CATERING WHOLESALERS</p>
-          <h1>Wholesale Crockery, Catering Plates &amp; Bulk Dinner Plates for South Africa</h1>
+          <h1>Wholesale Crockery for South Africa from China</h1>
           <p className={styles.badges}>Stocklots from $228/ton at 28+ tons · Catering Plates from $0.17 · Durban &amp; Cape Town</p>
-          <p>
-            Skip middleman markups when sourcing <strong>catering plates wholesale</strong>,{" "}
-            <strong>catering crockery for sale</strong>, <strong>dinner plates for sale in bulk</strong>,{" "}
-            <strong>crockery sets</strong> and <strong>bulk coffee mugs</strong> for cash-and-carry discount chains,{" "}
-            <strong>crockery wholesalers in Durban, Johannesburg and Cape Town</strong>, and hospitality equipment
-            suppliers.
-          </p>
+          <p>For catering orders, compare matching plates by diameter and piece count. For discount stores, price mixed ceramic stocklots by the ton. Ask for the same packing list when comparing freight to Durban and Cape Town.</p>
           <p>
             JOZING Ceramics ({company.legalName}) supplies published-price ready stock directly from our 6,000 m²
             Chaozhou warehouse, serving buyers across South Africa, <strong>Namibia (Walvis Bay / Windhoek)</strong>,{" "}
@@ -289,6 +285,8 @@ export default function SouthAfricaWholesaleCrockeryPage() {
           </p>
         </div>
       </section>
+
+      <CountryExamples markets={south} />
 
       <section className={styles.section}>
         <h2>Catering Plates Wholesale &amp; Commercial White Crockery (USD)</h2>

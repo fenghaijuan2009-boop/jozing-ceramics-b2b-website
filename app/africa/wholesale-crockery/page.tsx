@@ -1,3 +1,4 @@
+import { PortLinks } from "../country-examples";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -381,6 +382,8 @@ export default function AfricaWholesaleCrockeryPage() {
           </p>
         </div>
       </section>
+
+      <PortLinks />
 
       <section className={styles.section} aria-labelledby="africa-regions">
         <h2 id="africa-regions">Choose Your African Sub-Region &amp; Local-Language B2B Hub</h2>

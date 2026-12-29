@@ -1,5 +1,5 @@
 import { createHash, createHmac } from "node:crypto";
-import { purchaseTypes, safeSourcePath, buildInquiry } from "../app/inquiry-utils";
+import { purchaseTypes, safeSourcePath, buildInquiry, validateVisitSource, isTestBrief } from "../app/inquiry-utils";
 
 const limits = { email: 160, country: 80, product: 240, quantity: 100, destination: 100, message: 1500 };
 const retentionSeconds = 365 * 86400;
@@ -25,7 +25,9 @@ export function validateInquiry(raw: unknown) {
   data.purchaseType = value.purchaseType as string;
   data.source = safeSourcePath(typeof value.source === "string" ? value.source : null) ?? "/contact/";
   data.productUrl = safeSourcePath(typeof value.productUrl === "string" ? value.productUrl : null) ?? "";
-  return { data, reference: value.reference };
+  // Do not include optional visit data in the idempotency fingerprint.
+  const visit = value.measurementConsent === true && !isTestBrief(data) ? validateVisitSource(value.visit) : undefined;
+  return { data, reference: value.reference, visit };
 }
 
 // One atomic operation: deduplicate, limit abuse, save, and index. No public read endpoint.
@@ -93,7 +95,7 @@ export async function receiveInquiry(request: Request) {
   const ip = request.headers.get("x-forwarded-for")?.split(",")[0].trim() ?? "unknown";
   const key = `inquiry:${reference}`;
   const now = Date.now();
-  const record = { reference, receivedAt: new Date(now).toISOString(), ...data, fingerprint, consent: true, status: "new", notification: "not_sent", retentionDays: 365 };
+  const record = { reference, receivedAt: new Date(now).toISOString(), ...data, ...(parsed.visit ? { visit: parsed.visit } : {}), fingerprint, consent: true, status: "new", notification: "not_sent", retentionDays: 365 };
   let saved: string;
   try {
     saved = await redis(["EVAL", saveScript, 5, key, `inquiry-rate:ip:${hash(ip)}`, `inquiry-rate:email:${hash(data.email.toLowerCase())}`, "inquiry-rate:daily", "inquiries:received", fingerprint, JSON.stringify(record), retentionSeconds, now, 5, 10, 100]);

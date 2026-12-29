@@ -1,0 +1,31 @@
+.wrap, .ports { width: min(calc(100% - 40px), 1152px); margin: 0 auto; }
+.ports { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; padding: 20px 0; border-block: 1px solid #ccd7cf; }
+.ports strong { width: 100%; font-size: 19px; }
+.ports a, .action { display: inline-flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 46px; padding: 10px 15px; border-radius: 9px; text-decoration: none; font-size: 14px; font-weight: 650; line-height: 1.4; }
+.ports a { background: #fff; border: 1px solid #c5d2ca; color: #17352b; }
+.ports a:hover, .ports a:focus-visible { border-color: currentColor; background: #ecf3ec; }
+.examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 20px; }
+.example { scroll-margin-top: 138px; display: flex; flex-direction: column; background: white; border: 1px solid #d7dfd8; border-radius: 18px; padding: clamp(18px, 2vw, 28px); min-width: 0; }
+.example:target { border-color: #39765b; }
+.example header p { margin: 0 0 3px; font-size: 12px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; color: #50765e; }
+.example h2 { margin: 0; font-size: clamp(25px, 3vw, 32px); line-height: 1.15; }
+.product { display: flex; gap: 14px; align-items: center; line-height: 1.4; margin: 20px 0; text-decoration: none; color: inherit; }
+.product img { flex: none; width: 74px; height: 74px; object-fit: cover; border-radius: 10px; }
+.product small, .example > small { display: block; font-size: 13px; color: #486658; margin-top: 4px; }
+.product:hover strong, .product:focus-visible strong { text-decoration: underline; }
+.math { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid #dde4dd; padding-top: 13px; gap: 4px 12px; font-size: 16px; }
+.math strong { font-size: 23px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.example > p { font-size: 16px; line-height: 1.58; margin: 14px 0 20px; }
+.action { background: #15392e; color: #fff; margin-top: auto; align-self: flex-start; }
+.action:hover, .action:focus-visible { background: #235843; }
+.terms { color: #435e51; font-size: 14px; margin: 14px 0 0; }
+@media (min-width: 721px) and (max-width: 1080px) {
+  .example { scroll-margin-top: 184px; }
+}
+@media (max-width: 720px) {
+  .example { scroll-margin-top: 24px; }
+}
+@media (max-width: 580px) {
+ .wrap, .ports { width: calc(100% - 32px); }
+ .ports a, .action { width: 100%; }
+}

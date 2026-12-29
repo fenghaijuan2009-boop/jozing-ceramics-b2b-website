@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { buildInquiry, inquiryReference, procurementGroup, purchaseTypes, safeSourcePath } from "./inquiry-utils";
+import { inquiryVisit } from "./visit-source";
+import { buildInquiry, inquiryReference, procurementGroup, purchaseTypes, inquirySource, isTestBrief } from "./inquiry-utils";
 
 export function InquiryForm({ initialProduct = "", compact = false, locale = "en" }: { initialProduct?: string; compact?: boolean; locale?: "en" | "es" | "fr" | "ar" | "pt" | "pt-br" | "vi" | "id" | "th" | "de" | "ru" | "ja" | "ko" }) {
   const t = (en: string, es: string, fr: string, ar: string, pt = en, vi = en, id = en, th = en, de = en, ru = en, ptBr = pt, ja = en, ko = en) => ({ en, es, fr, ar, pt, "pt-br": ptBr, vi, id, th, de, ru, ja, ko })[locale];
@@ -17,6 +18,10 @@ export function InquiryForm({ initialProduct = "", compact = false, locale = "en
     const params = new URLSearchParams(location.search);
     const product = element.elements.namedItem("product") as HTMLInputElement;
     if (!product.value) product.value = (params.get("product") ?? "").slice(0, 240);
+    for (const field of ["country", "destination"] as const) {
+      const input = element.elements.namedItem(field) as HTMLInputElement | null;
+      if (input && !input.value) input.value = (params.get(field) ?? "").slice(0, field === "country" ? 80 : 100);
+    }
     const quantity = element.elements.namedItem("quantity") as HTMLInputElement;
     if (quantity && !quantity.value) quantity.value = (params.get("quantity") ?? "").slice(0, 100);
     const messageField = element.elements.namedItem("message") as HTMLTextAreaElement;
@@ -33,17 +38,18 @@ export function InquiryForm({ initialProduct = "", compact = false, locale = "en
     reference.current ||= inquiryReference();
     measurementId.current ||= crypto.randomUUID();
     const params = new URLSearchParams(location.search);
-    const source = safeSourcePath(params.get("source")) ?? safeSourcePath(location.pathname) ?? safeSourcePath(document.referrer) ?? "/contact/";
+    const source = inquirySource(params, location.pathname, document.referrer);
+    const visit = isTestBrief(data) ? undefined : inquiryVisit();
     busy.current = true;
     setPending(true);
     setNotice(t("Saving your inquiry… Please keep this page open.", "Guardando tu consulta… Mantén esta página abierta.", "Enregistrement en cours… Gardez cette page ouverte.", "جارٍ حفظ الطلب. يرجى إبقاء الصفحة مفتوحة.", "A guardar a sua consulta… Mantenha esta página aberta.", "Đang lưu yêu cầu báo giá… Vui lòng giữ nguyên trang này.", "Menyimpan permintaan penawaran… Harap tetap di halaman ini.", "กำลังบันทึกคำขอใบเสนอราคา… กรุณาเปิดหน้านี้ไว้สักครู่", "Ihre Anfrage wird gespeichert… Bitte lassen Sie diese Seite geöffnet.", "Сохраняем ваш запрос… Пожалуйста, не закрывайте страницу.", "Salvando sua cotação… Mantenha esta página aberta.", "お問い合わせを保存しています… 画面を閉じずにお待ちください。", "견적 문의를 저장 중입니다… 페이지를 닫지 말고 잠시 기다려 주세요."));
     try {
-      const response = await fetch("/api/inquiries/", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...data, consent: true, reference: reference.current, source, productUrl: params.get("productUrl") ?? "" }), signal: AbortSignal.timeout(35000) });
+      const response = await fetch("/api/inquiries/", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...data, ...(visit ? { measurementConsent: true, visit } : {}), consent: true, reference: reference.current, source, productUrl: params.get("productUrl") ?? "" }), signal: AbortSignal.timeout(35000) });
       const result = await response.json();
-      if (!response.ok || !result.saved || result.reference !== reference.current) throw new Error(result.error || "We could not confirm your submission.");
+      if (!response.ok || result.saved !== true || result.reference !== reference.current) throw new Error(result.error || "We could not confirm your submission.");
       setSaved(true);
       setNotice(t("Your inquiry has been saved. Reference: ", "Tu consulta se ha guardado. Referencia: ", "Votre demande a été enregistrée. Référence : ", "تم حفظ طلبك. رقم المرجع: ", "A sua consulta foi guardada. Referência: ", "Yêu cầu của bạn đã được lưu. Mã tham chiếu: ", "Permintaan Anda telah tersimpan. Kode referensi: ", "บันทึกคำขอของคุณเรียบร้อยแล้ว รหัสอ้างอิง: ", "Ihre Anfrage wurde gespeichert. Referenz: ", "Ваш запрос сохранён. Номер заявки: ", "Sua cotação foi salva. Referência: ", "お問い合わせを受け付けました。受付番号：", "견적 문의가 저장되었습니다. 접수번호: ") + result.reference + t(". Keep this reference for follow-up. For urgent enquiries, also send your brief on WhatsApp below.", ". Guarda esta referencia. Para consultas urgentes, también puedes enviar el mensaje por WhatsApp.", ". Conservez cette référence pour le suivi.", " احتفظ بهذا الرقم للمتابعة.", ". Guarde esta referência. Para pedidos urgentes, envie também por WhatsApp abaixo.", ". Hãy lưu mã này để theo dõi hoặc gửi nhanh qua WhatsApp bên dưới.", ". Simpan kode ini atau lanjutkan langsung lewat WhatsApp di bawah.", " กรุณาเก็บรหัสนี้ไว้ติดตามงาน หรือส่งข้อความด่วนผ่าน WhatsApp ด้านล่าง", ". Bitte bewahren Sie diese Referenz auf oder schreiben Sie uns direkt per WhatsApp unten.", ". Сохраните этот номер для связи или продублируйте запрос в WhatsApp ниже.", ". Guarde esta referência. Para atendimento urgente, envie também no WhatsApp abaixo.", "。お急ぎの場合は下のWhatsAppからもお送りいただけます。", ". 빠른 상담이 필요하시면 아래 WhatsApp으로도 메시지를 보내주세요."));
-      if (!/TEST ONLY/i.test(data.product)) document.dispatchEvent(new CustomEvent("jozing:inquiry-saved", { detail: { purchase_type: data.purchaseType, source_group: procurementGroup(source), measurement_id: measurementId.current } }));
+      if (response.status === 201 && !isTestBrief(data)) document.dispatchEvent(new CustomEvent("jozing:inquiry-saved", { detail: { purchase_type: data.purchaseType, source_group: procurementGroup(source), measurement_id: measurementId.current } }));
     } catch (error) {
       const message = error instanceof Error && !["TimeoutError", "AbortError", "TypeError"].includes(error.name) ? error.message : "Connection interrupted; we could not confirm whether your inquiry was saved. Retry with this form or contact us directly.";
       setNotice(t(message + " Reference: ", "No pudimos confirmar que se guardó tu consulta. Puedes reintentar o contactar por WhatsApp o correo. Referencia: ", "Enregistrement non confirmé. Réessayez ou contactez-nous. Référence : ", "تعذّر تأكيد حفظ الطلب. يمكنك إعادة المحاولة أو التواصل معنا. رقم المرجع: ", "Não foi possível confirmar o envio. Tente novamente ou contacte por WhatsApp ou e-mail. Referência: ", "Chưa xác nhận được kết nối. Vui lòng thử lại hoặc gửi qua WhatsApp/Email. Mã: ", "Koneksi terganggu; silakan coba lagi atau hubungi via WhatsApp/Email. Referensi: ", "ไม่สามารถยืนยันการส่งได้ กรุณาลองใหม่หรือติดต่อผ่าน WhatsApp/อีเมล รหัสอ้างอิง: ", "Übermittlung konnte nicht bestätigt werden. Bitte erneut versuchen oder per WhatsApp/E-Mail kontaktieren. Referenz: ", "Не удалось подтвердить отправку. Повторите попытку или напишите в WhatsApp/на почту. Номер: ", "Não foi possível confirmar o envio. Tente novamente ou fale pelo WhatsApp/e-mail. Referência: ", "送信の確認ができませんでした。再度お試しいただくか、下のWhatsApp・メールよりご連絡ください。受付番号：", "전송을 확인하지 못했습니다. 다시 시도하거나 아래 WhatsApp 또는 이메일로 문의해 주세요. 접수번호: ") + reference.current + t(". WhatsApp and email remain available below.", ".", ".", ".", ".", ".", ".", ".", ".", ".", ".", "。", "."));
@@ -54,7 +60,7 @@ export function InquiryForm({ initialProduct = "", compact = false, locale = "en
     if (!element?.reportValidity()) return;
     const data = Object.fromEntries(new FormData(element).entries()) as Record<string, string>;
     const params = new URLSearchParams(location.search);
-    const source = safeSourcePath(params.get("source")) ?? safeSourcePath(location.pathname) ?? safeSourcePath(document.referrer) ?? "/contact/";
+    const source = inquirySource(params, location.pathname, document.referrer);
     reference.current ||= inquiryReference();
     const text = buildInquiry(data, reference.current, source, params.get("productUrl") ?? "");
     const href = channel === "whatsapp" ? "https://wa.me/8617825907898?text=" + encodeURIComponent(text) : "mailto:sales_b2b@jozing.cn?subject=" + encodeURIComponent("JOZING " + reference.current + " " + data.purchaseType + " inquiry") + "&body=" + encodeURIComponent(text);

@@ -204,8 +204,25 @@ body{background:#fbfaf6;color:#0d2b22}.topbar{background:#071e18;color:#d8e5df;b
 
 .stock-buying-nav{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}.stock-buying-nav a{border:1px solid #cbd8d1;border-radius:24px;padding:12px 18px;font-size:14px}.stock-buying-nav a:hover{background:#eaf1ed}
 
-.analytics-choice{margin:0;padding:14px max(76px,calc((100vw - 1160px)/2)) 14px max(18px,calc((100vw - 1160px)/2));background:#f5f7f5;border-top:1px solid #cbd8d1}.analytics-choice p{font-size:14px;line-height:1.5;margin:0 0 12px}.analytics-choice button{padding:10px 14px;margin:4px 8px 0 0;border:1px solid #173e32;border-radius:6px;background:white;color:#173e32;cursor:pointer}
-
+.analytics-choice {
+  position: fixed; z-index: 60; bottom: max(14px, env(safe-area-inset-bottom)); left: 16px;
+  width: min(420px, calc(100% - 110px)); max-height: 55dvh; overflow: auto;
+  padding: 15px 17px; border: 1px solid #cddbd6; border-radius: 15px;
+  background: #fff; color: #12332a; box-shadow: 0 6px 26px #112d231a; text-align: left;
+}
+.analytics-choice p { font-size: 14px; line-height: 1.4; margin: 0 0 10px; }
+.analytics-choice a { text-decoration: underline; text-underline-offset: 2px; }
+.analytics-choice div { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.analytics-choice button { font: inherit; font-size: 13px; font-weight: 650; padding: 6px; border: 1px solid #173e32; border-radius: 8px; background: white; color: #173e32; cursor: pointer; }
+.analytics-choice button:hover,.analytics-choice button:focus-visible { color: white; background: #173e32; }
+body:has(> .analytics-choice) { padding-bottom: 168px; }
+html:has(.analytics-choice) { scroll-padding-bottom: 180px; }
+@media(max-width:650px) {
+  .analytics-choice { left: 8px; bottom: max(8px, env(safe-area-inset-bottom)); width: calc(100% - 16px); padding: 10px 12px; }
+  body:has(> .analytics-choice) :is(.whatsapp-float, [class*="waFloat"]) { bottom: 168px; }
+  .analytics-choice p { font-size: 13px; margin-bottom: 6px; }
+  .analytics-choice button { font-size: 12px; }
+}
 .analytics-settings{display:block;margin:8px 16px;min-height:44px;background:transparent;color:#304d40;border:0;text-decoration:underline;cursor:pointer}
 .catalog-link-banner{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 24px;border:1px solid #cbdad0;border-radius:14px;background:#edf3ee;margin:20px 0 28px}.catalog-link-banner p{margin:4px 0;font-size:13px}.catalog-link-banner a{font-weight:600;white-space:nowrap;font-size:14px}@media(max-width:600px){.catalog-link-banner{align-items:flex-start;flex-direction:column;gap:8px}.catalog-link-banner a{white-space:normal}}
 
