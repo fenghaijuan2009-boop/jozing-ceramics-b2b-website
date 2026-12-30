@@ -160,7 +160,7 @@ export function QuoteListDrawer() {
     quantity: `${items.length} SKUs (see itemized quantities below)`,
     purchaseType: items.length > 1 ? "Mixed container" : "Ready stock",
     message: fullBrief,
-  }).toString()}`;
+  }).toString()}#rfq-form`;
 
   const whatsappHref = `https://wa.me/8617825907898?text=${encodeURIComponent(
     `Hello JOZING, please quote this ${items.length}-item wholesale shortlist:\n\n${summaryLines.join("\n")}\n\nPlease confirm availability, carton packing, CBM and FOB/CIF quote.`,

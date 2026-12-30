@@ -8,29 +8,35 @@ const markets = [
   "US (FDA / California Prop 65)",
   "EU (84/500/EEC / LFGB)",
   "UK Food Contact Materials",
+  "Africa (Egypt NAFEZA / Kenya KEBS / Nigeria SONCAP / SABS)",
+  "Middle East & GCC (Saudi SABER / UAE)",
+  "Latin America (Chile / Peru / Brazil / Bolivia / Venezuela)",
   "Australia & New Zealand",
-  "Latin America / Brazil / GCC",
+  "Japan (JFSL) / South Korea (MFDS)",
 ];
 
 const products = [
   "White Hotel Porcelain Plates (200+ pcs / ton)",
   "Bulk Ceramic Coffee Mugs (60-pc cartons / 200+ pcs)",
+  "Mixed Ton / Container Closeout Stocklots (20GP / 40HQ)",
   "Wholesale Ceramic Bowls & Platters",
   "Custom OEM / ODM Branded Dinnerware",
 ];
 
-export function SafetyQuoteBox() {
+export function SafetyQuoteBox({ sourcePath = "/blog/is-ceramic-dinnerware-from-china-safe/" }: { sourcePath?: string }) {
   const [market, setMarket] = useState(markets[0]);
   const [product, setProduct] = useState(products[0]);
   const [quantity, setQuantity] = useState("1,000 pieces or 1 ton");
 
   const brief = `${product} — Compliance check for ${market}`;
+  const complianceMsg = `Checking food-contact & pre-shipment inspection scope for ${product} (${quantity.trim() || "bulk order"}) shipping to ${market}. Please confirm applicability of your 2023 SGS/ZTS sample reports or quote batch-specific lab testing and current stock availability.`;
   const contactHref = `/contact/?${new URLSearchParams({
     product: brief,
     quantity: quantity.trim() || "To be confirmed",
-    purchaseType: product.includes("OEM") ? "OEM / ODM" : "Ready stock",
-    source: "/blog/is-ceramic-dinnerware-from-china-safe/",
-  }).toString()}`;
+    purchaseType: product.includes("OEM") ? "OEM / ODM" : product.includes("Container") ? "Mixed container" : "Ready stock",
+    message: complianceMsg,
+    source: sourcePath,
+  }).toString()}#rfq-form`;
   const whatsappText = `Hello JOZING, I am checking food-contact documentation for ${product} (${quantity.trim() || "bulk order"}) for ${market}. Please confirm whether your 2023 SGS/ZTS sample reports apply or share batch-testing & quote options.`;
 
   return (

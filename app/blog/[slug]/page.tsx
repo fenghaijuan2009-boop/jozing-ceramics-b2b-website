@@ -63,7 +63,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const paragraphOffsets = post.sections.map((_, index) => post.sections.slice(0, index).reduce((sum, section) => sum + section.paragraphs.length, 0));
 
   const calculator = slug === "how-many-plates-does-a-restaurant-need" ? "plates" : slug === "restaurant-dinnerware-breakage" ? "breakage" : null;
-  const updated = calculator || ["is-ceramic-dinnerware-from-china-safe", "ceramic-mug-wholesale-guide", "how-to-import-ceramic-tableware-from-china", "vitrified-porcelain-vs-stoneware-hospitality-tableware"].includes(slug) ? "2026-12-28" : hasSourcingCallout ? sourcingCalloutUpdated : null;
+  const updated = calculator || slug === "is-ceramic-dinnerware-from-china-safe" ? "2026-12-30" : ["ceramic-mug-wholesale-guide", "how-to-import-ceramic-tableware-from-china", "vitrified-porcelain-vs-stoneware-hospitality-tableware"].includes(slug) ? "2026-12-28" : hasSourcingCallout ? sourcingCalloutUpdated : null;
 
   const articleSchema = {
     "@context": "https://schema.org",
