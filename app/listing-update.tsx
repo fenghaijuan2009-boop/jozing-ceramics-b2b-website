@@ -1,7 +1,9 @@
+import { dec30StockPaths } from "./imported-stock-products-dec30";
 import { dec29StockPaths } from "./imported-stock-products-dec29";
 
 // Editorial revisions only. Do not infer inventory checks or quote validity from this date.
 export function listingRevisionFor(path: string) {
+  if (dec30StockPaths.has(path)) return "2026-12-30";
   return dec29StockPaths.has(path) ? "2026-12-29" : "2026-12-26";
 }
 

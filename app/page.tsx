@@ -1,3 +1,4 @@
+import { dec30StockProducts } from "./imported-stock-products-dec30";
 import { dec29StockProducts } from "./imported-stock-products-dec29";
 import { nov29StockProducts } from "./imported-stock-products-nov29";
 import { nov8StockProducts } from "./imported-stock-products-nov8";
@@ -69,6 +70,7 @@ export type StockLot = {
 };
 
 export const allProducts: StockLot[] = [
+  ...dec30StockProducts,
   ...dec29StockProducts,
   ...nov29StockProducts,
   ...nov8StockProducts,

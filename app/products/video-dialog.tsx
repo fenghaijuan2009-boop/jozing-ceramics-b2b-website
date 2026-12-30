@@ -41,7 +41,7 @@ export function VideoDialog({ code, name, video, href, onPlayingChange }: Props)
           <a className={styles.details} href={href}>View product <span aria-hidden="true">↗</span></a>
         </div>
         {open && (video.src ? (
-          <video className={styles.media} src={video.src} aria-label={label} controls autoPlay playsInline>
+          <video className={styles.media} src={video.src} aria-label={label} controls autoPlay playsInline muted={video.startMuted}>
             <a href={video.src}>Open video</a>
           </video>
         ) : (

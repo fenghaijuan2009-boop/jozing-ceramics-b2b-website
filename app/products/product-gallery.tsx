@@ -11,9 +11,10 @@ type ProductGalleryProps = {
   productName: string;
   videoId?: string;
   videoSrc?: string;
+  startMuted?: boolean;
 };
 
-export function ProductGallery({ images, productName, videoId, videoSrc }: ProductGalleryProps) {
+export function ProductGallery({ images, productName, videoId, videoSrc, startMuted }: ProductGalleryProps) {
   const [active, setActive] = useState<number | "video">(0);
   const playing = active === "video";
   const watchUrl = videoSrc ?? (videoId && `https://www.youtube.com/watch?v=${videoId}`);
@@ -22,7 +23,7 @@ export function ProductGallery({ images, productName, videoId, videoSrc }: Produ
     <div className="product-gallery-main">
       {playing && videoSrc ? (
         <div className="product-film product-film-local">
-          <video src={videoSrc} aria-label={`Product video: ${productName}`} controls playsInline autoPlay preload="none" poster={images[0]}>
+          <video src={videoSrc} aria-label={`Product video: ${productName}`} controls playsInline autoPlay muted={startMuted} preload="none" poster={images[0]}>
             <a href={videoSrc}>Open product video</a>
           </video>
         </div>

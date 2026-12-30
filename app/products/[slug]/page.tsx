@@ -114,7 +114,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     {videoSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />}
     <section className="product-detail shell" data-product-code={product.code} data-product-name={product.name} data-product-category={categoryName}>
       <div className="product-detail-media">
-        <ProductGallery key={product.code} images={images} productName={product.name} videoId={video?.youtubeId} videoSrc={video?.src} />
+        <ProductGallery key={product.code} images={images} productName={product.name} videoId={video?.youtubeId} videoSrc={video?.src} startMuted={video?.startMuted} />
       </div>
       <div className="product-detail-copy">
         <nav className="breadcrumbs"><Link href="/">Home</Link><span>/</span><a href={categoryUrl}>{categoryName}</a><span>/</span><b>{breadcrumbName ?? product.code}</b></nav>

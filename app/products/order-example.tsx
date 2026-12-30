@@ -4,6 +4,10 @@ import type { StockLot } from "../page";
 import styles from "./order-example.module.css";
 
 const guidance: Record<string, { detail: string; href: string; label: string }> = {
+  "JZ-A1601783911911": {
+    detail: "Prices are per mug. Tell us your preferred quantities by pattern and destination port so we can confirm the mix and freight.",
+    href: "/stock/ceramic-mug-cup/", label: "Compare wholesale mugs",
+  },
   "JZ-A11000037361126": {
     detail: "If you plan to use this plate as a charger, send the base diameter of your smaller plate so we can check the fit.",
     href: "/stock/ceramic-plates/", label: "Compare wholesale plates",
