@@ -588,7 +588,10 @@ export default function AfricaWholesaleCrockeryPage() {
               submitted white cup body and color plate body samples). These reports apply only to the tested samples and
               are not blanket certificates for assorted stocklots or all SKUs. Where SONCAP, KEBS/TBS PVoC or third-party
               inspection is required for your shipment, confirm scope and testing fees in writing before ordering.{" "}
-              <Link href="/factory/test-reports/">Download original SGS &amp; ZTS PDFs →</Link>
+              <Link href="/factory/test-reports/">Download original SGS &amp; ZTS PDFs →</Link> ·{" "}
+              <Link href="/guides/importing-ceramic-tableware-to-africa-ports-compliance/">
+                Read full Africa Ports, HS 6911/6912 &amp; Inspection Guide →
+              </Link>
             </p>
           </div>
         </section>

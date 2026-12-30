@@ -178,6 +178,64 @@ const baseGuides: Guide[] = [
         ]
       }
     ]
+  },
+  {
+    slug: "importing-ceramic-tableware-to-africa-ports-compliance",
+    title: "Importing Ceramic Tableware to Africa: Ports & QC",
+    description: "2026 B2B guide to importing ceramic tableware from China to Africa: major ports, HS 6911/6912, SONCAP, KEBS/TBS PVoC, Egypt ACID, ton pricing & packing.",
+    updated: "2026-12-30",
+    readTime: "7 min",
+    relatedLinks: [
+      { href: "/africa/wholesale-crockery/", label: "Pan-Africa wholesale crockery & bulk ceramic plates hub" },
+      { href: "/africa/south-africa-wholesale-crockery/", label: "South Africa & SADC wholesale crockery (Durban & Cape Town)" },
+      { href: "/africa/nigeria-wholesale-ceramic-plates/", label: "Nigeria & Ghana ceramic plates wholesale (Lagos & Tema)" },
+      { href: "/africa/east-africa-kenya-tanzania-crockery/", label: "East Africa wholesale crockery (Mombasa, Dar es Salaam & Djibouti)" },
+      { href: "/ar/egypt-porcelain-plates-wholesale/", label: "Egypt & North Africa Arabic porcelain wholesale (NAFEZA / ACID)" },
+      { href: "/fr/grossiste-vaisselle-maroc-maghreb/", label: "Morocco, Algeria & Tunisia French tableware wholesale (Maghreb)" },
+      { href: "/fr/vaisselle-professionnelle/", label: "West & Central Francophone Africa wholesale tableware" },
+      { href: "/pt/louca-por-grosso-angola/", label: "Angola & Mozambique Portuguese wholesale crockery" },
+      { href: "/factory/test-reports/", label: "Download original 2023 SGS & ZTS sample food-contact reports" },
+    ],
+    sections: [
+      {
+        heading: "1. African discharge ports and pre-shipment conformity checks by sub-region",
+        paragraphs: [
+          "Importers bringing ceramic plates, bowls, mugs and hotel porcelain from China into Africa must align commercial invoices, packing lists (HS 6911.10 for porcelain/china tableware; HS 6912.00 for stoneware and other ceramic tableware) and destination conformity inspections BEFORE the container is sealed in Chaozhou. Waiting until cargo reaches the port causes costly demurrage and customs holds."
+        ],
+        bullets: [
+          "North Africa (Egypt, Libya, Morocco, Algeria, Tunisia): Alexandria, Ain Sokhna, Port Said and Damietta require importers to obtain an Egypt NAFEZA ACID number prior to shipment and confirm GOEIC rules with their broker; Casablanca, Tanger Med, Algiers, Oran and Radès require verifying local CoC or food-contact clearance rules before booking.",
+          "West Africa Anglophone (Nigeria & Ghana): Lagos (Apapa / Tin Can Island) and Onne shipments commonly require Nigeria SONCAP product/consignment conformity scheduled prior to loading; Port of Tema (Ghana) requires accurate HS 6911.10 / 6912.00 breakdown for ICUMS valuation.",
+          "West & Central Africa Francophone (Senegal, Côte d'Ivoire, Benin, Togo, Cameroon, DR Congo): Port of Dakar, Abidjan, Cotonou, Lomé, Douala and Matadi (for Kinshasa) or Dar es Salaam / Durban transit (for Lubumbashi); verify VOC / PECAE / BIVAC pre-shipment inspection rules early.",
+          "East Africa (Kenya, Tanzania, Uganda, Rwanda, Ethiopia, Zambia): Port of Mombasa (SGR to Nairobi ICD, plus Uganda/Rwanda transit) requires Kenya KEBS PVoC inspection before dispatch; Port of Dar es Salaam (plus Zambia/Malawi/eastern DRC transit) requires Tanzania TBS PVoC before dispatch; Port of Djibouti serves Addis Ababa inland corridors.",
+          "Southern Africa (South Africa, Namibia, Zimbabwe, Botswana, Angola, Mozambique): Durban and Cape Town (confirm SARS tariff heading & VAT), Walvis Bay (Namibia), Beira and Maputo (Mozambique & overland Zimbabwe transit), Luanda and Lobito (Angola)."
+        ]
+      },
+      {
+        heading: "2. Comparing published China origin pricing: ton stocklots vs. cartons vs. per piece",
+        paragraphs: [
+          "African cash-and-carry chains, open-market wholesalers (such as Johannesburg, Lagos Idumota/Trade Fair, Nairobi Kamukunji, Dar es Salaam Kariakoo, Casablanca Derb Omar and Cairo Abu El Nomros) and hospitality suppliers choose between three published selling units depending on channel margin and uniformity needs (all USD figures below are published JOZING warehouse reference tiers at origin checked 30 December 2026; freight, insurance and destination duties are quoted separately):"
+        ],
+        bullets: [
+          "Clearance stocklots by the metric ton: Mixed white ceramic tableware (STOCK · 15) is listed at $258/ton (1–9 tons), $242/ton (10–27 tons) and $228/ton (28+ tons); white hotel porcelain stocklots (JZ-A1601694009977) run $460/ton (1–27 tons) down to $435/ton (100+ tons); colorful assorted mugs, bowls and plates (STOCK · 13) run $588/ton (1–4 tons) down to $529/ton (28+ tons).",
+          "Fixed-size plates and bowls per piece (MOQ 200 pcs): 9–10 cm fluted white ramekins from $0.10–$0.12/pc; 16.5–20 cm plain/divided white lunch plates from $0.17–$0.23/pc; 23.5 cm (9.3-inch) glossy white dinner plates at $0.38/pc (200–999 pcs) down to $0.34/pc (5,000+ pcs); 26.9 cm (10.6-inch) hotel porcelain plates at $0.51/pc.",
+          "Carton-packed coffee mugs for container cube optimization: Assorted 12 oz (350–400 ml) ceramic mugs packed 60 pieces per carton (JZ-A11000037694588) are listed at $16.10/carton (6–39 cartons) down to $12.70/carton (1,000+ cartons)."
+        ]
+      },
+      {
+        heading: "3. Container loading, LCL consolidation and overland breakage control",
+        paragraphs: [
+          "Heavy ceramic plates reach container payload limits (roughly 21–28 metric tons depending on carrier and local road axle limits) before filling a 40HQ container's 66–68 CBM volume. Mixing dense ton-priced plates on the lower tier with lighter 60-mug cartons, tea sets or boxed 4-piece dinnerware sets above improves landed cost per piece.",
+          "Smaller trial orders (from 6 cartons of mugs or 200 pieces per SKU) can be delivered to the buyer's appointed Guangzhou, Shenzhen or Yiwu freight consolidator for sea LCL shipping. For long overland corridors—such as Durban/Beira to Harare, Mombasa to Kampala/Kigali, Dar es Salaam to Lusaka/Lubumbashi, or Lomé to Burkina Faso/Mali—confirm reinforced 5-ply export cartons and inner dividers before dispatch."
+        ]
+      },
+      {
+        heading: "4. Food-contact laboratory test reports and verification scope",
+        paragraphs: [
+          "JOZING Ceramics (Xiamen Jozing Industrial Co., Ltd., registered 2017; ceramic trade experience since 2003; 6,000 m² warehouse in Chaozhou) publishes two unmodified 2023 sample laboratory reports: SGS CANHG2307611901 (porcelain soup plate; ISO 6486-1:2019 leachable lead <0.1 mg/L and cadmium <0.01 mg/L) and ZTS23090909ZRCR1 (EU 84/500/EEC reference, Pass on submitted white cup and color plate samples).",
+          "These 2023 documents apply strictly to the tested samples and are not blanket certificates for mixed clearance stocklots or every catalog SKU. Where SONCAP, KEBS/TBS PVoC, GOEIC or retail-chain compliance testing is required, confirm inspection access and testing fees in writing prior to container loading."
+        ]
+      }
+    ]
   }
 ];
 

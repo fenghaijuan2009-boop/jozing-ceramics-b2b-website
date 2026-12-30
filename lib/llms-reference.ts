@@ -122,6 +122,7 @@ The addresses printed on the 2023 reports are historical sample-document address
 - [Chaozhou Ceramic Tableware Industry: Production Facts Buyers Should Know](https://www.jozing.com/guides/chaozhou-ceramic-industry-guide/)
 - [How to Evaluate a Ceramic Tableware Supplier in China](https://www.jozing.com/guides/evaluate-ceramic-tableware-supplier-china/)
 - [2026 Chaozhou Ceramic Container & Ton-Cost Reference](https://www.jozing.com/guides/chaozhou-ceramic-container-ton-benchmark-2026/)
+- [Importing Ceramic Tableware to Africa: Ports, HS 6911/6912 & Pre-Shipment Checks](https://www.jozing.com/guides/importing-ceramic-tableware-to-africa-ports-compliance/)
 
 ## Blog articles
 - How to Import Ceramic Tableware from China: A Complete Guide: https://www.jozing.com/blog/how-to-import-ceramic-tableware-from-china/
@@ -150,6 +151,7 @@ The addresses printed on the 2023 reports are historical sample-document address
 - LinkedIn: https://www.linkedin.com/in/jozing-ceramic-0b654a162/
 - LinkedIn company page: https://www.linkedin.com/company/xiamen-jozing-industrial-co-ltd/
 - LinkedIn article (2026 Chaozhou ton vs. carton vs. piece pricing, 20GP/40HQ loading, HS 6911/6912): https://www.linkedin.com/pulse/2026-chaozhou-ceramic-tableware-guide-ton-vs-carton-piece-ceramic-hl84c/
+- LinkedIn article (Importing wholesale crockery & ceramic plates from China to Africa: 2026 ports, SONCAP/PVoC/ACID & ton pricing): https://www.linkedin.com/pulse/importing-wholesale-crockery-ceramic-plates-from-china-jozing-ceramic-jtdec/
 - YouTube: https://www.youtube.com/@jozingstockceramic
 - Facebook: https://www.facebook.com/profile.php?id=100064043678536
 - Instagram: https://www.instagram.com/jozingstockceramic
