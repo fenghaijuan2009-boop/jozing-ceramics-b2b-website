@@ -1,3 +1,4 @@
+import { catalogPdf } from "./catalog-pdf";
 import { dec29StockPaths } from "./imported-stock-products-dec29";
 import { nov2StockProducts } from "./imported-stock-products-nov2";
 import { hotelNov2StockProducts } from "./imported-stock-products-hotel-nov2";
@@ -107,6 +108,10 @@ export default function sitemap():MetadataRoute.Sitemap{
   ]);
   return entries.map(entry => {
     const path = new URL(entry.url).pathname;
+    if (path === "/guides/" || path === "/stock/catalog/") {
+      const updated = new Date(catalogPdf.updated);
+      return entry.lastModified && new Date(entry.lastModified) > updated ? entry : { ...entry, lastModified: updated };
+    }
     if (revisedDec29.has(path)) {
       const dec29 = new Date("2026-12-29");
       return entry.lastModified && new Date(entry.lastModified) > dec29 ? entry : { ...entry, lastModified: dec29 };

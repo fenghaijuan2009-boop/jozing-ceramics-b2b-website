@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader, SiteFooter } from "../../site-shell";
+import { catalogPdf } from "../../catalog-pdf";
 import { CatalogBrowser } from "./catalog-browser";
 import { PackingCalculator } from "./packing-calculator";
 import { catalogPrepared, catalogRows, catalogNotice } from "./catalog-data";
@@ -15,7 +16,8 @@ export const metadata: Metadata = {
 };
 
 export default function CatalogPage() {
-  const schema = { "@context": "https://schema.org", "@type": "CollectionPage", name: "JOZING Ready Stock Procurement Catalog", url: "https://www.jozing.com/stock/catalog/", dateModified: catalogPrepared, description: catalogNotice, mainEntity: { "@type": "ItemList", numberOfItems: catalogRows.length, itemListElement: catalogRows.map((row, index) => ({ "@type": "ListItem", position: index + 1, name: row.name, url: `https://www.jozing.com${row.href}` })) } };
+  const dateModified = catalogPdf.updated > catalogPrepared ? catalogPdf.updated : catalogPrepared;
+  const schema = { "@context": "https://schema.org", "@type": "CollectionPage", name: "JOZING Ready Stock Procurement Catalog", url: "https://www.jozing.com/stock/catalog/", dateModified, description: catalogNotice, mainEntity: { "@type": "ItemList", numberOfItems: catalogRows.length, itemListElement: catalogRows.map((row, index) => ({ "@type": "ListItem", position: index + 1, name: row.name, url: `https://www.jozing.com${row.href}` })) } };
   return <main><SiteHeader /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replaceAll("<", "\\u003c") }} /><div className="shell procurement-catalog">
     <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/stock/">Ready Stock</Link><span>/</span><span>Procurement catalog</span></nav>
     <header className="catalog-hero">
@@ -31,7 +33,7 @@ export default function CatalogPage() {
         <p>Get price tiers, order minimums and product links for all {catalogRows.length} listings.</p>
         <a className="btn primary" href="/stock/catalog/download.csv" download="jozing-ready-stock-catalog.csv">Download price list (CSV) ↓</a>
         <div className="catalog-reference">
-          <a href="/JOZING-Stock-Ceramic-Catalog-2026.pdf" download="JOZING-Stock-Ceramic-Catalog-2026.pdf" data-catalog-download>Product catalog (PDF, 28.7 MB) ↓</a>
+          <a href={"/" + catalogPdf.filename} download={catalogPdf.filename} data-catalog-download>Product catalog (PDF, {catalogPdf.pages} pages, {catalogPdf.size}) ↓</a>
           <p>Use the PDF for designs. Printed prices may differ from online prices.</p>
         </div>
       </aside>

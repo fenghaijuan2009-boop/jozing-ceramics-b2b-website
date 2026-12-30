@@ -3,11 +3,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { SiteFooter, SiteHeader } from "../site-shell";
+import { catalogPdf } from "../catalog-pdf";
 import styles from "./catalog.module.css";
 
-const pdf = "/JOZING-Stock-Ceramic-Catalog-2026.pdf";
+const pdf = "/" + catalogPdf.filename;
 const catalogTitle = "Download Wholesale Ceramic Tableware PDF Catalog | JOZING";
-const catalogDescription = "View or download the 93-page 2026 JOZING wholesale ceramic tableware PDF catalog and price list. Send your selected product codes and quantities for a wholesale quotation.";
+const catalogDescription = `View or download the ${catalogPdf.pages}-page 2026 JOZING wholesale ceramic tableware PDF catalog and price list. Send your selected product codes and quantities for a wholesale quotation.`;
 export const metadata: Metadata = {
   title: catalogTitle,
   description: catalogDescription,
@@ -22,7 +23,7 @@ export default function ProductCatalogPage() {
     "@type": "CollectionPage",
     name: "JOZING Product Catalog",
     url: "https://www.jozing.com/guides/",
-    dateModified: "2026-12-01",
+    dateModified: catalogPdf.updated,
     mainEntity: {
       "@type": "DigitalDocument",
       name: "Product Catalog and Price from JOZING",
@@ -40,10 +41,10 @@ export default function ProductCatalogPage() {
         <h1>Product Catalog (PDF)</h1>
         <p className={styles.intro}>Explore our ceramic collection and price list.</p>
         <p>Browse the catalog, save your preferred product codes and send us your quantities and destination port for a quotation.</p>
-        <p className={styles.details}>2026 edition · 93 pages · PDF · 28.7 MB</p>
+        <p className={styles.details}>2026 edition · {catalogPdf.pages} pages · PDF · {catalogPdf.size}</p>
         <div className={styles.actions}>
           <a className="btn primary" href={pdf} target="_blank" rel="noopener noreferrer" data-catalog-download>View catalog (PDF) ↗</a>
-          <a className="btn" href={pdf} download="JOZING-Stock-Ceramic-Catalog-2026.pdf" data-catalog-download>Download PDF ↓</a>
+          <a className="btn" href={pdf} download={catalogPdf.filename} data-catalog-download>Download PDF ↓</a>
         </div>
         <p className={styles.notice}>Prices, stock availability, packing and delivery dates are subject to confirmation with your quotation.</p>
         <div className={styles.links}>
