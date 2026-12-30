@@ -6,7 +6,7 @@ import { blogPosts } from "../../lib/blog-posts";
 export const metadata: Metadata = {
   alternates: { canonical: "/blog/" },
   title: "Ceramic Tableware Buying Guides | JOZING Blog",
-  description: "Practical B2B buying guides for ceramic tableware: importing from China, material comparison, wholesale pricing, OEM/ODM MOQ, restaurant procurement and mug wholesale.",
+  description: "Practical B2B ceramic tableware guides: importing from China, material comparisons, wholesale pricing, OEM/ODM MOQ, restaurant procurement & mugs.",
 };
 
 const breadcrumbSchema = {

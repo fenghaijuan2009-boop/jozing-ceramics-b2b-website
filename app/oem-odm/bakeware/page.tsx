@@ -8,7 +8,7 @@ import { PageHero, SiteFooter, SiteHeader } from "../../site-shell";
 
 export const metadata: Metadata = {
   title: "Custom Ceramic Baking Dish Sets Wholesale | OEM/ODM | JOZING",
-  description: "Source three-piece oval, square and rectangular ceramic baking dish sets with handles. OEM/ODM logo, decoration and packaging options. Starting MOQ 500 sets, depending on the product.",
+  description: "Source 3-piece oval, square and rectangular ceramic baking dish sets with handles. OEM/ODM logo, glaze and packaging options from 500 sets MOQ.",
   alternates: { canonical: "/oem-odm/bakeware/" },
 };
 

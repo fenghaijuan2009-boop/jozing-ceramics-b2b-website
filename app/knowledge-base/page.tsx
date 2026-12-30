@@ -9,7 +9,7 @@ const canonical = `${origin}/knowledge-base/`;
 
 export const metadata: Metadata = {
   title: "Bulk Stock-Lot Ceramic Tableware Knowledge Base | JOZING",
-  description: "JOZING's practical knowledge base for buying ready-stock ceramic tableware by carton, ton, mixed load or container, including products, packing, inspection and ordering steps.",
+  description: "JOZING B2B knowledge base for buying ready-stock ceramic tableware by carton, ton, mixed load or container: products, packing, inspection & ordering.",
   alternates: { canonical },
   openGraph: {
     title: "JOZING Bulk Stock-Lot Ceramic Tableware Knowledge Base",

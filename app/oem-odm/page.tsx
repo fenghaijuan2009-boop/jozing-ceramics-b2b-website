@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "../site-shell";
 
 const oemTitle = "Custom Ceramic Dinnerware Supplier (OEM & ODM) | JOZING";
-const oemDescription = "Chaozhou OEM & ODM ceramic dinnerware and ceramic mug supplier. Develop bespoke ceramic tableware with custom shapes, reactive glazes, brand backstamps & export packing.";
+const oemDescription = "Chaozhou OEM & ODM ceramic dinnerware and mug supplier. Develop bespoke tableware with custom shapes, reactive glazes, backstamps & export packing.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/oem-odm/" },

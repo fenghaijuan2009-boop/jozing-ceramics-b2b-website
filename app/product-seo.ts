@@ -204,7 +204,7 @@ export const productSeoDescriptions: Record<string, string> = {
   ...buyingSummaries,
   "JZ-A1601783911911": "Shop 450 mL bohemian ceramic coffee mugs in five geometric designs for cafés and gift shops. MOQ 200 at US$0.45 each, or US$0.39 each for 4,900+ mugs.",
   "JZ-A11000037703372-MIX": "Buy mixed white ceramic plates, bowls, mugs and serving dishes by the ton. MOQ 1 ton. US$300.80 per ton for 28+ tons. Watch the carton video.",
-  "JZ-A11000037361126": "Source 10.8-inch glossy red porcelain dinner plates for weddings, banquets and Christmas dining. US$0.60 per plate, MOQ 200. Request a wholesale quote from JOZING.",
+  "JZ-A11000037361126": "Wholesale 10.8-inch glossy red porcelain dinner plates for weddings, banquets and holiday dining. US$0.60/pc, MOQ 200. Request a quote from JOZING.",
   "JZ-A1601682686265": "Wholesale cute ceramic soup & cereal bowls with handles in fruit & cartoon patterns (15 cm bowl, 20 cm with handle). $0.82/pc at 520+ pcs; $0.76 at 10,000+.",
   "JZ-A11000037474766": "Wholesale oven-safe mini ceramic cocottes with matching lids in 4 colors (13.5–19 cm across handles). From $0.33–$0.37/pc by variant, MOQ 200 pieces.",
   "JZ-A1601732826384": "Wholesale 7.5-inch white porcelain shallow serving bowls with banded rim (0.53 kg). $0.39/pc at 200–499 pcs; $0.36/pc at 1,000+ pcs. Request packing specs.",

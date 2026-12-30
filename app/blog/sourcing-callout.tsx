@@ -61,6 +61,10 @@ export function SourcingCallout({ slug, placement }: { slug: string; placement: 
       <Link href="/stock/ceramic-bowl/">Wholesale Ceramic Bowls →</Link>
       <Link href="/stock/ceramic-cup-saucers/">Tea Cups &amp; Saucers →</Link>
       <Link href="/factory/test-reports/">View reports &amp; sample scope →</Link>
+      <Link href="/guides/chaozhou-ceramic-container-ton-benchmark-2026/">2026 Ton &amp; Container Guide →</Link>
+      {["is-ceramic-dinnerware-from-china-safe", "how-to-import-ceramic-tableware-from-china", "what-is-crockery-b2b-wholesale-guide"].includes(slug) && (
+        <Link href="/guides/importing-ceramic-tableware-to-africa-ports-compliance/">Africa Ports &amp; Inspection Guide →</Link>
+      )}
     </nav>
     <div className="sourcing-actions">
       <a className="btn primary" href={`https://wa.me/8617825907898?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer" data-inquiry-category="blog-sourcing">Ask on WhatsApp</a>

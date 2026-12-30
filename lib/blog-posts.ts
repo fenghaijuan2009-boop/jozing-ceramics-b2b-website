@@ -536,6 +536,17 @@ export const blogPosts: BlogPost[] = [
           "Compliance frameworks buyers encounter: FDA (US) sets limits for lead and cadmium migration in food-contact ceramics; LFGB (Germany/EU) is a stricter food-contact standard; California Prop 65 requires warning labels for exposures above limits. Each is verified by laboratory testing of glaze migration, not by a sticker.",
           "When a supplier says 'food safe' or 'lead free', ask for the test report: which standard, which lab, which product line. Accredited reports (SGS, Bureau Veritas, TÜV) name the tested products — confirm your items are covered, not just the factory.",
         ],
+        table: {
+          caption: "Food-contact and pre-shipment compliance checks by destination market (confirm exact scope with your customs broker)",
+          headers: ["Destination Region", "Common Framework / Scheme", "What Importers Should Verify Before Loading"],
+          rows: [
+            ["United States & Canada", "FDA, California Prop 65, Health Canada", "Lead & cadmium migration limits for the specific SKU, glaze and rim decoration; HTS 6911.10 / 6912.00."],
+            ["EU & UK", "EU Directive 84/500/EEC (2005/31/EC), LFGB", "Migration test report matching the exact item plus UK/EU TARIC duty classification."],
+            ["Africa (NG, KE, TZ, EG, MA, ZA)", "Nigeria SONCAP, Kenya KEBS PVoC, Tanzania TBS PVoC, Egypt NAFEZA ACID / GOEIC, Morocco CoC, SA SARS", "Schedule third-party pre-shipment conformity inspection and confirm HS 6911.10 / 6912.00 documents prior to container sealing."],
+            ["Middle East (GCC)", "Saudi SABER / SASO, UAE & GCC customs", "Confirm platform registration, product conformity requirements and origin documents with your local broker."],
+            ["Japan & South Korea", "Japan Food Sanitation Act, Korea MFDS", "Arrange destination food-contact migration test documents for the specific ceramic SKU prior to import clearance."],
+          ],
+        },
       },
       {
         h2: "Why home lead test kits are not the answer",

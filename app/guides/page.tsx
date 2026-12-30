@@ -8,7 +8,7 @@ import styles from "./catalog.module.css";
 
 const pdf = "/" + catalogPdf.filename;
 const catalogTitle = "Download Wholesale Ceramic Tableware PDF Catalog | JOZING";
-const catalogDescription = `View or download the ${catalogPdf.pages}-page 2026 JOZING wholesale ceramic tableware PDF catalog and price list. Send your selected product codes and quantities for a wholesale quotation.`;
+const catalogDescription = `Download the ${catalogPdf.pages}-page 2026 JOZING wholesale ceramic tableware PDF catalog & price list. Send product codes and quantities for a B2B quote.`;
 export const metadata: Metadata = {
   title: catalogTitle,
   description: catalogDescription,
