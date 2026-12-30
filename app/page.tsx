@@ -27,7 +27,7 @@ import { HomeShowcase } from "./home-showcase";
 import { productSlug } from "./product-utils";
 import { ProductCard } from "./product-card";
 
-const homeTitle = "Wholesale Ceramic Tableware Supplier | Ready Stock & OEM | JOZING";
+const homeTitle = "Wholesale Ceramic Tableware | Ready Stock & OEM | JOZING";
 const homeDescription = "Source wholesale ceramic plates, bowls, mugs and dinnerware from Chaozhou, China. Compare ready stock by piece, carton or ton and request custom OEM/ODM supply.";
 export const metadata: Metadata = {
   title: homeTitle,

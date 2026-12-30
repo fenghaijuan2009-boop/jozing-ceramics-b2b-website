@@ -3,6 +3,15 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Submission mode: changed (incremental, default) or all (full sitemap)"
+        required: false
+        default: "changed"
+        type: choice
+        options:
+          - changed
+          - all
 permissions:
   contents: read
   statuses: read
@@ -15,6 +24,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -33,5 +44,10 @@ jobs:
           done
           echo "Timed out waiting for Vercel; no URLs submitted."
           exit 1
-      - name: Notify search engines using the live sitemap
-        run: node scripts/submit-indexnow.mjs
+      - name: Notify search engines (incremental on push; optional full sitemap on manual dispatch)
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" = "all" ]; then
+            node scripts/submit-indexnow.mjs --all
+          else
+            node scripts/submit-indexnow.mjs --changed
+          fi

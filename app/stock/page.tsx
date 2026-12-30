@@ -8,8 +8,8 @@ import { SiteFooter, SiteHeader } from "../site-shell";
 import { ListingUpdate } from "../listing-update";
 import { CatalogLink } from "./catalog-link";
 
-const stockTitle = "Wholesale Ceramic Tableware Ready Stock: Prices & MOQ | JOZING";
-const stockDescription = "Source wholesale ceramics and ready-stock tableware direct from Chaozhou ceramic wholesalers. Compare bulk plates, mugs, bowls & dinnerware sets by piece, carton or ton.";
+const stockTitle = "Wholesale Ceramic Tableware Ready Stock & MOQ | JOZING";
+const stockDescription = "Source wholesale ceramics and ready-stock tableware from Chaozhou. Compare bulk plates, mugs, bowls & dinnerware sets by piece, carton or ton with MOQ.";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/stock/" },

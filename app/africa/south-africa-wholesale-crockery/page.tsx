@@ -8,7 +8,7 @@ import styles from "../../es/es-landing.module.css";
 import { InquiryForm } from "../../inquiry-form";
 
 const pagePath = "/africa/south-africa-wholesale-crockery/";
-const pageTitle = "Wholesale Crockery South Africa | Durban & Cape Town | JOZING";
+const pageTitle = "Wholesale Crockery South Africa: Durban & Cape Town | JOZING";
 const pageDescription =
   "Compare fixed-size catering plates and mixed ceramic stocklots from China. Estimate the goods cost and request freight to Durban or Cape Town.";
 

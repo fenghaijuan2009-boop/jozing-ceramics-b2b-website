@@ -1,7 +1,5 @@
-import { whiteMixName } from "./product-utils";
-
 export const productSeoTitles: Record<string, string> = {
-  "JZ-A11000037703372-MIX": whiteMixName,
+  "JZ-A11000037703372-MIX": "Mixed White Ceramic Dinnerware by Ton ($300.80+) | JOZING",
   "JZ-A11000037361126": "10.8-Inch Red Porcelain Dinner Plates Wholesale | JOZING",
   "JZ-A11000038535422": "Pink Lotus Porcelain Soup Spoons Wholesale | 288 per Carton",
   "JZ-A1601730386649": "Wholesale Round-Belly Porcelain Coffee Mugs | 400–450 mL",
@@ -201,8 +199,8 @@ export const buyingSummaries: Record<string, string> = {
 };
 
 export const productSeoDescriptions: Record<string, string> = {
-  "JZ-A11000037703372-MIX": "Buy mixed white ceramic plates, bowls, mugs and serving dishes by the ton. MOQ 1 ton. US$300.80 per ton for 28+ tons. Watch the carton video.",
   ...buyingSummaries,
+  "JZ-A11000037703372-MIX": "Buy mixed white ceramic plates, bowls, mugs and serving dishes by the ton. MOQ 1 ton. US$300.80 per ton for 28+ tons. Watch the carton video.",
   "JZ-A11000037361126": "Source 10.8-inch glossy red porcelain dinner plates for weddings, banquets and Christmas dining. US$0.60 per plate, MOQ 200. Request a wholesale quote from JOZING.",
   "JZ-A1601682686265": "Wholesale cute ceramic soup & cereal bowls with handles in fruit & cartoon patterns (15 cm bowl, 20 cm with handle). $0.82/pc at 520+ pcs; $0.76 at 10,000+.",
   "JZ-A11000037474766": "Wholesale oven-safe mini ceramic cocottes with matching lids in 4 colors (13.5–19 cm across handles). From $0.33–$0.37/pc by variant, MOQ 200 pieces.",
