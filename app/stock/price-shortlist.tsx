@@ -49,7 +49,7 @@ export function PriceShortlist({ title, intro, category, products, count }: Prop
         return <article key={product.code} className={styles.card}>
           <div className={styles.product}>
             <div className={styles.photo}>
-              <a href={href} aria-label={label}><Image unoptimized loading="eager" src={image?.["360"] ?? product.image} alt="" width={90} height={90} fetchPriority={index === 0 ? "high" : "auto"} /></a>
+              <a href={href} aria-label={label}><Image unoptimized loading="eager" src={image?.["360"] ?? product.image} alt={label} width={90} height={90} fetchPriority={index === 0 ? "high" : "auto"} /></a>
               <ProductVideoButton code={product.code} name={product.name} href={href} />
             </div>
             <a href={href}><small>{product.code}</small><strong>{label}</strong></a>

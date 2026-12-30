@@ -58,7 +58,7 @@ export function ProductGallery({ images, productName, videoId, videoSrc, startMu
           onClick={() => setActive(cover && !playing ? "video" : index)}
           aria-label={cover ? (playing ? "Show video cover" : "Play product video") : `View product image ${index + 1} of ${images.length}`}
           aria-pressed={selected}>
-          <Image src={(thumbnails as Record<string, string>)[image] ?? image} width={280} height={280} alt="" loading="lazy" />
+          <Image src={(thumbnails as Record<string, string>)[image] ?? image} width={280} height={280} alt={`${productName} thumbnail ${index + 1}`} loading="lazy" />
           {cover && <PlayIcon />}
         </button>;
       })}

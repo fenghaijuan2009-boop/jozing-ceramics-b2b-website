@@ -89,13 +89,13 @@ export function CountryExamples({ markets }: { markets: readonly Market[] }) {
         return <article key={key} id={key} className={styles.example}>
           <header><p>China to {country}</p><h2>{port}</h2></header>
           <a href={productUrl} className={styles.product}>
-            <Image src={product.image} alt="" width={80} height={80} loading="lazy" />
+            <Image src={product.image} alt={`${item.title} for ${country} (${port})`} width={80} height={80} loading="lazy" />
             <span><strong>{item.title}</strong><small>{product.code} · View lot ↗</small></span>
           </a>
           <div className={styles.math}><span>{amount} × {tier.price}</span><strong>{usd.format(quantity * price)}</strong></div>
           <small>Goods only · {band} price tier</small>
           <p>{item.note}</p>
-          <a className={styles.action} data-port-quote={key} href={"/contact/?" + params.toString()}>Edit {port} quote request <span aria-hidden="true">→</span></a>
+          <a className={styles.action} data-port-quote={key} href={"/contact/?" + params.toString()} rel="nofollow">Edit {port} quote request <span aria-hidden="true">→</span></a>
         </article>;
       })}
     </div>

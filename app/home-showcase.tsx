@@ -36,7 +36,7 @@ function Film({ slide, active, playing, first }: { slide: Slide; active: boolean
     onTransitionEnd={event => {
       if (!active && event.propertyName === "opacity" && film.current?.readyState) film.current.currentTime = 0;
     }}>
-    <img src={base + ".webp"} alt="" width="960" height="960" fetchPriority={first ? "high" : "low"} />
+    <img src={base + ".webp"} alt={slide.alt} width="960" height="960" fetchPriority={first ? "high" : "low"} />
     <video ref={film} muted playsInline preload="none" width="960" height="960" />
   </div>;
 }
@@ -123,7 +123,7 @@ export function HomeShowcase({ slides }: { slides: Slide[] }) {
       <div className={styles.controls}>
         <div className={styles.picker} role="group" aria-label="Choose a product">
           {slides.map((slide, i) => <button key={slide.image} type="button" aria-label={`Show ${slide.name}`} aria-pressed={index === i} onClick={() => setIndex(i)}>
-            <img src={`/showcase/${slide.image}-thumb.webp`} alt="" width="144" height="144" />
+            <img src={`/showcase/${slide.image}-thumb.webp`} alt={`${slide.name} preview`} width="144" height="144" />
           </button>)}
         </div>
         <div className={styles.count} aria-hidden="true">
