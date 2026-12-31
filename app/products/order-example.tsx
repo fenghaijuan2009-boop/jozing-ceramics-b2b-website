@@ -4,6 +4,34 @@ import type { StockLot } from "../page";
 import styles from "./order-example.module.css";
 
 const guidance: Record<string, { detail: string; href: string; label: string }> = {
+  "JZ-A1601734670031": {
+    detail: "Allow one dish per sauce at each place setting. Tell us how many settings you need and where the order will ship.",
+    href: "/stock/ceramic-plates/", label: "Compare wholesale plates",
+  },
+  "JZ-A11000037517123": {
+    detail: "For event orders, send the place count and any spare plates you need. Ask for the proposed rim protection and carton dimensions.",
+    href: "/stock/ceramic-plates/", label: "Compare wholesale plates",
+  },
+  "JZ-A11000037282327": {
+    detail: "A 200-piece order covers 200 individual bowls. Ask us for the packed carton weight and volume to estimate freight.",
+    href: "/stock/ceramic-bowl/", label: "Compare wholesale bowls",
+  },
+  "JZ-A1601667916680": {
+    detail: "Ask for the current packing list and photos of open cartons. The share of larger platters affects the piece count per ton.",
+    href: "/stock/hot-sale-by-ton-carton/", label: "Compare lots by weight and carton",
+  },
+  "JZ-A1601677879728": {
+    detail: "For a 15-ton order, the unit price drops to US$722 per ton. Ask for the current mix, packing weights and shipment volume.",
+    href: "/stock/hot-sale-by-ton-carton/", label: "Compare lots by weight and carton",
+  },
+  "JZ-A11000038535422": {
+    detail: "Two cartons contain 576 spoons in 48 boxes of 12. Send your destination port for a freight quote.",
+    href: "/stock/dinner-set-tableware/", label: "Compare wholesale tableware",
+  },
+  "JZ-A1601782212844": {
+    detail: "The example uses 8-inch plates. For 200 of the 10-inch size, the goods total is US$166. Send quantities by size so we can confirm the order mix.",
+    href: "/stock/ceramic-plates/", label: "Compare wholesale plates",
+  },
   "JZ-A1601687735580": {
     detail: "The price covers one spoon. Send the quantity you need in each color and your destination port for a packing and freight quote.",
     href: "/stock/dinner-set-tableware/", label: "Compare wholesale tableware",

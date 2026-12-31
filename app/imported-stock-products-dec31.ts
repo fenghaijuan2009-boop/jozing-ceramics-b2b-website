@@ -1,8 +1,10 @@
 import type { StockLot } from "./page";
+import { dec31Dinnerware } from "./imported-stock-dinnerware-dec31";
 import { productSlug } from "./product-utils";
 
 const directory = "/products/import-1601687735580";
 export const dec31StockProducts: StockLot[] = [
+  ...dec31Dinnerware,
   {
     code: "JZ-A1601687735580",
     name: "Wholesale Stackable Ceramic Soup Spoons with Heart-Shaped Grips",
@@ -44,6 +46,10 @@ export const dec31StockProducts: StockLot[] = [
 export const dec31StockPaths = new Set([
   "/stock/",
   "/stock/dinner-set-tableware/",
+  "/stock/ceramic-plates/",
+  "/stock/ceramic-bowl/",
+  "/stock/hot-sale-by-ton-carton/",
+  "/products/wholesale-pink-lotus-porcelain-soup-spoons-for-wonton-pho-288-per-carton/",
   "/stock/catalog/",
   ...dec31StockProducts.map(item => "/products/" + productSlug(item.name) + "/"),
 ]);

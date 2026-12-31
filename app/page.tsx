@@ -1527,13 +1527,9 @@ export const oemProducts = allProducts.filter(product => oemProductCodes.include
 
 const showcaseSlides = [
   { code: "JZ-A11000035990498", name: "Casserole set", image: "white-casseroles", alt: "three white embossed casseroles with glass lids" },
-  {
-    name: "Square plates", image: "square-plates", alt: "white square porcelain plates with hammered rims",
-    href: "/contact/?product=White%20square%20plates%20with%20hammered%20rims%20%281601782212844%29&source=%2F",
-  },
+  { code: "JZ-A1601782212844", name: "Square plates", image: "square-plates", alt: "white square porcelain plates with hammered rims" },
   { code: "2026071501", name: "Blue leaf plate", image: "blue-leaf", alt: "white serving plate with a blue leaf pattern and a wavy rim" },
-].map(({ code, href, ...slide }) => {
-  if (href) return { ...slide, href };
+].map(({ code, ...slide }) => {
   const item = stockLots.find(product => product.code === code);
   if (!item) throw new Error("Unknown home showcase product " + code);
   return { ...slide, code: item.code, href: "/products/" + productSlug(item.name) + "/" };

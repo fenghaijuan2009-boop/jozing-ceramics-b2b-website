@@ -1,4 +1,10 @@
 export const productSeoTitles: Record<string, string> = {
+  "JZ-A1601734670031": "3.7-Inch Porcelain Sauce Dishes Wholesale | JOZING",
+  "JZ-A11000037517123": "8-Inch Gold-Rim Porcelain Plates Wholesale | JOZING",
+  "JZ-A11000037282327": "Pink Marble Salad & Pasta Bowls Wholesale, 21 cm | JOZING",
+  "JZ-A1601667916680": "Gold-Rim White Ceramic Dinnerware by the Ton | JOZING",
+  "JZ-A1601677879728": "Matte Black Stoneware Dinnerware by the Ton | JOZING",
+  "JZ-A1601782212844": "White Square Porcelain Plates, 8 & 10 Inch | JOZING",
   "JZ-A1601687735580": "Wholesale Ceramic Soup Spoons | 14.5 cm, 3 Colors | JOZING",
   "JZ-A1601783911911": "Wholesale 450 mL Bohemian Ceramic Coffee Mugs | JOZING",
   "JZ-A11000037703372-MIX": "Mixed White Ceramic Dinnerware by Ton ($300.80+) | JOZING",
@@ -104,6 +110,12 @@ export const productSeoTitlesBySlug: Record<string, string> = {
 };
 
 export const buyingSummaries: Record<string, string> = {
+  "JZ-A1601734670031": "Serve soy sauce, chili oil or chopped herbs in individual 9.5 cm dishes. The white porcelain dishes stack between services and cost US$0.07 each at 2,400 pieces.",
+  "JZ-A11000037517123": "A polished gold band frames a white coupe plate for starters, salads and desserts. Order 200 or more at US$0.45 per plate.",
+  "JZ-A11000037282327": "These stackable porcelain bowls measure 21 cm across and 7 cm high. The pink marble pattern extends inside the bowl. MOQ 200 pieces at US$0.90 each.",
+  "JZ-A1601667916680": "Source a mixed lot of large white plates, bowls and oval platters with electroplated gold edges. Pricing starts at one ton for US$899. The mix varies by carton.",
+  "JZ-A1601677879728": "Compare smooth and textured black plates, bowls and serving platters in one mixed lot. Orders start at US$737 for one ton. The price drops to US$707 per ton at 28 tons.",
+  "JZ-A1601782212844": "Choose the 8-inch plate at US$0.53 or the 10-inch plate at US$0.83. Both have a wide hammered rim and a smooth white center. Minimum order 200 pieces.",
   "JZ-A1601687735580": "Choose white, pastel yellow or blush pink. Each 14.5 cm spoon is priced individually, starting at US$0.19 for 500 pieces and US$0.17 for 8,000 or more.",
   "JZ-A1601783911911": "Five geometric prints, each with a glazed interior and a white handle. US$0.45 per mug at 200 pieces, US$0.42 at 1,000 and US$0.39 at 4,900 or more.",
   "JZ-A11000037703372-MIX": "Mixed clearance lots of large white plates, bowls, mugs and serving dishes. Order from 1 ton. Ask for current carton photos and a packing list to confirm the mix.",
@@ -204,6 +216,12 @@ export const buyingSummaries: Record<string, string> = {
 
 export const productSeoDescriptions: Record<string, string> = {
   ...buyingSummaries,
+  "JZ-A1601734670031": "Buy stackable white porcelain dipping dishes for sushi bars and caterers. Diameter 9.5 cm, height 2.5 cm. US$0.07 per dish with a 2,400-piece minimum.",
+  "JZ-A11000037517123": "Source 8-inch white porcelain coupe plates with an electroplated gold rim for weddings, hotels and banquets. US$0.45 each, MOQ 200 pieces.",
+  "JZ-A11000037282327": "Wholesale 21 cm porcelain serving bowls with a glossy pink marble pattern. Stackable for restaurants and catering. US$0.90 each, minimum 200 bowls.",
+  "JZ-A1601667916680": "Wholesale white ceramic plates, bowls and oval platters with gold edges at US$899 per ton. MOQ 1 ton. Request carton photos and the current mix.",
+  "JZ-A1601677879728": "Bulk matte black stoneware plates, bowls and serving platters. US$737 per ton from 1 ton, US$722 from 15 tons and US$707 from 28 tons. Ask for the mix.",
+  "JZ-A1601782212844": "Buy stackable white square porcelain plates with textured rims for hotels and catering. 8 inch at US$0.53, 10 inch at US$0.83. MOQ 200 pieces.",
   "JZ-A1601687735580": "Order 14.5 cm stackable ceramic soup spoons with heart-shaped grips in white, yellow or pink. MOQ 500 at US$0.19 each. US$0.17 each for 8,000+ pieces.",
   "JZ-A1601783911911": "Shop 450 mL bohemian ceramic coffee mugs in five geometric designs for cafés and gift shops. MOQ 200 at US$0.45 each, or US$0.39 each for 4,900+ mugs.",
   "JZ-A11000037703372-MIX": "Buy mixed white ceramic plates, bowls, mugs and serving dishes by the ton. MOQ 1 ton. US$300.80 per ton for 28+ tons. Watch the carton video.",
