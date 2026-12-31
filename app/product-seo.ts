@@ -1,4 +1,5 @@
 export const productSeoTitles: Record<string, string> = {
+  "JZ-A1601687735580": "Wholesale Ceramic Soup Spoons | 14.5 cm, 3 Colors | JOZING",
   "JZ-A1601783911911": "Wholesale 450 mL Bohemian Ceramic Coffee Mugs | JOZING",
   "JZ-A11000037703372-MIX": "Mixed White Ceramic Dinnerware by Ton ($300.80+) | JOZING",
   "JZ-A11000037361126": "10.8-Inch Red Porcelain Dinner Plates Wholesale | JOZING",
@@ -103,6 +104,7 @@ export const productSeoTitlesBySlug: Record<string, string> = {
 };
 
 export const buyingSummaries: Record<string, string> = {
+  "JZ-A1601687735580": "Choose white, pastel yellow or blush pink. Each 14.5 cm spoon is priced individually, starting at US$0.19 for 500 pieces and US$0.17 for 8,000 or more.",
   "JZ-A1601783911911": "Five geometric prints, each with a glazed interior and a white handle. US$0.45 per mug at 200 pieces, US$0.42 at 1,000 and US$0.39 at 4,900 or more.",
   "JZ-A11000037703372-MIX": "Mixed clearance lots of large white plates, bowls, mugs and serving dishes. Order from 1 ton. Ask for current carton photos and a packing list to confirm the mix.",
   "JZ-A11000037361126": "Order glossy red porcelain dinner plates for weddings, hotel banquets and holiday events. The 27.5 cm plate costs US$0.60 each, with a 200-piece minimum.",
@@ -202,6 +204,7 @@ export const buyingSummaries: Record<string, string> = {
 
 export const productSeoDescriptions: Record<string, string> = {
   ...buyingSummaries,
+  "JZ-A1601687735580": "Order 14.5 cm stackable ceramic soup spoons with heart-shaped grips in white, yellow or pink. MOQ 500 at US$0.19 each. US$0.17 each for 8,000+ pieces.",
   "JZ-A1601783911911": "Shop 450 mL bohemian ceramic coffee mugs in five geometric designs for cafés and gift shops. MOQ 200 at US$0.45 each, or US$0.39 each for 4,900+ mugs.",
   "JZ-A11000037703372-MIX": "Buy mixed white ceramic plates, bowls, mugs and serving dishes by the ton. MOQ 1 ton. US$300.80 per ton for 28+ tons. Watch the carton video.",
   "JZ-A11000037361126": "Wholesale 10.8-inch glossy red porcelain dinner plates for weddings, banquets and holiday dining. US$0.60/pc, MOQ 200. Request a quote from JOZING.",

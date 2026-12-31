@@ -80,6 +80,7 @@
 .product-film-play:focus-visible .product-play-icon { background: rgba(24, 10, 13, .82); }
 .product-film-play:focus-visible { outline: 3px solid #102e29; outline-offset: -5px; }
 .product-film-play:focus-visible .product-play-icon { outline: 3px solid #ffcd67; outline-offset: 4px; }
+[data-product-code="JZ-A1601687735580"] .product-gallery-thumbs:has(> :first-child:nth-last-child(6)),
 .product-gallery-thumbs:has(> .product-film-thumb:first-child:nth-last-child(6)) {
   grid-template-columns: repeat(6, minmax(0, 1fr));
 }
