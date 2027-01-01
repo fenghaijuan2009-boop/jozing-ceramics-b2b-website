@@ -24,6 +24,7 @@ export const metadata: Metadata = {
     canonical: arabicPath,
     languages: {
       ar: arabicPath,
+      "ar-SA": "/ar/saudi-ceramic-tableware-mugs-wholesale/",
       "ar-EG": "/ar/egypt-porcelain-plates-wholesale/",
       en: englishPath,
       fr: frenchPath,

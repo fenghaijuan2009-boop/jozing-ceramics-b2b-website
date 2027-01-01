@@ -21,6 +21,7 @@ export const metadata: Metadata = {
     canonical: pagePath,
     languages: {
       "pt-BR": pagePath,
+      "pt-PT": "/pt/loica-pratos-restaurante-portugal/",
       pt: pagePath,
     },
   },

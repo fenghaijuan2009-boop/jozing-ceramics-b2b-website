@@ -13,6 +13,7 @@ export const esNavPages = [
   { href: "/es/vajilla-de-porcelana-por-mayor/", label: "Porcelana" },
   { href: "/es/vajilla-hosteleria-espana/", label: "España (Hostelería)" },
   { href: "/es/mugs-vajillas-por-mayor-colombia/", label: "Colombia" },
+  { href: "/es/vajillas-por-mayor-ecuador/", label: "Ecuador" },
   { href: "/es/vajillas-mayoreo-mexico/", label: "México (Mayoreo)" },
   { href: "/es/importar-vajilla-de-china-a-bolivia/", label: "Bolivia" },
   { href: "/es/venezuela/", label: "Venezuela" },
