@@ -7,9 +7,9 @@ import styles from "../../es/es-landing.module.css";
 import { InquiryForm } from "../../inquiry-form";
 
 const pagePath = "/pt/pratos-canecas-porcelana-atacado/";
-const pageTitle = "Pratos de Porcelana, Canecas e Xícaras Atacado | JOZING";
+const pageTitle = "Pratos Restaurante Atacado, Porcelana e Canecas | JOZING";
 const pageDescription =
-  "Pratos de porcelana branco atacado para restaurantes, canecas de porcelana por atacado (caixa 60 un.) e xícaras atacado direto da China para o Brasil.";
+  "Pratos restaurante atacado em porcelana branca (desde US$ 0,34), travessas, xícaras e canecas caixa fechada (60 un.) direto de fábrica na China para o Brasil.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Ol%C3%A1%20JOZING%2C%20escrevo%20do%20Brasil%20(p%C3%A1gina%20pt%2Fpratos-canecas-porcelana-atacado).%20Canal%20(Restaurante%20%2F%20Hotelaria%20%2F%20Atacadista)%3A%20___%20%2F%20Produto%3A%20___%20%2F%20Quantidade%3A%20___";
@@ -99,6 +99,11 @@ const mugRows: BrRow[] = [
     slug: "assorted-12oz-ceramic-coffee-mugs-by-the-carton",
     label: "Canecas 12 oz sortidas vendidas em caixa fechada (60 un.)",
     cells: ["60 canecas / caixa", "US$ 16,10 · 14,60 · 13,40 · 12,70 / cx", "6–39 · 40–99 · 100–999 · ≥1.000 cx", "Revenda Brás / 25 de Março"],
+  },
+  {
+    slug: "wholesale-450-ml-bohemian-ceramic-coffee-mugs-in-5-geometric-designs",
+    label: "Canecas boêmias de cerâmica 450 ml em 5 estampas geométricas",
+    cells: ["450 ml (5 desenhos)", "US$ 0,45 · 0,42 · 0,39 / peça", "200–999 · 1.000–4.899 · ≥4.900", "Cafeterias, presentes e varejo"],
   },
   {
     slug: "wholesale-400-450-ml-round-belly-porcelain-coffee-mugs-with-color-matched-rims-handles",
@@ -315,14 +320,14 @@ export default function BrazilPlatesMugsWholesalePage() {
 
       <section className={styles.hero}>
         <div>
-          <p className={styles.eyebrow}>LINHA BRANCA HOTELARIA &amp; CANECAS CAIXA FECHADA → BRASIL</p>
-          <h1>Pratos de porcelana para restaurante, canecas de porcelana por atacado e xícaras atacado</h1>
+          <p className={styles.eyebrow}>PRATOS RESTAURANTE ATACADO · LINHA BRANCA HOTELARIA &amp; CANECAS → BRASIL</p>
+          <h1>Pratos restaurante atacado: porcelana branca, canecas em caixa fechada e xícaras para o Brasil</h1>
           <p className={styles.badges}>Pratos brancos desde US$ 0,34 (5.000+ un.) · Canecas US$ 0,21 (10.000+ un.) · Caixa 60 un. a US$ 12,70 (1.000+ cx)</p>
           <p>
-            Esta página reúne as linhas da JOZING mais buscadas por importadores de <strong>pratos de porcelana</strong>,{" "}
-            <strong>louças para restaurante atacado</strong>, <strong>redes de hotelaria e buffets</strong> e{" "}
-            <strong>atacado de canecas de porcelana</strong> (incluindo <strong>caneca branca atacado</strong> e{" "}
-            <strong>xícaras atacado</strong>) no Brasil. Todos os códigos abaixo podem ser consolidados em um único
+            Esta página reúne as linhas da JOZING mais buscadas por importadores de <strong>pratos restaurante atacado</strong>,{" "}
+            <strong>pratos de porcelana atacado</strong>, <strong>redes de hotelaria e buffets</strong> e{" "}
+            <strong>atacado de canecas de porcelana</strong> (incluindo <strong>caneca branca atacado</strong>, canecas boêmias
+            450 ml e <strong>xícaras atacado</strong>) no Brasil. Todos os códigos abaixo podem ser consolidados em um único
             contêiner misto.
           </p>
           <p>
@@ -359,7 +364,7 @@ export default function BrazilPlatesMugsWholesalePage() {
       </section>
 
       <section className={styles.section}>
-        <h2>1. Pratos de porcelana branco atacado para restaurante, hotelaria e buffets</h2>
+        <h2>1. Pratos restaurante atacado: porcelana branca para restaurantes, hotelaria e buffets</h2>
         <p className={styles.disclaimer}>
           Valores de referência em USD na origem por faixa de quantidade. Solicite fotos recentes, peso líquido/bruto por
           caixa e cotação FOB/CIF para o seu porto brasileiro.

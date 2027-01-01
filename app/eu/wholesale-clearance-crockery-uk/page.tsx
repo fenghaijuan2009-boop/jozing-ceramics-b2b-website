@@ -241,8 +241,8 @@ export default function EuUkWholesaleClearancePage() {
             <Link href="/fr/destockage-vaisselle-grossiste/" lang="fr">
               Français (Déstockage)
             </Link>
-            <Link href="/es/vajilla-por-mayor/" lang="es">
-              Español
+            <Link href="/es/vajilla-hosteleria-espana/" lang="es-ES">
+              Español (España)
             </Link>
             <Link href="/stock/hot-sale-by-ton-carton/">Ton Stocklots</Link>
             <Link href="/factory/test-reports/">EU Test Reports</Link>
@@ -321,8 +321,8 @@ export default function EuUkWholesaleClearancePage() {
             Français : Déstockage vaisselle &amp; grossiste assiettes (FR/BE/CH)
           </Link>{" "}
           ·{" "}
-          <Link href="/es/vajilla-por-mayor/" lang="es">
-            Español: Vajilla y platos por mayor
+          <Link href="/es/vajilla-hosteleria-espana/" lang="es-ES">
+            Español: Vajilla hostelería y platos al por mayor (España)
           </Link>
           .
         </div>

@@ -7,9 +7,9 @@ import styles from "../../es/es-landing.module.css";
 import { InquiryForm } from "../../inquiry-form";
 
 const pagePath = "/na/wholesale-closeout-dinnerware-us-canada/";
-const pageTitle = "Wholesale Closeout Dinnerware & Bulk Plates US/CA | JOZING";
+const pageTitle = "Restaurant Plates Wholesale & Bulk Mugs US/CA | JOZING";
 const pageDescription =
-  "Closeout white ceramic plates, bowls & 60-piece coffee mug cartons by ton or case from China for US & Canada dollar stores, liquidators & wholesalers.";
+  "Restaurant plates wholesale ($0.17–$0.51), bulk ceramic coffee mugs (60-pc cases from $12.70) & closeout dinnerware by ton ($228/t) from China for US & Canada.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hello%20JOZING%2C%20I%20am%20a%20US%20%2F%20Canada%20B2B%20dinnerware%20buyer%20(page%20na%2Fwholesale-closeout-dinnerware-us-canada).%20Port%20%2F%20State%3A%20___%20%2F%20Product%20code%3A%20___%20%2F%20Quantity%3A%20___";
@@ -114,6 +114,11 @@ const mugCartonRows: Row[] = [
     slug: "assorted-12oz-ceramic-coffee-mugs-by-the-carton",
     label: "Assorted 12 oz Ceramic Coffee Mugs by Case / Carton",
     cells: ["12–13.5 oz (350–400 ml)", "$16.10 · $14.60 · $13.40 · $12.70 / ctn", "6–39 · 40–99 · 100–999 · ≥1,000 cartons", "60 mugs / case (dollar store closeout)"],
+  },
+  {
+    slug: "wholesale-450-ml-bohemian-ceramic-coffee-mugs-in-5-geometric-designs",
+    label: "450 mL Bohemian Ceramic Coffee Mugs (5 Geometric Designs)",
+    cells: ["15.2 oz (450 ml)", "$0.45 · $0.42 · $0.39 / pc", "200–999 · 1,000–4,899 · ≥4,900 pcs", "Gift shops, cafés & boutique retail"],
   },
   {
     slug: "wholesale-ready-stock-ceramic-coffee-mug-cute-3d-porcelain-cups",
@@ -257,14 +262,15 @@ export default function NorthAmericaCloseoutDinnerwarePage() {
 
       <section className={styles.hero}>
         <div>
-          <span className={styles.eyebrow}>US &amp; CANADA · CLOSEOUT CERAMIC DINNERWARE, BULK WHITE PLATES &amp; MUGS</span>
-          <h1>Wholesale Closeout Ceramic Dinnerware, Bulk White Plates &amp; Coffee Mugs for US &amp; Canada</h1>
+          <span className={styles.eyebrow}>US &amp; CANADA · RESTAURANT PLATES WHOLESALE, BULK CERAMIC MUGS &amp; CLOSEOUTS</span>
+          <h1>Restaurant Plates Wholesale, Bulk Ceramic Coffee Mugs &amp; Closeout Dinnerware for US &amp; Canada</h1>
           <p>
-            Source closeout ceramic tableware from our 6,000 m² Chaozhou warehouse: assorted white plates
-            and bowls by the ton from <strong>$228/ton at 28+ tons</strong>, white ramekins from <strong>$0.10/pc</strong>, cheap
-            white ceramic plates from <strong>$0.17/pc</strong>, and 60-piece 12 oz coffee mug cases from{" "}
-            <strong>$12.70/carton at 1,000+ cartons</strong>. Built for US &amp; Canadian dollar-store chains, closeout liquidators,
-            cash-and-carry importers and restaurant supply distributors.
+            Source <strong>restaurant plates wholesale</strong>, <strong>bulk ceramic coffee mugs</strong> and closeout
+            dinnerware direct from our 6,000 m² Chaozhou warehouse: fixed-size white restaurant plates from{" "}
+            <strong>$0.17 to $0.51/pc</strong> (MOQ 200 pcs), 60-piece 12 oz bulk ceramic coffee mug cases from{" "}
+            <strong>$12.70/carton at 1,000+ cartons</strong>, white ramekins from <strong>$0.10/pc</strong>, and
+            assorted closeout white plates by the ton from <strong>$228/ton at 28+ tons</strong>. Built for US &amp;
+            Canadian restaurant supply dealers, dollar-store chains, closeout liquidators and hospitality importers.
           </p>
           <div className={styles.heroActions}>
             <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer" className={styles.waButton}>
@@ -385,10 +391,14 @@ export default function NorthAmericaCloseoutDinnerwarePage() {
       </section>
 
       <section id="plates" className={styles.section}>
-        <h2>2. Bulk White Dinner Plates, Restaurant Plates &amp; Ramekins (By Piece)</h2>
+        <h2>2. Restaurant Plates Wholesale: Bulk White Dinner Plates &amp; Ramekins (By Piece)</h2>
         <p>
           For restaurant supply dealers, catering rental houses and discount stores requiring uniform diameters rather
-          than assorted ton lots, combine these fast-moving white plates starting from 200 pieces per SKU.
+          than assorted ton lots, combine these fast-moving commercial white plates starting from 200 pieces per SKU.
+          Planning an opening order? Use our free{" "}
+          <Link href="/blog/how-many-plates-does-a-restaurant-need/">
+            interactive restaurant plate count &amp; 4-item opening mix calculator →
+          </Link>
         </p>
         <div className={styles.tableWrap}>
           <table className={styles.table}>
@@ -442,7 +452,7 @@ export default function NorthAmericaCloseoutDinnerwarePage() {
       </section>
 
       <section id="mugs" className={styles.section}>
-        <h2>3. Wholesale Coffee Mugs by Case (60 Pcs/Carton), Espresso Sets &amp; Boxed Sets</h2>
+        <h2>3. Bulk Ceramic Coffee Mugs (60-Pc Cases &amp; 450 mL Bohemian), Espresso &amp; Boxed Sets</h2>
         <p>
           Balance heavy ceramic plate tonnage with high-turn 60-piece 12 oz mug cartons (from $12.70/carton at 1,000+
           cartons), novelty 3D gift mugs, white café cup-and-saucer sets and 4-piece boxed dinnerware sets.
@@ -618,6 +628,8 @@ export default function NorthAmericaCloseoutDinnerwarePage() {
             <p>
               Explore related pages: <Link href="/stock/ceramic-plates/">Wholesale Ceramic Plates</Link> ·{" "}
               <Link href="/stock/ceramic-mug-cup/">Bulk Ceramic Mugs</Link> ·{" "}
+              <Link href="/blog/how-many-plates-does-a-restaurant-need/">Restaurant Plate Calculator</Link> ·{" "}
+              <Link href="/guides/chaozhou-ceramic-container-ton-benchmark-2026/">2026 Container &amp; Ton Guide</Link> ·{" "}
               <Link href="/es/vajillas-mayoreo-mexico/" lang="es">
                 Vajillas por Mayoreo México
               </Link>{" "}
