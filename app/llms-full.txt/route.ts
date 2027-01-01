@@ -80,6 +80,8 @@ export function GET() {
       `- 日本語 (日本向け — 業務用食器・白い食器卸売＆名入れマグカップOEM、食品衛生法対応案内): ${origin}/ja/ceramic-tableware-wholesale/`,
       `- 한국어 (한국向け — 업소용 그릇 도매·도자기 식기·머그컵 주문 제작 OEM 및 식약처 정밀검사 안내): ${origin}/ko/ceramic-tableware-wholesale/`,
       `- English (Southeast & South Asia — clearance ceramic tableware, cheap white plates & hotel stocklots by ton for MY, PH, BD, BN, MM, LA): ${origin}/sea/wholesale-ceramic-tableware/`,
+      `- English PH (Philippines — wholesale ceramic plates, porcelain dinnerware sets, hotelware cups & saucers & Divisoria ton stocklots for Manila, Cebu, Davao FCL & Guangzhou CBM forwarders): ${origin}/ph/wholesale-ceramic-plates-dinnerware-philippines/`,
+      `- English PH (Philippines — ceramic mug supplier: 60-pc 12 oz mug cartons, 450 mL Bohemian mugs, gift-box mugs & OEM kiln-fired corporate mugs for Manila, Cebu & Davao): ${origin}/ph/wholesale-ceramic-mugs-supplier-philippines/`,
       `- English IN (India — crockery wholesale, ceramic plates wholesale, bulk 60-pc coffee mug cartons & ton stocklots for Nhava Sheva, Mundra & Chennai): ${origin}/in/wholesale-crockery-ceramic-plates-india/`,
       `- Tiếng Việt (Việt Nam — bát đĩa nhà hàng, chén dĩa sứ trắng giá sỉ theo tấn về Hải Phòng & TP.HCM): ${origin}/vi/bat-dia-nha-hang-gia-si/`,
       `- Bahasa Indonesia (Indonesia — grosir piring keramik putih & peralatan hotel murah per lusin / ton ke Tanjung Priok & Surabaya): ${origin}/id/grosir-piring-keramik-hotel/`,
