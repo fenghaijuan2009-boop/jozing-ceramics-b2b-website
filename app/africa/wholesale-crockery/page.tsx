@@ -26,8 +26,8 @@ export const metadata: Metadata = {
       "en-ZW": "/africa/south-africa-wholesale-crockery/",
       "en-NG": "/africa/nigeria-wholesale-ceramic-plates/",
       "en-GH": "/africa/nigeria-wholesale-ceramic-plates/",
-      "en-KE": "/africa/east-africa-kenya-tanzania-crockery/",
-      "en-TZ": "/africa/east-africa-kenya-tanzania-crockery/",
+      "en-KE": "/ke/wholesale-ceramic-plates-crockery-kenya/",
+      "en-TZ": "/tz/wholesale-ceramic-plates-crockery-tanzania/",
       "en-UG": "/africa/east-africa-kenya-tanzania-crockery/",
       "en-ET": "/africa/east-africa-kenya-tanzania-crockery/",
       "fr-SN": "/fr/vaisselle-professionnelle/",
@@ -315,7 +315,9 @@ export default function AfricaWholesaleCrockeryPage() {
             </Link>
             <Link href="/africa/south-africa-wholesale-crockery/">South Africa</Link>
             <Link href="/africa/nigeria-wholesale-ceramic-plates/">Nigeria &amp; Ghana</Link>
-            <Link href="/africa/east-africa-kenya-tanzania-crockery/">East Africa (KE/TZ/ET)</Link>
+            <Link href="/ke/wholesale-ceramic-plates-crockery-kenya/">Kenya</Link>
+            <Link href="/tz/wholesale-ceramic-plates-crockery-tanzania/">Tanzania</Link>
+            <Link href="/africa/east-africa-kenya-tanzania-crockery/">East Africa</Link>
             <Link href="/fr/vaisselle-professionnelle/" lang="fr">
               Afrique (FR)
             </Link>

@@ -21,8 +21,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: pagePath,
     languages: {
-      "en-KE": pagePath,
-      "en-TZ": pagePath,
+      "en-KE": "/ke/wholesale-ceramic-plates-crockery-kenya/",
+      "en-TZ": "/tz/wholesale-ceramic-plates-crockery-tanzania/",
       "en-UG": pagePath,
       "en-RW": pagePath,
       "en-ET": pagePath,
@@ -268,8 +268,10 @@ export default function EastAfricaWholesaleCrockeryPage() {
           </Link>
           <nav className={styles.navLinks} aria-label="African market hubs">
             <Link href="/africa/wholesale-crockery/">Africa Hub</Link>
+            <Link href="/ke/wholesale-ceramic-plates-crockery-kenya/">Kenya (KE)</Link>
+            <Link href="/tz/wholesale-ceramic-plates-crockery-tanzania/">Tanzania (TZ)</Link>
             <Link href={pagePath} aria-current="page">
-              East Africa (KE / TZ / ET)
+              East Africa Hub
             </Link>
             <Link href="/africa/south-africa-wholesale-crockery/">South Africa</Link>
             <Link href="/africa/nigeria-wholesale-ceramic-plates/">Nigeria &amp; Ghana</Link>
@@ -306,6 +308,12 @@ export default function EastAfricaWholesaleCrockeryPage() {
             <a href="/JOZING-Stock-Ceramic-Catalog-2026.pdf" className={styles.textLink}>
               2026 PDF Catalog
             </a>
+            <Link href="/ke/wholesale-ceramic-plates-crockery-kenya/" className={styles.textLink}>
+              Dedicated Kenya Page →
+            </Link>
+            <Link href="/tz/wholesale-ceramic-plates-crockery-tanzania/" className={styles.textLink}>
+              Dedicated Tanzania Page →
+            </Link>
           </div>
           <p className={styles.heroCaption}>
             <span lang="sw">Kwa bei ya jumla, taja bidhaa, kiasi na bandari ya Mombasa au Dar es Salaam.</span>

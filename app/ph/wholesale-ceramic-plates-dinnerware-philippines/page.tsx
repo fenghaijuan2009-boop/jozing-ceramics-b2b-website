@@ -7,9 +7,9 @@ import styles from "../../es/es-landing.module.css";
 import { InquiryForm } from "../../inquiry-form";
 
 const pagePath = "/ph/wholesale-ceramic-plates-dinnerware-philippines/";
-const pageTitle = "Ceramic Plates, Hotelware & Dinnerware Philippines | JOZING";
+const pageTitle = "Wholesale Restaurant Plates & Hotel Crockery PH | JOZING";
 const pageDescription =
-  "Wholesale ceramic plates ($0.17–$0.51), porcelain dinnerware sets, hotel cups & saucers & Divisoria ton lots ($228/t) from China to Manila, Cebu & Davao.";
+  "Wholesale restaurant plates ($0.17–$0.51), porcelain bowls, hotel cups, tea cups & Divisoria ton lots ($228/t) from China to Manila, Cebu & Davao.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hello%20JOZING%2C%20I%20am%20a%20buyer%20%2F%20importer%20in%20the%20Philippines%20(page%20ph%2Fwholesale-ceramic-plates-dinnerware-philippines).%20City%2FPort%3A%20___%20%2F%20SKU%3A%20___%20%2F%20Qty%3A%20___";
@@ -69,14 +69,37 @@ const plateRows: Row[] = [
     cells: ["26.9 cm", "$0.51 / pc", "≥200 pcs", "Manila, Cebu & Boracay hotels/banquets"],
   },
   {
-    slug: "wholesale-7-5-inch-white-porcelain-shallow-serving-bowls-with-banded-rim",
-    label: "7.5\" White Porcelain Pasta & Rice Bowl with Banded Rim",
-    cells: ["19 cm · 0.53 kg", "$0.39 · $0.37 · $0.36 / pc", "200–499 · 500–999 · ≥1,000", "Cafés, pasta, rice bowls & catering"],
-  },
-  {
     slug: "wholesale-white-porcelain-serving-platters-curved-rectangular-trays-in-3-sizes",
     label: "White Porcelain Curved Rectangular Buffet Platters",
     cells: ["31 · 37 · 47 cm", "$0.40 · $0.54 · $1.26 / pc", "≥200 pcs / size", "Hotel buffets, fiesta & banquet platters"],
+  },
+];
+
+const bowlRows: Row[] = [
+  {
+    slug: "wholesale-white-porcelain-beaded-rim-plates-bowls-and-oval-platters",
+    label: "White Porcelain Beaded-Rim Bowls & Plates (4.5\" Bowl / 8.3\" & 9.8\" Plates)",
+    cells: ["4.5\" bowl · 8.3\"/9.8\" plate", "$0.22 (bowl) · $0.32 · $0.43 / pc", "≥200 pcs", "Restaurant side bowls, rice bowls & hotel suites"],
+  },
+  {
+    slug: "wholesale-7-5-inch-white-porcelain-shallow-serving-bowls-with-banded-rim",
+    label: "7.5\" White Porcelain Pasta, Salad & Shallow Serving Bowls",
+    cells: ["19 cm · 0.53 kg", "$0.39 · $0.37 · $0.36 / pc", "200–499 · 500–999 · ≥1,000", "Cafés, pasta bars, rice bowls & catering"],
+  },
+  {
+    slug: "white-ceramic-double-handle-soup-bowl-and-scalloped-saucer-set",
+    label: "White Ceramic Double-Handle Soup Bowl & Scalloped Saucer Set",
+    cells: ["15 × 10 × 5.5 cm + saucer", "$0.45 / set", "≥200 sets", "Hotel breakfast soup service & fine dining"],
+  },
+  {
+    slug: "wholesale-ceramic-fluted-bowls-white-porcelain-bulk-bowls-in-8-1-and-10-2-inch",
+    label: "White Fluted Porcelain Serving Bowls (8.1\" & 10.2\")",
+    cells: ["8.1\" · 10.2\" deep", "$0.67 · $0.87 / pc", "≥200 pcs", "Family-style Filipino dishes, pancit & sharing bowls"],
+  },
+  {
+    slug: "wholesale-ceramic-soup-bowls-7-inch-white-deep-round-bulk-bowls",
+    label: "7\" White Deep Round Commercial Soup & Noodle Bowls",
+    cells: ["7-inch deep round", "$1.27 / pc", "≥200 pcs", "Ramen, lomi, bulalo & hotel soup stations"],
   },
 ];
 
@@ -90,6 +113,16 @@ const cupSetRows: Row[] = [
     slug: "250ml-white-ceramic-coffee-cup-and-saucer-set-in-three-styles",
     label: "250 mL White Ceramic Cup & Saucer Set (3 Styles)",
     cells: ["250 ml cup + saucer", "$0.45 / set", "≥200 sets", "Metro Manila & Cebu coffee shops"],
+  },
+  {
+    slug: "wholesale-white-porcelain-tea-set-with-900ml-teapot-six-cups-and-tray",
+    label: "White Porcelain Tea Set (900 mL Teapot + 6 Tea Cups + Tray)",
+    cells: ["900 ml pot + 6×200 ml cups", "$2.99 · $2.84 · $2.54 / set", "48–103 · 104–299 · ≥300 sets", "Hotels, Chinese restaurants & gift wholesalers"],
+  },
+  {
+    slug: "assorted-ceramic-espresso-cup-and-saucer-sets-by-the-ton",
+    label: "150–200 mL Porcelain Cup & Saucer Sets Sold by Ton",
+    cells: ["150 & 200 ml sets", "$821 · $806 · $791 / ton", "1–9 · 10–27 · ≥28 tons", "Hospitality dealers & coffee supply distributors"],
   },
   {
     slug: "90ml-capacity-porcelain-espresso-cup-and-saucer-set-sell-by-ton",
@@ -161,9 +194,10 @@ function buildRowWa(code: string) {
 
 export default function PhilippinesCeramicPlatesPage() {
   const plateItems = plateRows.map((row) => ({ ...row, product: getEsProduct(row.slug) }));
+  const bowlItems = bowlRows.map((row) => ({ ...row, product: getEsProduct(row.slug) }));
   const cupItems = cupSetRows.map((row) => ({ ...row, product: getEsProduct(row.slug) }));
   const tonItems = tonRows.map((row) => ({ ...row, product: getEsProduct(row.slug) }));
-  const allItems = [...plateItems, ...cupItems, ...tonItems];
+  const allItems = [...plateItems, ...bowlItems, ...cupItems, ...tonItems];
 
   const schema = {
     "@context": "https://schema.org",
@@ -246,26 +280,39 @@ export default function PhilippinesCeramicPlatesPage() {
 
       <section className={styles.hero}>
         <div>
-          <span className={styles.eyebrow}>PHILIPPINES B2B · CERAMIC PLATES, HOTELWARE, DINNERWARE SETS &amp; DIVISORIA STOCK</span>
-          <h1>Wholesale Ceramic Plates, Porcelain Dinnerware &amp; Hotelware Direct from China to the Philippines</h1>
+          <span className={styles.eyebrow}>PHILIPPINES B2B · RESTAURANT PLATES, PORCELAIN BOWLS, HOTEL CROCKERY &amp; DIVISORIA STOCK</span>
+          <h1>Wholesale Restaurant Plates, Porcelain Bowls &amp; Hotel Crockery for the Philippines</h1>
           <p>
-            Skip extra trading layers and buy <strong>ceramic plates</strong>, <strong>porcelain dinnerware sets</strong>,{" "}
-            <strong>white hotelware cups &amp; saucers</strong> and <strong>cheap ceramic plates</strong> (<em>pinggan / plato wholesale</em>)
+            Skip extra trading layers and buy <strong>restaurant plates</strong>, <strong>porcelain plates</strong>,{" "}
+            <strong>commercial porcelain bowls</strong>, <strong>hotelware cups, saucers &amp; tea cups</strong>,{" "}
+            <strong>dinnerware sets Philippines</strong> and <strong>cheap ceramic plates</strong> (<em>pinggan / plato wholesale</em>)
             direct from our 6,000 m² Chaozhou warehouse in Guangdong—just a short sea transit from Manila and Cebu. Order
-            uniform white restaurant plates from <strong>$0.17–$0.51/pc</strong> (MOQ 200 pcs), boxed 4-piece dinnerware
-            sets at <strong>$2.32/set</strong>, or clearance ton stocklots from <strong>$228/ton (≥28 tons)</strong> via
-            full container or your Guangzhou/Yiwu CBM sea-cargo forwarder.
+            uniform white restaurant plates from <strong>$0.17–$0.51/pc</strong> (MOQ 200 pcs), porcelain bowls from{" "}
+            <strong>$0.22–$0.87/pc</strong>, boxed 4-piece dinnerware sets at <strong>$2.32/set</strong>, or clearance
+            ton stocklots from <strong>$228/ton (≥28 tons)</strong> via full container or your Guangzhou/Yiwu CBM sea-cargo forwarder.
           </p>
           <div className={styles.heroActions}>
             <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer" className={styles.waButton}>
               WhatsApp for Dated Stock Photos &amp; PH Quote
             </a>
             <a href="#ph-plates" className={styles.secondaryButton}>
-              View Plates, Hotelware &amp; Ton Prices ↓
+              Restaurant Plates ↓
+            </a>
+            <a href="#ph-bowls" className={styles.secondaryButton}>
+              Porcelain Bowls ↓
+            </a>
+            <a href="#ph-hotelware" className={styles.secondaryButton}>
+              Cups, Saucers &amp; Tea ↓
+            </a>
+            <a href="#ph-ton-lots" className={styles.secondaryButton}>
+              Divisoria Ton Lots ↓
             </a>
             <Link href="/ph/wholesale-ceramic-mugs-supplier-philippines/" className={styles.textLink}>
-              Looking for Bulk Ceramic Mugs PH? →
+              Divisoria Mugs Supplier &amp; Bulk Coffee Mugs PH →
             </Link>
+            <a href="/JOZING-Stock-Ceramic-Catalog-2026.pdf" className={styles.textLink}>
+              2026 PDF Catalog
+            </a>
           </div>
           <div className={styles.trustGrid}>
             <div className={styles.trustItem}>
@@ -303,11 +350,11 @@ export default function PhilippinesCeramicPlatesPage() {
       </section>
 
       <section id="ph-plates" className={styles.section}>
-        <h2>1. White Ceramic Dinner Plates, Catering Platters &amp; Restaurant Plates (MOQ 200 Pcs)</h2>
+        <h2>1. Wholesale Restaurant Plates, Porcelain Dinner Plates &amp; Buffet Platters (MOQ 200 Pcs)</h2>
         <p>
-          Designed for Philippine hotels, resorts (Boracay, Palawan, Cebu, Tagaytay), event caterers, restaurant groups
-          and wholesale kitchenware dealers needing uniform diameters and durable rims. Opening or restocking a venue?
-          Use our free{" "}
+          Built as a direct China <strong>plates supplier for the Philippines</strong>—serving Metro Manila, Cebu,
+          Boracay, Palawan, Tagaytay and Davao restaurants, hotels, event caterers and porcelain crockery dealers needing
+          uniform diameters and durable rims. Opening or restocking a venue? Use our free{" "}
           <Link href="/blog/how-many-plates-does-a-restaurant-need/">
             restaurant plate count &amp; 4-item opening mix calculator →
           </Link>
@@ -352,12 +399,63 @@ export default function PhilippinesCeramicPlatesPage() {
         </div>
       </section>
 
-      <section id="ph-hotelware" className={styles.section}>
-        <h2>2. Hotelware Cups &amp; Saucers, Wedding Plate Sets &amp; Boxed Dinnerware Sets</h2>
+      <section id="ph-bowls" className={styles.section}>
+        <h2>2. Commercial Porcelain Bowls, Soup Bowls &amp; Hotel Serving Bowls (MOQ 200 Pcs)</h2>
         <p>
-          Complete hotel coffee service, embossed banquet charger/dinner plate sets and retail-ready 4-piece porcelain
-          dinnerware sets. Need bulk 12 oz mugs, Bohemian mugs or corporate giveaway mugs? View our{" "}
-          <Link href="/ph/wholesale-ceramic-mugs-supplier-philippines/">Philippines Ceramic Mug Supplier page →</Link>
+          Heavy-duty white <strong>porcelain bowls</strong> and <strong>porcelain crockery</strong> ready for Philippine
+          noodle houses, pasta &amp; rice bowl cafés, hotel soup stations and family-style catering. Browse our full{" "}
+          <Link href="/stock/ceramic-bowl/">wholesale ceramic bowl catalog →</Link>
+        </p>
+        <div className={styles.tableWrap}>
+          <table className={styles.table}>
+            <thead>
+              <tr>
+                <th scope="col">Bowl &amp; SKU Code</th>
+                <th scope="col">Size / Format</th>
+                <th scope="col">Published USD Price</th>
+                <th scope="col">MOQ / Tiers</th>
+                <th scope="col">Best Fit in PH</th>
+                <th scope="col">Quote</th>
+              </tr>
+            </thead>
+            <tbody>
+              {bowlItems.map((item) => (
+                <tr key={item.slug}>
+                  <td>
+                    <div className={styles.productCell}>
+                      <Image src={item.product.image} alt={item.label} width={52} height={52} className={styles.productThumb} loading="lazy" />
+                      <div className={styles.productMeta}>
+                        <Link href={`/products/${item.slug}/`}>{item.label}</Link>
+                        <small>{item.product.code}</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td>{item.cells[0]}</td>
+                  <td className={styles.price}>{item.cells[1]}</td>
+                  <td>{item.cells[2]}</td>
+                  <td>{item.cells[3]}</td>
+                  <td>
+                    <a href={buildRowWa(item.product.code)} target="_blank" rel="noopener noreferrer" className={styles.rowWa}>
+                      Quote
+                    </a>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="ph-hotelware" className={styles.section}>
+        <h2>3. Hotelware Cups &amp; Saucers, White Tea Cups &amp; Boxed Dinnerware Sets Philippines</h2>
+        <p>
+          Complete hotel coffee service, white porcelain tea cups &amp; tea sets, embossed banquet plate sets and
+          retail-ready 4-piece <strong>dinnerware sets</strong>. See also{" "}
+          <Link href="/stock/ceramic-cup-saucers/">all wholesale cups &amp; saucers</Link>,{" "}
+          <Link href="/stock/dinner-set-tableware/">dinnerware sets</Link>, or our{" "}
+          <Link href="/ph/wholesale-ceramic-mugs-supplier-philippines/">
+            Divisoria mugs supplier &amp; bulk coffee mugs PH page →
+          </Link>
         </p>
         <div className={styles.tableWrap}>
           <table className={styles.table}>
@@ -400,7 +498,7 @@ export default function PhilippinesCeramicPlatesPage() {
       </section>
 
       <section id="ph-ton-lots" className={styles.section}>
-        <h2>3. Divisoria &amp; Bodega Cheap Ceramic Plates Sold by the Ton (From $228/Ton at 28+ Tons)</h2>
+        <h2>4. Divisoria &amp; Bodega Cheap Ceramic Plates Sold by the Ton (From $228/Ton at 28+ Tons)</h2>
         <p>
           Built for Divisoria, Tutuban, Baclaran, Cebu Carbon and Davao bodega wholesalers competing on lowest unit cost.
           Estimate landed cost per piece before shipping with our{" "}
@@ -452,7 +550,7 @@ export default function PhilippinesCeramicPlatesPage() {
       </section>
 
       <section id="ph-shipping" className={styles.section}>
-        <h2>4. Shipping Ceramic Plates from Chaozhou to Manila, Cebu &amp; Davao (4 Steps)</h2>
+        <h2>5. Shipping Ceramic Plates from Chaozhou to Manila, Cebu &amp; Davao (4 Steps)</h2>
         <div className={styles.stepGrid}>
           <div className={styles.stepCard}>
             <span>01</span>
@@ -490,7 +588,7 @@ export default function PhilippinesCeramicPlatesPage() {
       </section>
 
       <section id="faq" className={styles.section}>
-        <h2>5. Frequently Asked Questions — Philippine Ceramic Tableware Buyers</h2>
+        <h2>6. Frequently Asked Questions — Philippine Ceramic Tableware Buyers</h2>
         <div className={styles.faqList}>
           {faqs.map((item) => (
             <article key={item.q} className={styles.faqItem}>
@@ -526,9 +624,12 @@ export default function PhilippinesCeramicPlatesPage() {
             </ul>
             <p>
               Related pages:{" "}
-              <Link href="/ph/wholesale-ceramic-mugs-supplier-philippines/">PH Ceramic Mugs Supplier</Link> ·{" "}
-              <Link href="/sea/wholesale-ceramic-tableware/">Southeast Asia Hub</Link> ·{" "}
-              <Link href="/stock/ceramic-plates/">All Wholesale Plates</Link> ·{" "}
+              <Link href="/ph/wholesale-ceramic-mugs-supplier-philippines/">Divisoria &amp; PH Mugs Supplier</Link> ·{" "}
+              <Link href="/stock/ceramic-plates/">All Plates</Link> ·{" "}
+              <Link href="/stock/ceramic-bowl/">Porcelain Bowls</Link> ·{" "}
+              <Link href="/stock/ceramic-cup-saucers/">Cups &amp; Saucers</Link> ·{" "}
+              <Link href="/stock/dinner-set-tableware/">Dinnerware Sets</Link> ·{" "}
+              <Link href="/stock/hot-sale-by-ton-carton/">Ton Stocklots</Link> ·{" "}
               <Link href="/factory/test-reports/">2023 SGS &amp; ZTS Reports</Link>
             </p>
           </div>

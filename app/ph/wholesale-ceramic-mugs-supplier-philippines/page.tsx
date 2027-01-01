@@ -7,9 +7,9 @@ import styles from "../../es/es-landing.module.css";
 import { InquiryForm } from "../../inquiry-form";
 
 const pagePath = "/ph/wholesale-ceramic-mugs-supplier-philippines/";
-const pageTitle = "Ceramic Mugs Supplier Philippines | Bulk & OEM | JOZING";
+const pageTitle = "Coffee Mug & Divisoria Mugs Supplier Philippines | JOZING";
 const pageDescription =
-  "China ceramic mug supplier for Philippines: 60-pc cartons ($12.70), 450 mL Bohemian & gift-box mugs ($0.39–$0.52) & OEM logo mugs for Manila, Cebu & Davao.";
+  "China coffee mug supplier for Philippines: 60-pc Divisoria cartons ($12.70), 450 mL Bohemian & corporate gift mugs ($0.39–$0.52) & OEM kiln-fired logos.";
 
 const pageWhatsApp =
   "https://wa.me/8617825907898?text=Hello%20JOZING%2C%20I%20am%20sourcing%20wholesale%20or%20OEM%20ceramic%20mugs%20for%20the%20Philippines%20(page%20ph%2Fwholesale-ceramic-mugs-supplier-philippines).%20City%2FForwarder%3A%20___%20%2F%20SKU%3A%20___%20%2F%20Qty%3A%20___";
@@ -188,14 +188,16 @@ export default function PhilippinesCeramicMugsPage() {
 
       <section className={styles.hero}>
         <div>
-          <span className={styles.eyebrow}>PHILIPPINES · CERAMIC MUG SUPPLIER, GIFT MUGS, 60-PC CARTONS &amp; OEM LOGO MUGS</span>
-          <h1>Direct China Ceramic Mug Supplier for the Philippines: Bulk Coffee Mugs, Gift Boxes &amp; OEM Logos</h1>
+          <span className={styles.eyebrow}>PHILIPPINES · COFFEE MUG SUPPLIER, MUGS SUPPLIER DIVISORIA, CORPORATE &amp; GIFT MUGS</span>
+          <h1>Direct China Coffee Mug &amp; Divisoria Mugs Supplier for the Philippines: Bulk Cartons, Gift Mugs &amp; Corporate OEM</h1>
           <p>
-            Supply your Philippine corporate giveaway agency, café chain, boutique gift shop or Divisoria wholesale
-            store direct from Chaozhou: <strong>60-piece 12 oz ceramic coffee mug cartons from $12.70/ctn (≥1,000 ctns)</strong>,{" "}
+            Supply your Philippine corporate giveaway agency, café chain, boutique gift shop or{" "}
+            <strong>Divisoria wholesale bodega</strong> direct from our Chaozhou factory warehouse:{" "}
+            <strong>60-piece 12 oz ceramic coffee mug cartons from $12.70/ctn (≥1,000 ctns)</strong>,{" "}
             <strong>450 mL Bohemian geometric mugs ($0.39–$0.45/pc, MOQ 200)</strong>,{" "}
-            <strong>gift-boxed zodiac mugs ($0.49–$0.52/pc)</strong> and <strong>custom ceramic mugs (OEM kiln-fired decals)</strong>.
-            Ship LCL via your Guangzhou/Yiwu China-to-Manila forwarder or full container to Manila, Cebu and Davao.
+            <strong>gift-boxed zodiac mugs ($0.49–$0.52/pc)</strong> and{" "}
+            <strong>corporate mugs with OEM kiln-fired logo decals</strong>. Ship LCL via your Guangzhou/Yiwu
+            China-to-Manila CBM sea-cargo forwarder or full container to Manila, Cebu and Davao.
           </p>
           <div className={styles.heroActions}>
             <a href={pageWhatsApp} target="_blank" rel="noopener noreferrer" className={styles.waButton}>
@@ -244,7 +246,7 @@ export default function PhilippinesCeramicMugsPage() {
       </section>
 
       <section id="ph-mug-prices" className={styles.section}>
-        <h2>1. Wholesale Ceramic Coffee Mugs, Gift Mugs &amp; 60-Piece Master Cartons</h2>
+        <h2>1. Wholesale Coffee Mugs, Divisoria 60-Piece Cartons &amp; Corporate Gift Mugs</h2>
         <p>
           Compare published USD origin reference prices across our fastest-moving ceramic mugs for Philippine wholesalers,
           café chains and gift resellers. <em>Important: none of these ready-stock mugs have sublimation coating; contact us for OEM kiln-fired logo branding.</em>
