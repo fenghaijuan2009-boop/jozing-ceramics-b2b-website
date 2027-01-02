@@ -12,6 +12,8 @@ export const esNavPages = [
   { href: "/es/vajilla-por-tonelada/", label: "Lotes por tonelada" },
   { href: "/es/vajilla-de-porcelana-por-mayor/", label: "Porcelana" },
   { href: "/es/vajilla-hosteleria-espana/", label: "España (Hostelería)" },
+  { href: "/es/vajillas-por-mayor-chile/", label: "Chile (TLC 0%)" },
+  { href: "/es/vajillas-por-mayor-peru/", label: "Perú (TLC 0%)" },
   { href: "/es/mugs-vajillas-por-mayor-colombia/", label: "Colombia" },
   { href: "/es/vajillas-por-mayor-ecuador/", label: "Ecuador" },
   { href: "/es/vajillas-mayoreo-mexico/", label: "México (Mayoreo)" },

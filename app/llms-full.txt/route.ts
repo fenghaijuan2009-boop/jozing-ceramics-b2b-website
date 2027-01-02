@@ -57,6 +57,8 @@ export function GET() {
     ].join("\n")),
     "## Multilingual B2B wholesale pages",
     [
+      `- Español CL (Chile — loza por mayor, vajilla blanca restaurante, tazones por mayor en caja de 60 y lotes por tonelada a San Antonio, Valparaíso y ZOFRI con TLC 0%): ${origin}/es/vajillas-por-mayor-chile/`,
+      `- Español PE (Perú — platos de loza blancos por mayoreo, vajilla para restaurante, tazas por mayor y OEM corporativo al Callao y Puerto de Chancay con TLC 0%): ${origin}/es/vajillas-por-mayor-peru/`,
       `- Español ES (España — vajilla hostelería, platos de porcelana blanca, tazas personalizadas OEM y lotes por tonelada para Valencia, Barcelona, Algeciras y Bilbao): ${origin}/es/vajilla-hosteleria-espana/`,
       `- Español CO (Colombia — mugs al por mayor en cajas de 60, pocillos, mugs bohemios 450 ml y vajillas baratas para Cartagena, Buenaventura, Bogotá y Medellín): ${origin}/es/mugs-vajillas-por-mayor-colombia/`,
       `- Español EC (Ecuador USD — platos de porcelana, vajillas al por mayor, tazas en caja de 60 y lotes por tonelada a Guayaquil y Posorja): ${origin}/es/vajillas-por-mayor-ecuador/`,
@@ -81,6 +83,7 @@ export function GET() {
       `- English (Australia & New Zealand — wholesale crockery, catering plates, cafe mugs & ton stocklots with DAFF/MPI pallet guidance): ${origin}/au/wholesale-crockery-australia/`,
       `- 日本語 (日本向け — 業務用食器・白い食器卸売＆名入れマグカップOEM、食品衛生法対応案内): ${origin}/ja/ceramic-tableware-wholesale/`,
       `- 한국어 (한국向け — 업소용 그릇 도매·도자기 식기·머그컵 주문 제작 OEM 및 식약처 정밀검사 안내): ${origin}/ko/ceramic-tableware-wholesale/`,
+      `- English / Bahasa Melayu MY (Malaysia — pinggan mangkuk borong, ceramic plates, coffee mug supplier Malaysia 60-pc cartons & ton stocklots to Port Klang, Penang, Johor & Guangzhou CBM with ACFTA Form E): ${origin}/my/wholesale-ceramic-tableware-malaysia/`,
       `- English (Southeast & South Asia — clearance ceramic tableware, cheap white plates & hotel stocklots by ton for MY, PH, BD, BN, MM, LA): ${origin}/sea/wholesale-ceramic-tableware/`,
       `- English PH (Philippines — wholesale restaurant plates, porcelain bowls, hotelware cups, saucers, tea cups, dinnerware sets & Divisoria ton stocklots for Manila, Cebu, Davao FCL & Guangzhou CBM forwarders): ${origin}/ph/wholesale-ceramic-plates-dinnerware-philippines/`,
       `- English PH (Philippines — coffee mug & Divisoria mugs supplier: 60-pc 12 oz mug cartons, 450 mL Bohemian mugs, corporate & gift mugs & OEM kiln-fired logos for Manila, Cebu & Davao): ${origin}/ph/wholesale-ceramic-mugs-supplier-philippines/`,

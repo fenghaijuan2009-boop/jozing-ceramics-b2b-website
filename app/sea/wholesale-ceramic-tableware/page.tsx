@@ -263,7 +263,10 @@ export default function SeaWholesaleCeramicPage() {
           </Link>
           <nav className={styles.navLinks} aria-label="Southeast & South Asia hubs">
             <Link href={pagePath} aria-current="page">
-              English (MY / BD / BN)
+              ASEAN Hub (BD / BN)
+            </Link>
+            <Link href="/my/wholesale-ceramic-tableware-malaysia/" lang="en-MY">
+              Malaysia (MY)
             </Link>
             <Link href="/ph/wholesale-ceramic-plates-dinnerware-philippines/" lang="en-PH">
               Philippines (PH)
