@@ -43,5 +43,5 @@ npm run dev
 ## 联系资料
 
 - WhatsApp: +8617825907898
-- Email: sales_b2b@jozing.cn
+- Email: sales_b2b@jozing.com
 - Address: No. 3, Gubantou Village, Chao'an District, Chaozhou, Guangdong, China

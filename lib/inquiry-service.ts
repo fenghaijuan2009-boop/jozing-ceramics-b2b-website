@@ -110,7 +110,7 @@ export async function receiveInquiry(request: Request) {
     try {
       const notification = await fetch("https://api.resend.com/emails", {
         method: "POST", headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json", "Idempotency-Key": `inquiry/${reference}` },
-        body: JSON.stringify({ from: process.env.INQUIRY_FROM_EMAIL, to: ["sales_b2b@jozing.cn"], reply_to: data.email, subject: `Website inquiry ${reference}`, text: buildInquiry(data, reference, data.source, data.productUrl) }),
+        body: JSON.stringify({ from: process.env.INQUIRY_FROM_EMAIL, to: ["sales_b2b@jozing.com"], reply_to: data.email, subject: `Website inquiry ${reference}`, text: buildInquiry(data, reference, data.source, data.productUrl) }),
         signal: AbortSignal.timeout(8000),
       });
       if (notification.ok) {

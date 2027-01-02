@@ -23,7 +23,7 @@ export default function OrderInformation() {
       </section>
       <section id="breakage"><h2>Breakage and shortages</h2>
         <p>Before shipment, agree on inspection criteria, protective packing, the reporting period and the claim procedure for your order. At delivery, check the cartons and record any visible damage on the delivery receipt.</p>
-        <p>If pieces are broken or missing, keep the cartons and packing materials. Email <a href="mailto:sales_b2b@jozing.cn">sales_b2b@jozing.cn</a> with your order reference, affected product codes, quantities and photos of the cartons and contents. The sales team can review the shipment against the agreed terms.</p>
+        <p>If pieces are broken or missing, keep the cartons and packing materials. Email <a href="mailto:sales_b2b@jozing.com">sales_b2b@jozing.com</a> with your order reference, affected product codes, quantities and photos of the cartons and contents. The sales team can review the shipment against the agreed terms.</p>
       </section>
       <section><h2>Documents for your buying team</h2>
         <p><Link href="/factory/test-reports/">Review the food-contact test reports</Link> and check whether the tested samples match your selected items. You can also <Link href="/supplier-profile/">check the supplier profile</Link> or <Link href="/contact/">request a quotation</Link>.</p>

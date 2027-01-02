@@ -10,7 +10,7 @@ New records have status `new`. Records expire after 365 days. Remove a requested
 
 ## Email notifications
 
-Configure `RESEND_API_KEY` and `INQUIRY_FROM_EMAIL` in Vercel only after verifying the sending domain with Resend. Recipient is the existing business inbox `sales_b2b@jozing.cn`; visitor email is used only as Reply-To. A separate `inquiry-notification:REFERENCE` entry records provider acceptance, not delivery. Saving is independent of email availability. Until email is configured, staff must review the private database regularly. WhatsApp remains an optional buyer follow-up channel.
+Configure `RESEND_API_KEY` and `INQUIRY_FROM_EMAIL` in Vercel only after verifying the sending domain with Resend. Recipient is the existing business inbox `sales_b2b@jozing.com`; visitor email is used only as Reply-To. A separate `inquiry-notification:REFERENCE` entry records provider acceptance, not delivery. Saving is independent of email availability. Until email is configured, staff must review the private database regularly. WhatsApp remains an optional buyer follow-up channel.
 
 Do not expose server credentials in `NEXT_PUBLIC_*`, client code, logs or the repository. Connected storage uses `KV_REST_API_URL` and `KV_REST_API_TOKEN` (Upstash-prefixed equivalents are supported).
 

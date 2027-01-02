@@ -9,7 +9,7 @@ export const company = {
   addressRegion: "Guangdong",
   addressCountry: "CN",
   address: "No. 3, Gubantou Village, Chao'an District, Chaozhou, Guangdong, China",
-  email: "sales_b2b@jozing.cn",
+  email: "sales_b2b@jozing.com",
   whatsapp: "+86 178 2590 7898",
   telephone: "+8617825907898",
   whatsappUrl: "https://wa.me/8617825907898",
